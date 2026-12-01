@@ -1,12 +1,5 @@
 {
-  "pkgs": [
-    "@browsermcp/mcp",
-    "@dbx-app/mcp-server",
-    "@next-ai-drawio/mcp-server",
-    "@playwright/mcp",
-    "screenpipe-mcp"
-  ],
-  "generated_at": "2026-11-30T02:07:33.1499242Z",
+  "generated_at": "2026-12-01T09:36:17.2806839Z",
   "hosts": [
     "api.githubcopilot.com",
     "dashboardicons.com",
@@ -17,5 +10,12 @@
     "mcp.sentry.dev",
     "mcp.supabase.com",
     "mcp.vercel.com"
+  ],
+  "pkgs": [
+    "@browsermcp/mcp",
+    "@dbx-app/mcp-server",
+    "@next-ai-drawio/mcp-server",
+    "@playwright/mcp",
+    "screenpipe-mcp"
   ]
 }
