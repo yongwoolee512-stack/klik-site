@@ -1,4 +1,6 @@
 {
+  "pending": 27,
+  "generated_at": "2026-12-12T10:43:45.0846680Z",
   "items": [
     {
       "id": "pptx",
@@ -46,23 +48,23 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/-zWO-7f_W5E",
-          "by": "Pavan Adhav",
-          "title": "One Prompt → 15 Slides: The Claude Code PPTX Skill"
+          "url": "https://www.youtube.com/shorts/TogZCgY8V3A",
+          "by": "Skill Lab AI",
+          "title": "Create PowerPoint Slides with Claude’s PPTX Skill | Skill Lab AI #Shorts"
         }
       ],
-      "stars": 206924,
+      "stars": 207225,
       "pushed_at": "2026-12-04T17:29:03Z",
-      "stars30": 14615,
+      "stars30": 14060,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "pick": "말로 설명하면 PPT가 나옵니다. 비개발자가 Claude Code를 처음 켤 이유로 이만한 게 없음.",
-      "sh_installs": 276274,
+      "sh_installs": 276879,
       "sh_week": 5382,
       "readme_ko": [
         {
@@ -120,33 +122,27 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/MsSDefx69Zc",
+          "by": "Rohan Surve",
+          "title": "Excel sheet with real formulas, made by Claude: xlsx skill"
+        },
+        {
           "url": "https://www.youtube.com/shorts/wSLw9t4W0r0",
           "by": "Skill Lab AI",
           "title": "The official xlsx skill: real formulas, formatting, charts, read and fix xlsx/csv files"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/xWeo5z69j1o",
-          "by": "skill daily AI",
-          "title": "스킬 #26 클로드 코드 엑셀 자동화 xlsx 스킬 #shorts #클로드코드",
-          "sum": {
-            "f": "엑셀 파일의 계산·수식·서식 정리를 대신 해줘요",
-            "e": "엑셀 정리를 말로 시키면 끝나요",
-            "b": "엑셀을 손으로 매번 정리",
-            "a": "파일명과 할 일만 말하면 표 완성"
-          }
         }
       ],
-      "stars": 206924,
+      "stars": 207225,
       "pushed_at": "2026-12-04T17:29:03Z",
-      "stars30": 14615,
+      "stars30": 14060,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
-      "sh_installs": 216554,
+      "sh_installs": 217103,
       "sh_week": 4617,
       "readme_ko": [
         {
@@ -224,17 +220,17 @@
           }
         }
       ],
-      "stars": 206924,
+      "stars": 207225,
       "pushed_at": "2026-12-04T17:29:03Z",
-      "stars30": 14615,
+      "stars30": 14060,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
-      "sh_installs": 237001,
+      "sh_installs": 237556,
       "sh_week": 4712,
       "readme_ko": [
         {
@@ -291,50 +287,32 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/SpVgQ4m3m7s",
-          "by": "100x Engineers",
-          "title": "Don't upload PDFs to Claude, Use this instead !",
-          "sum": {
-            "f": "PDF·워드·엑셀을 깔끔한 텍스트로 바꿔 Claude에 넘겨요",
-            "e": "토큰 사용량이 최대 70% 줄어요",
-            "b": "PDF를 그대로 올려 토큰 낭비",
-            "a": "텍스트로 바꿔 올려 토큰 절약"
-          }
+          "url": "https://www.youtube.com/shorts/QBqFgenx7vo",
+          "by": "vidbuddy",
+          "title": "Free Claude Code Skill: Merge, Split & Read PDFs 📄"
         },
         {
-          "url": "https://www.youtube.com/shorts/lYLpCvjx0l8",
-          "by": "TD Vision U",
-          "title": "Claude Code Turns a PDF into AutoCAD Drawings",
-          "sum": {
-            "f": "PDF 도면을 읽어 AutoCAD 도면으로 다시 그려줘요",
-            "e": "PDF 평면도가 CAD 도면으로 나와요",
-            "b": "PDF 도면을 손으로 다시 그림",
-            "a": "레이어·선 굵기까지 갖춘 도면"
-          }
+          "url": "https://www.youtube.com/shorts/1ZRz7VqAU54",
+          "by": "Andi AI",
+          "title": "Stop uploading PDFs straight to Claude. #claudecode #claude #productivity #aitools"
         },
         {
-          "url": "https://www.youtube.com/shorts/_lQ3CZq6oxM",
-          "by": "Carson Yan",
-          "title": "Don't upload PDFs to Claude, Use this instead!",
-          "sum": {
-            "f": "PDF 등 파일을 가벼운 텍스트로 바꿔 Claude에 넘겨요",
-            "e": "같은 문서를 토큰 적게 읽혀요",
-            "b": "PDF를 그대로 올려 토큰 낭비",
-            "a": "텍스트로 바꿔 올려 토큰 절약"
-          }
+          "url": "https://www.youtube.com/shorts/S5kTnJNB8UU",
+          "by": "Code That Converts",
+          "title": "Stop Using Claude Code to Summarize PDFs"
         }
       ],
-      "stars": 206924,
+      "stars": 207225,
       "pushed_at": "2026-12-04T17:29:03Z",
-      "stars30": 14615,
+      "stars30": 14060,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
-      "sh_installs": 249166,
+      "sh_installs": 249743,
       "sh_week": 5126,
       "readme_ko": [
         {
@@ -396,15 +374,15 @@
           "title": "Claude로 예쁜 카페 예약 페이지 만들기 | frontend-design #Shorts"
         }
       ],
-      "stars": 158948,
-      "pushed_at": "2026-12-11T01:45:08Z",
-      "stars30": 3736,
+      "stars": 159036,
+      "pushed_at": "2026-12-12T01:35:26Z",
+      "stars30": 3678,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "sh_installs": 63898,
       "sh_week": 0,
@@ -510,17 +488,17 @@
           "title": "Turn Figma Designs Into Working Code With Claude Code"
         }
       ],
-      "stars": 2587,
-      "pushed_at": "2026-12-09T19:10:51Z",
-      "stars30": 417,
+      "stars": 2621,
+      "pushed_at": "2026-12-11T13:23:49Z",
+      "stars30": 444,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
-      "sh_installs": 11131,
+      "sh_installs": 11181,
       "sh_week": 290,
       "readme_ko": [
         {
@@ -577,36 +555,30 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/mmMYgp4kjtY",
-          "by": "NexaVerge AI",
-          "title": "Supercharge Claude Code With ECC GitHub Pack"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/9UYqW3h_F5A",
-          "by": "Isabelle Hanson | Gold St Solutions | Claude",
-          "title": "How to install Github skills into Claude Cowork",
-          "sum": {
-            "f": "GitHub의 스킬을 zip으로 받아 Claude에 올려요",
-            "e": "남이 만든 스킬을 바로 설치해요",
-            "b": "스킬을 직접 만들려 시간 소모",
-            "a": "GitHub 스킬을 올려 바로 사용"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/21sQxFDkwTc",
           "by": "Nick Automates",
           "title": "These 5 free GitHub repos turn your Claude Code into a full video editing studio."
+        },
+        {
+          "url": "https://www.youtube.com/shorts/OaNGyqIhshs",
+          "by": "Josh Pocock",
+          "title": "Run Claude Code for Free With This 78K-Star GitHub Repo (Free Claude Code)"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/qKlQPXbA3jg",
+          "by": "ClaudeBriefly",
+          "title": "Claude Code Gets Your GitHub, Not Your Password"
         }
       ],
-      "stars": 35145,
-      "pushed_at": "2026-12-10T20:14:54Z",
-      "stars30": 773,
+      "stars": 35205,
+      "pushed_at": "2026-12-11T13:29:39Z",
+      "stars30": 809,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -660,25 +632,25 @@
           "title": "Playwright MCP Explained in 45 Seconds (Claude Code Setup)"
         },
         {
-          "url": "https://www.youtube.com/shorts/hvIFm4330Bc",
-          "by": "TestMu AI (Formerly LambdaTest)",
-          "title": "Playwright MCP + Claude Code: Setup in One Command"
-        },
-        {
           "url": "https://www.youtube.com/shorts/rB0idEUkbTs",
           "by": "Sixth Sense Debug",
           "title": "How to Add Playwright MCP to Claude Code (1 Command)"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/hvIFm4330Bc",
+          "by": "TestMu AI (Formerly LambdaTest)",
+          "title": "Playwright MCP + Claude Code: Setup in One Command"
         }
       ],
-      "stars": 40895,
-      "pushed_at": "2026-12-10T22:52:22Z",
-      "stars30": 1433,
+      "stars": 40935,
+      "pushed_at": "2026-12-11T23:07:44Z",
+      "stars30": 1413,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -756,23 +728,23 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/QFSYOBaBqOw",
-          "by": "Claude Cheats with Sam",
-          "title": "Claude Keeps Using Deleted Code? Install Context7 #Shorts"
+          "url": "https://www.youtube.com/shorts/oq44xyMyFag",
+          "by": "Sixth Sense Debug",
+          "title": "How to Add Context7 MCP to Claude Code in 30 Seconds"
         }
       ],
-      "stars": 66241,
-      "pushed_at": "2026-12-11T09:32:47Z",
-      "stars30": 1710,
+      "stars": 66275,
+      "pushed_at": "2026-12-12T00:15:09Z",
+      "stars30": 1645,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "pick": "AI가 구버전 코드를 알려 주는 문제를 한 번에 해결. 설치 뒤 설정 없음.",
-      "sh_installs": 9939,
+      "sh_installs": 9999,
       "sh_week": 348,
       "readme_ko": [
         {
@@ -824,11 +796,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/Wf8KctkSY4Y",
-          "by": "The Daily Diff",
-          "title": "Claude Code's /code-review now follows your REVIEW.md"
-        },
-        {
           "url": "https://www.youtube.com/shorts/2fuhUoIlYNI",
           "by": "SoojinTech",
           "title": "How to Set up Claude Code-Reviewer Subagent?",
@@ -840,20 +807,25 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/8URSFon9K2s",
-          "by": "ResultKit",
-          "title": "Claude Code /code-review caught my bug"
+          "url": "https://www.youtube.com/shorts/UU0WubbQhLc",
+          "by": "Deenlution",
+          "title": "All tests pass. Is your code really correct? Claude Code /code-review #claudecode #aicoding"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Wf8KctkSY4Y",
+          "by": "The Daily Diff",
+          "title": "Claude Code's /code-review now follows your REVIEW.md"
         }
       ],
-      "stars": 158948,
-      "pushed_at": "2026-12-11T01:45:08Z",
-      "stars30": 3736,
+      "stars": 159036,
+      "pushed_at": "2026-12-12T01:35:26Z",
+      "stars30": 3678,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "sh_installs": 63898,
       "sh_week": 0,
@@ -903,30 +875,30 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/f-LxIzb4vLs",
-          "by": "Supabase",
-          "title": "We just shipped an official Claude Connector for Supabase"
+          "url": "https://www.youtube.com/shorts/HLcW9Yh_kTg",
+          "by": "Extreme Guides",
+          "title": "How to build AI SaaS using Claude Code and Supabase  [FULL GUIDE]"
         },
         {
-          "url": "https://www.youtube.com/shorts/L_MfmeZM7Fk",
-          "by": "Ahmad | AI Automation",
-          "title": "Supabase MCP in Claude Code: How to Connect It"
+          "url": "https://www.youtube.com/shorts/0OvYpVUQ2D4",
+          "by": "AiNow",
+          "title": "Connect Supabase to Claude Code in 3 Mins (Full Setup Tutorial)"
         },
         {
-          "url": "https://www.youtube.com/shorts/Vm9L0k6hpsM",
-          "by": "DutchieAi",
-          "title": "🚀 How To Ship A Full-Stack App With Claude Code + Supabase + Vercel MCP (Step by Step)"
+          "url": "https://www.youtube.com/shorts/7n4YWqDbEiQ",
+          "by": "CodeStack Pro",
+          "title": "How to Connect Claude Code to Supabase | Complete Guide"
         }
       ],
-      "stars": 3050,
-      "pushed_at": "2026-12-11T07:55:15Z",
-      "stars30": 46,
+      "stars": 3054,
+      "pushed_at": "2026-12-11T22:11:24Z",
+      "stars30": 48,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -988,16 +960,16 @@
           "title": "Deploy a Vibe-Coded App to Vercel in 5 Minutes (Claude Code Did It For Me)"
         },
         {
-          "url": "https://www.youtube.com/shorts/zR5DeRGWyII",
-          "by": "OrbitLoom",
-          "title": "How a Claude Code Website Goes Live With Vercel #ClaudeCode #Vercel #WebHosting"
+          "url": "https://www.youtube.com/shorts/-JAWiHM_frk",
+          "by": "Nick Automates",
+          "title": "Vercel's \"Find Skill\" is the only Claude Skill you'll ever need"
         }
       ],
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -1046,9 +1018,9 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/P2KBeG8V0EM",
-          "by": "Prompted",
-          "title": "Is Your App Full of Security Holes? Cloudflare's Free Claude Skill Finds Them (security-audit)"
+          "url": "https://www.youtube.com/shorts/Gq_SJqebdm8",
+          "by": "FicusRoot – Agentic AI, QA & Test Automation",
+          "title": "Cloudflare Skill Turns Claude Code Into a Security Auditor"
         },
         {
           "url": "https://www.youtube.com/shorts/GpGDuIt9abs",
@@ -1062,20 +1034,20 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/l_40OkROYt4",
-          "by": "Nick Zick",
-          "title": "Stop Paying for Hosting: $0 Stack on Cloudflare + Claude Code ☁️ #shorts"
+          "url": "https://www.youtube.com/shorts/MWxE9FuNNdc",
+          "by": "☕️ Claude Code Cafe",
+          "title": "🔍 Built for AI Agents: Cloudflare's New CLI, cf 1.0 #claude #claudecode"
         }
       ],
-      "stars": 4525,
+      "stars": 4528,
       "pushed_at": "2026-10-22T15:21:16Z",
-      "stars30": 68,
+      "stars30": 70,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -1140,25 +1112,31 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/BcHRZx4XGdo",
-          "by": "Dev Minute by Sabeel (English)",
-          "title": "How to Use Notion MCP in Claude Code Cloud Sessions"
+          "url": "https://www.youtube.com/shorts/uO89A4Lmtek",
+          "by": "Learn from Manny",
+          "title": "Connect Claude Code to Notion in one line (MCP, PowerShell)",
+          "sum": {
+            "f": "명령어 한 줄로 Claude Code를 Notion에 연결해요",
+            "e": "Claude가 내 Notion을 읽을 수 있어요",
+            "b": "Notion 내용을 복붙해 줌",
+            "a": "Claude가 Notion을 직접 읽음"
+          }
         },
         {
-          "url": "https://www.youtube.com/shorts/RMb7p9sGkiI",
-          "by": "FK Prompts",
-          "title": "Tip 25: Using Notion in Claude Code"
+          "url": "https://www.youtube.com/shorts/XXWqFtbxcD0",
+          "by": "Jared Hebb",
+          "title": "how to turn notion content ideas into scripts with claude code"
         }
       ],
       "stars": 4748,
       "pushed_at": "2026-12-10T15:27:05Z",
-      "stars30": 43,
+      "stars30": 44,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "pick": "회의록·할 일을 노션에 두는 분이면 첫날부터 쓰게 됩니다.",
       "readme_ko": [
@@ -1217,26 +1195,26 @@
           "title": "Video by vibe.trender"
         },
         {
-          "url": "https://www.youtube.com/shorts/idJQMJwHtyM",
-          "by": "Claude",
-          "title": "Claude for Google Workspace™"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/0EixbJlv324",
-          "by": "JustBOZ",
-          "title": "How To Set Up Google Workspace MCP In Claude Code - Full Guide"
-        },
-        {
           "url": "https://www.youtube.com/shorts/vXJu6obk5ak",
           "by": "Anand Kaliappan",
           "title": "GWS CLI + Claude Code: Automate Your Entire Google Workspace With One Prompt"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/dMpq3srMJD8",
+          "by": "The AI Drill",
+          "title": "Claude Inside Google Workspace Changes Everything"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/c17sa6oft4g",
+          "by": "Nico | AI Ranking",
+          "title": "Automate Google Workspace with Claude Code Link"
         }
       ],
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -1279,15 +1257,15 @@
         "앱마다 허용 여부를 묻습니다."
       ],
       "status": "published",
-      "stars": 158948,
-      "pushed_at": "2026-12-11T01:45:08Z",
-      "stars30": 3736,
+      "stars": 159036,
+      "pushed_at": "2026-12-12T01:35:26Z",
+      "stars30": 3678,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "sh_installs": 63898,
       "sh_week": 0,
@@ -1356,20 +1334,20 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/exL4G9oVpEM",
-          "by": "Pure Tech Lens",
-          "title": "Stripe to Claude Desktop - Learn to do it correctly"
+          "url": "https://www.youtube.com/shorts/3xApvDImNxE",
+          "by": "Extreme Guides",
+          "title": "How to integrate Stripe using Claude Code [FULL GUIDE]"
         }
       ],
-      "stars": 2132,
+      "stars": 2133,
       "pushed_at": "2026-12-10T18:41:57Z",
-      "stars30": 79,
+      "stars30": 76,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -1444,15 +1422,15 @@
           "title": "How to Automate Sentry with Claude Code (Complete Guide)"
         }
       ],
-      "stars": 992,
-      "pushed_at": "2026-12-11T09:53:03Z",
-      "stars30": 31,
+      "stars": 991,
+      "pushed_at": "2026-12-12T06:03:05Z",
+      "stars30": 30,
       "stars30_days": 30,
       "trust": {
-        "grade": "verified",
         "reasons": [
           "편집팀 검수"
-        ]
+        ],
+        "grade": "verified"
       },
       "readme_ko": [
         {
@@ -1550,17 +1528,6 @@
           "title": "Video by aiscene.kr"
         },
         {
-          "url": "https://www.youtube.com/shorts/C_0X56fe15w",
-          "by": "Jack Roberts",
-          "title": "Ponytail makes Claude Code check before it writes a single line",
-          "sum": {
-            "f": "Ponytail이 코드를 쓰기 전에 기존 도구부터 확인해요",
-            "e": "불필요한 코드를 덜 쓰게 해줘요",
-            "b": "Claude가 매번 새로 코드를 씀",
-            "a": "쓸 만한 게 없을 때만 새로 만듦"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/bMfUtbD-EDU",
           "by": "Github Awesome",
           "title": "Ponytail: a Claude Code skill that asks \"should we build this at all?\" before touching the keyboard",
@@ -1572,17 +1539,28 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/3-fS0kCd5oo",
-          "by": "Chase AI",
-          "title": "Debunking the Ponytail Benchmarks"
+          "url": "https://www.youtube.com/shorts/C_0X56fe15w",
+          "by": "Jack Roberts",
+          "title": "Ponytail makes Claude Code check before it writes a single line",
+          "sum": {
+            "f": "Ponytail이 코드를 쓰기 전에 기존 도구부터 확인해요",
+            "e": "불필요한 코드를 덜 쓰게 해줘요",
+            "b": "Claude가 매번 새로 코드를 씀",
+            "a": "쓸 만한 게 없을 때만 새로 만듦"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/VhYiRIBB1NI",
+          "by": "Kinza Tech",
+          "title": "Claude Code skill Ponytail: half the code, more tests #shorts"
         }
       ],
-      "stars": 208765,
-      "pushed_at": "2026-12-11T01:04:04Z",
-      "stars30": 20369,
+      "stars": 209837,
+      "pushed_at": "2026-12-12T04:18:38Z",
+      "stars30": 20655,
       "stars30_days": 30,
       "pick": "설치 뒤 손 댈 게 없는데 코드 양이 반으로 줄고 테스트는 더 붙습니다. 편집팀이 직접 써 보고 가장 체감이 컸던 도구.",
-      "sh_installs": 165754,
+      "sh_installs": 167032,
       "sh_week": 9224,
       "readme_ko": [
         {
@@ -1685,17 +1663,17 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/9g2UWamQRcQ",
-          "by": "MaktabAI",
-          "title": "Superpowers for Claude Code explained: 5 steps that stop AI from rushing"
+          "url": "https://www.youtube.com/shorts/qRMF0-c8ceo",
+          "by": "Tech Unstitched — AI Systems, Unpacked",
+          "title": "How to use Superpowers in Claude Code: design, plan, build"
         }
       ],
-      "stars": 336185,
-      "pushed_at": "2026-12-11T00:51:00Z",
-      "stars30": 20430,
+      "stars": 336618,
+      "pushed_at": "2026-12-12T00:33:23Z",
+      "stars30": 20293,
       "stars30_days": 30,
       "pick": "\"뭘 만들지\"부터 묻게 만드는 습관 하나가 결과물 품질을 바꿉니다. 공식 마켓 등재.",
-      "sh_installs": 463794,
+      "sh_installs": 465127,
       "sh_week": 8850,
       "readme_ko": [
         {
@@ -1777,11 +1755,6 @@
       ],
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/I0xzjTcHjcw",
-          "by": "Save This Command (AI Dev Tips)",
-          "title": "A fresh Claude Code session forgets. claude-mem remembers"
-        },
-        {
           "url": "https://www.youtube.com/shorts/VRqW0d8-dIU",
           "by": "InsiderForce",
           "title": "Someone just gave Claude Code permanent memory and It's Free - Claude-mem",
@@ -1793,16 +1766,21 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/JNpZQrQJgs0",
-          "by": "Tech On Cue",
-          "title": "claude-mem Tutorial: Persistent Memory for Claude Code (Install, Recall, Privacy)"
+          "url": "https://www.youtube.com/shorts/OtdGWf1R1LU",
+          "by": "cmdkai",
+          "title": "Claude Code memory: claude-mem vs supermemory vs Minimi"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/lTsHJAL5V1M",
+          "by": "AI Dev Minute",
+          "title": "Give Claude Code A Memory Across Sessions (claude-mem, 100k Stars)"
         }
       ],
-      "stars": 122551,
-      "pushed_at": "2026-12-11T10:04:24Z",
-      "stars30": 6733,
+      "stars": 122644,
+      "pushed_at": "2026-12-12T03:43:10Z",
+      "stars30": 6395,
       "stars30_days": 30,
-      "sh_installs": 10192,
+      "sh_installs": 10230,
       "sh_week": 233,
       "readme_ko": [
         {
@@ -1880,27 +1858,27 @@
       ],
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/dhhCiHqyDcY",
+          "by": "Guide Hub (2026 WORKING GUIDES)",
+          "title": "How To Add Caveman Skill in Claude (𝟮𝟬𝟮𝟲) | 100% WORKS | NO Yapping, To The Point! | FAST & EASY"
+        },
+        {
           "url": "https://www.youtube.com/shorts/UlE5vTzOpYE",
           "by": "Tech Help Daily",
           "title": "How to Add the Caveman Skill to Claude Code (Easy Method)"
         },
         {
-          "url": "https://www.youtube.com/shorts/m-OqpVkjHX0",
-          "by": "Ned TECH",
-          "title": "How To Add Caveman Skill To Claude"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/wijoYNiZq3M",
-          "by": "Max Taylor",
-          "title": "I benchmarked caveman against two words"
+          "url": "https://www.youtube.com/shorts/qSa5D05MwWs",
+          "by": "Brennen Barney",
+          "title": "Caveman vs Ponytail: Which Actually Saves Money in Claude Code?  #claudecode #ponytail #caveman"
         }
       ],
-      "stars": 126112,
+      "stars": 126286,
       "pushed_at": "2026-12-08T21:35:11Z",
-      "stars30": 7222,
+      "stars30": 7140,
       "stars30_days": 30,
       "pick": "요금이 눈에 띄게 줄어듭니다. 코드는 안 건드리니 부작용이 없음.",
-      "sh_installs": 675327,
+      "sh_installs": 676702,
       "sh_week": 14294,
       "readme_ko": [
         {
@@ -1989,9 +1967,9 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/NUJo6eUjBtQ",
-          "by": "Quadstar | AI Tools & Automation",
-          "title": "Claude Code context window full? Context Mode keeps big outputs out"
+          "url": "https://www.youtube.com/shorts/mI0pxmeq2fE",
+          "by": "wmtools",
+          "title": "Context Mode: Save Your Claude Code Context Window"
         },
         {
           "url": "https://www.youtube.com/shorts/mRyiwX5nn9c",
@@ -1999,9 +1977,9 @@
           "title": "Claude Code Context Mode: Keep Tool Output Out of Context"
         }
       ],
-      "stars": 36064,
-      "pushed_at": "2026-12-11T03:32:43Z",
-      "stars30": 2248,
+      "stars": 37281,
+      "pushed_at": "2026-12-12T03:31:22Z",
+      "stars30": 3386,
       "stars30_days": 30,
       "sh_installs": 3017,
       "sh_week": 0,
@@ -2060,17 +2038,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/u_xCcR2g_oc",
-          "by": "Sai Santosh Kumar (SSK)",
-          "title": "GStack Claude Code setup with 23 commands",
-          "sum": {
-            "f": "개발팀처럼 일하게 하는 명령 23개 묶음이에요",
-            "e": "막막한 시작을 명령어로 도와줘요",
-            "b": "빈 화면 앞에서 막막함",
-            "a": "명령어가 질문하며 작업을 안내"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/0NL9X_VhMCc",
           "by": "cmdkai",
           "title": "Garry Tan's Claude Code setup (gstack): start with 3 commands",
@@ -2082,16 +2049,27 @@
           }
         },
         {
+          "url": "https://www.youtube.com/shorts/u_xCcR2g_oc",
+          "by": "Sai Santosh Kumar (SSK)",
+          "title": "GStack Claude Code setup with 23 commands",
+          "sum": {
+            "f": "개발팀처럼 일하게 하는 명령 23개 묶음이에요",
+            "e": "막막한 시작을 명령어로 도와줘요",
+            "b": "빈 화면 앞에서 막막함",
+            "a": "명령어가 질문하며 작업을 안내"
+          }
+        },
+        {
           "url": "https://www.youtube.com/shorts/K2Ct0qQ130I",
           "by": "Nathan Hodgson",
           "title": "gstack turns Claude Code into a full team of 23 specialist agents."
         }
       ],
-      "stars": 143500,
-      "pushed_at": "2026-12-11T08:54:59Z",
-      "stars30": 2397,
+      "stars": 143698,
+      "pushed_at": "2026-12-12T10:28:06Z",
+      "stars30": 2440,
       "stars30_days": 30,
-      "sh_installs": 25548,
+      "sh_installs": 25584,
       "sh_week": 209,
       "readme_ko": [
         {
@@ -2169,16 +2147,16 @@
           "title": "How to Connect Graphify to Claude Code"
         },
         {
-          "url": "https://www.youtube.com/shorts/40Acig9vAwo",
-          "by": "Jan Sargsyan",
-          "title": "The Truth About Graphify and Claude Code Tokens"
+          "url": "https://www.youtube.com/shorts/pbi9jupegUI",
+          "by": "Claudical",
+          "title": "코드 전체를 지도로 펼치는 Graphify | Claude Code"
         }
       ],
-      "stars": 159675,
-      "pushed_at": "2026-12-09T01:27:19Z",
-      "stars30": 14026,
+      "stars": 160047,
+      "pushed_at": "2026-12-12T06:51:48Z",
+      "stars30": 13855,
       "stars30_days": 30,
-      "sh_installs": 17910,
+      "sh_installs": 18052,
       "sh_week": 999,
       "installs": 0,
       "readme_ko": [
@@ -2255,20 +2233,14 @@
           "title": "Set up Headroom with Claude Code in 2 steps"
         },
         {
-          "url": "https://www.youtube.com/shorts/5tu7Lqs3-sE",
-          "by": "QJC 퀀텀점프클럽",
-          "title": "headroom — AI 에이전트를 위한 컨텍스트 압축 레이어 (도구출력·로그·RAG·파일을",
-          "sum": {
-            "f": "AI에게 보내는 로그·검색 결과를 압축해 줄여요",
-            "e": "읽는 양을 줄여 비용과 품질을 챙겨요",
-            "b": "긴 내용이 그대로 AI에 전달",
-            "a": "압축해서 보내 토큰 절약"
-          }
+          "url": "https://www.youtube.com/shorts/XoaJgiMsJYs",
+          "by": "Jimenez K.",
+          "title": "Headroom: Codex + Claude Code limits on your Mac"
         }
       ],
-      "stars": 81887,
-      "pushed_at": "2026-12-11T07:08:50Z",
-      "stars30": 2570,
+      "stars": 81950,
+      "pushed_at": "2026-12-12T03:59:03Z",
+      "stars30": 2564,
       "stars30_days": 30,
       "installs": 0,
       "readme_ko": [
@@ -2406,9 +2378,9 @@
           "title": "My Performance Review After Claude Joins Slack 💀#ai #claude #anthropic #slack #aiagents #automation"
         }
       ],
-      "stars": 180,
-      "pushed_at": "2026-12-11T02:21:22Z",
-      "stars30": 15,
+      "stars": 181,
+      "pushed_at": "2026-12-12T00:22:05Z",
+      "stars30": 16,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -2464,9 +2436,15 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/TSkSPABHVu8",
-          "by": "홍아린 AI",
-          "title": "클로드 × 캔바 MCP 연동으로 AI 상세페이지 자동화하는 법"
+          "url": "https://www.youtube.com/shorts/NuEvWr0tKUY",
+          "by": "Gannon Meyer",
+          "title": "Claude Design with Canva is NUTS",
+          "sum": {
+            "f": "Claude에서 Canva 디자인 템플릿을 만들어줘요",
+            "e": "인스타 카러셀 템플릿이 만들어져요",
+            "b": "디자인 만들 시간이 없음",
+            "a": "참고 이미지 올리면 템플릿 완성"
+          }
         },
         {
           "url": "https://www.youtube.com/shorts/zQGgNSETqe0",
@@ -2480,20 +2458,14 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/NuEvWr0tKUY",
-          "by": "Gannon Meyer",
-          "title": "Claude Design with Canva is NUTS",
-          "sum": {
-            "f": "Claude에서 Canva 디자인 템플릿을 만들어줘요",
-            "e": "인스타 카러셀 템플릿이 만들어져요",
-            "b": "디자인 만들 시간이 없음",
-            "a": "참고 이미지 올리면 템플릿 완성"
-          }
+          "url": "https://www.youtube.com/shorts/wah3pmLsnEM",
+          "by": "DESIGN WITH TOSHI",
+          "title": "This Canva + Claude combo is actually insane ✨ #canva #aitools #shorts #claude"
         }
       ],
-      "stars": 196,
+      "stars": 199,
       "pushed_at": "2026-12-11T03:28:25Z",
-      "stars30": 38,
+      "stars30": 39,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -2564,14 +2536,14 @@
           "title": "Make Linear-Style Illustrations For Your Website With Claude Code"
         },
         {
-          "url": "https://www.youtube.com/shorts/I2x9LzGDY_w",
-          "by": "Aleksandr Lihachev",
-          "title": "Linear Automations run on Linear credits only, even with a Claude plan #claudecode #devtools"
+          "url": "https://www.youtube.com/shorts/p86CUSke7-k",
+          "by": "Skills For AI",
+          "title": "Manage Linear issues from Claude Code with the Linear MCP server"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -2622,6 +2594,16 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/jzI4T-j8_us",
+          "by": "Kyle Chalmers | Data + AI",
+          "title": "How to connect Claude to Jira with the official Atlassian Rovo connector"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/RDen1Z_LLgM",
+          "by": "Kyle Chalmers | Data + AI",
+          "title": "Easy Atlassian MCP Setup with Claude Code Documentation"
+        },
+        {
           "url": "https://www.youtube.com/shorts/67zFCVlPbqk",
           "by": "Patchwave Tutorials",
           "title": "How to Add Atlassian MCP to Claude Code | Atlassian MCP Claude Code Tutorial (2026)",
@@ -2631,25 +2613,9 @@
             "b": "Claude와 Atlassian이 따로 놂",
             "a": "커넥터로 계정 연결 완료"
           }
-        },
-        {
-          "url": "https://www.youtube.com/shorts/gfoCwgUCKQo",
-          "by": "AiNow",
-          "title": "Connect Atlassian (Jira) MCP to Claude Code in 2 Minutes (Part 2/3)",
-          "sum": {
-            "f": "Claude Code에 Jira를 연결하는 방법이에요",
-            "e": "Claude Code에서 Jira 작업을 다뤄요",
-            "b": "Jira와 Claude Code가 따로 놀음",
-            "a": "명령 한 줄로 Jira 연결"
-          }
-        },
-        {
-          "url": "https://www.youtube.com/shorts/08ZjO_AE33c",
-          "by": "GlobalTechFix",
-          "title": "How To Connect Atlassian MCP to Claude"
         }
       ],
-      "stars": 1214,
+      "stars": 1215,
       "pushed_at": "2026-12-01T23:49:43Z",
       "stars30": 61,
       "stars30_days": 30,
@@ -2715,14 +2681,14 @@
           "title": "Asana supercharges work management with Claude"
         },
         {
-          "url": "https://www.youtube.com/shorts/zUa7eY_OmWg",
-          "by": "This New Way Podcast - Aydin Mirzaee ",
-          "title": "Claude & Asana: Master Your Projects with AI!"
+          "url": "https://www.youtube.com/shorts/6joPEJF2SLE",
+          "by": "Tech Help Daily",
+          "title": "How to Connect Claude Code to Asana Without Coding (Full Setup Guide)"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -2856,14 +2822,14 @@
           "title": "Airtable + Claude AI: System of Record Explained"
         },
         {
+          "url": "https://www.youtube.com/shorts/lzk6NciZgNs",
+          "by": "Airtable",
+          "title": "How Claude + Airtable Monitors Campaign Health and Sends Slack Status Updates"
+        },
+        {
           "url": "https://www.youtube.com/shorts/gE_assDF_0c",
           "by": "Airtable",
           "title": "3 Ways to Use Claude Directly in Your Airtable Base"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/2_ar9IZtY_E",
-          "by": "Airtable",
-          "title": "How I Run My Entire Content Pipeline with Claude + Airtable AI Agents"
         }
       ],
       "stars": 56,
@@ -2940,9 +2906,15 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/6Cl3Uso-v44",
-          "by": "Tech Help Daily",
-          "title": "How to Connect Claude Code to Dropbox (Easy Setup Tutorial)"
+          "url": "https://www.youtube.com/shorts/VMzTGvI41as",
+          "by": "Token Weaving",
+          "title": "How to Connect Dropbox to Claude Code",
+          "sum": {
+            "f": "Claude Code가 Dropbox 파일을 복사하게 해줘요",
+            "e": "Dropbox 파일 작업을 맡길 수 있어요",
+            "b": "Dropbox 파일은 못 건드림",
+            "a": "연결 후 이력서 백업 복사 가능"
+          }
         }
       ],
       "stars": 14,
@@ -2995,9 +2967,9 @@
         "폰에서 봇한테 \"어제 하던 보고서 마저 써\"라고 보내면 됩니다."
       ],
       "status": "published",
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3051,6 +3023,17 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/bGGUgXNtNgo",
+          "by": "Dawith_ai",
+          "title": "클로드 코드, 폰으로 원격 제어! 텔레그램/디스코드 연동 실화?! 🚀",
+          "sum": {
+            "f": "텔레그램·디스코드로 폰에서 Claude Code에 일을 시켜요",
+            "e": "컴퓨터 앞이 아니어도 작업을 지시해요",
+            "b": "컴퓨터 앞에서만 사용",
+            "a": "폰 메신저로 어디서든 지시"
+          }
+        },
+        {
           "url": "https://www.youtube.com/shorts/IhV-YAl1MIY",
           "by": "마일드코드",
           "title": "디스코드 · 엑스포가 고른 Rust, 앱 만드는 새 흐름 #클로드코드 #ClaudeCode #AI에이전트 #오픈소스 #AI코딩"
@@ -3067,9 +3050,9 @@
           }
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3129,7 +3112,7 @@
       ],
       "stars": 37,
       "pushed_at": "2026-10-17T20:03:00Z",
-      "stars30": 7,
+      "stars30": 6,
       "stars30_days": 30,
       "pick": "로그인 필요한 사이트 반복 작업을 통째로 맡길 수 있는 유일한 길.",
       "readme_ko": [
@@ -3184,19 +3167,37 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/0RV325rbWLQ",
-          "by": "Tech Help Daily",
-          "title": "How to Connect Claude Code to Firecrawl Without Coding (Full Setup Guide)"
+          "url": "https://www.youtube.com/shorts/R0nA6SJ2fGk",
+          "by": "Chase AI",
+          "title": "Claude Code + Firecrawl = SCRAPE ANYTHING",
+          "sum": {
+            "f": "Firecrawl로 막힌 웹페이지도 긁어와요",
+            "e": "복잡한 웹페이지 내용을 가져와요",
+            "b": "기본 기능으로는 웹페이지 읽기 어려움",
+            "a": "자바스크립트 페이지도 읽어옴"
+          }
         },
         {
-          "url": "https://www.youtube.com/shorts/pjv8VCvHS7g",
-          "by": "Ken Gray",
-          "title": "I Built a Competitive Intelligence Dashboard in 2 Minutes with Claude Code + Firecrawl MCP"
+          "url": "https://www.youtube.com/shorts/aH-Yxu8sgcg",
+          "by": "Jay E | RoboNuggets",
+          "title": "Connecting Firecrawl to Claude Code",
+          "sum": {
+            "f": "Claude Code가 웹 브라우저를 직접 조작하게 연결해요",
+            "e": "AI가 직접 인터넷을 돌아다녀요",
+            "b": "AI가 웹페이지를 직접 못 다룸",
+            "a": "Firecrawl로 브라우저 세션 조작"
+          }
         },
         {
-          "url": "https://www.youtube.com/shorts/1pvIMJ5TqZU",
-          "by": "Tech Help Daily",
-          "title": "How to Connect Claude Code to Firecrawl (Step-by-Step Setup)"
+          "url": "https://www.youtube.com/shorts/vhAJZWO6U14",
+          "by": "Jack Roberts",
+          "title": "Claude MCP setup: Firecrawl, Playwright and Context7",
+          "sum": {
+            "f": "웹사이트 읽기·브라우저 조작·최신 문서 도구 3가지예요",
+            "e": "Claude가 웹을 읽고 직접 눌러봐요",
+            "b": "Claude가 추측으로 작업",
+            "a": "웹을 읽고 앱을 눌러보며 작업"
+          }
         }
       ],
       "stars": 280,
@@ -3256,9 +3257,9 @@
           "title": "Replacing Claude WebSearch with MCP Exa inside Claude Code (setup demo)"
         }
       ],
-      "stars": 5320,
+      "stars": 5327,
       "pushed_at": "2026-12-02T01:44:22Z",
-      "stars30": 99,
+      "stars30": 100,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3319,21 +3320,21 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/z6N8jD9p3AU",
-          "by": "Yumi Kato Reviews",
-          "title": "Postiz Review: Can AI Really Run Your Posting? (2026)"
+          "url": "https://www.youtube.com/shorts/c3o_Leq360k",
+          "by": "Neural Drop",
+          "title": "Postiz: the free open-source scheduler Claude can run (14 platforms)"
         },
         {
-          "url": "https://www.youtube.com/shorts/LnNB_vs4HvM",
-          "by": "Postiz",
-          "title": "Add social scheduling to your software with Postiz!"
+          "url": "https://www.youtube.com/shorts/pPQNE70PDro",
+          "by": "PromptAI ",
+          "title": "Free clipping channel setup: yt-dlp + ClipsAI + Postiz linked by Claude Code"
         }
       ],
       "stars": 614,
       "pushed_at": "2026-12-11T02:40:39Z",
-      "stars30": 49,
+      "stars30": 46,
       "stars30_days": 30,
-      "sh_installs": 6396,
+      "sh_installs": 6436,
       "sh_week": 234,
       "readme_ko": [
         {
@@ -3382,23 +3383,23 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/rFfl1rm7Z4g",
+          "by": "thodoris adamantidis",
+          "title": "Claude Code remembers what your team agreed – never-say-it-twice"
+        },
+        {
           "url": "https://www.youtube.com/shorts/JETVZ0NNjpU",
           "by": "Mersudin Forbes",
           "title": "Claude Code That Remembers Your Work"
         },
         {
-          "url": "https://www.youtube.com/shorts/rO5NAOYqm1E",
-          "by": "Lime Duo",
-          "title": "How to make Claude remember you: Claude Code memory #claudecode #ai #claude #claudecode #claudeai"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/pBfOs4_8YUQ",
-          "by": "Future Automation",
-          "title": "My Claude Code sessions remember what I did yesterday (an MCP I built) #Shorts #aimemory"
+          "url": "https://www.youtube.com/shorts/ONsjYOEr-qs",
+          "by": "Ramin Amirhaeri",
+          "title": "Claude Code /init: Make It Remember Your Project (CLAUDE.md)"
         }
       ],
       "stars": 225,
-      "pushed_at": "2026-12-09T16:51:51Z",
+      "pushed_at": "2026-12-11T19:41:32Z",
       "stars30": 16,
       "stars30_days": 30,
       "readme_ko": [
@@ -3447,16 +3448,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/r2_NyRZKTto",
-          "by": "CodenamePoshan",
-          "title": "Hookify makes it easy to add guardrails in Claude Code: no JSON, no scripts. Here’s how it works."
-        },
-        {
-          "url": "https://www.youtube.com/shorts/aiRA_p5wdp0",
-          "by": "James Goldbach",
-          "title": "Use the hookify plugin to make Claude hooks #claude #vibecoding #aiagents #aitools #aiautomation"
-        },
-        {
           "url": "https://www.youtube.com/shorts/H_z8BhUJMHo",
           "by": "Kvint Labs",
           "title": "Hookify for Claude Code: Turn Mistakes Into Enforced Rules",
@@ -3466,11 +3457,21 @@
             "b": "같은 실수를 매번 지적",
             "a": "규칙으로 저장돼 경고가 뜸"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/r2_NyRZKTto",
+          "by": "CodenamePoshan",
+          "title": "Hookify makes it easy to add guardrails in Claude Code: no JSON, no scripts. Here’s how it works."
+        },
+        {
+          "url": "https://www.youtube.com/shorts/aiRA_p5wdp0",
+          "by": "James Goldbach",
+          "title": "Use the hookify plugin to make Claude hooks #claude #vibecoding #aiagents #aitools #aiautomation"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3523,11 +3524,11 @@
           "title": "CLAUDE.md Management: Keep Project Context Accurate"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
-      "sh_installs": 21427,
+      "sh_installs": 21493,
       "sh_week": 608,
       "readme_ko": [
         {
@@ -3573,9 +3574,9 @@
         "설계안을 먼저 보여 주고 동의 받은 뒤 구현합니다."
       ],
       "status": "published",
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3634,9 +3635,9 @@
           }
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3684,6 +3685,11 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/2217oU6pynQ",
+          "by": "learnaiin60seconds",
+          "title": "Claude Code Security Guidance Plugin: Catch Bugs as It Codes (Power Moves 29)"
+        },
+        {
           "url": "https://www.youtube.com/shorts/Y2TaZpDT7l0",
           "by": "Small Talk Claude",
           "title": "Claude, is the code you write safe? Security guidance plugin in Claude Code",
@@ -3700,11 +3706,11 @@
           "title": "O Jeito Certo de Ativar o Plugin de Segurança no Claude Code (Security Guidance)"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
-      "sh_installs": 21427,
+      "sh_installs": 21493,
       "sh_week": 608,
       "readme_ko": [
         {
@@ -3750,9 +3756,9 @@
         "\"/commit-push-pr\" 로 커밋·푸시·PR 생성 한 번에"
       ],
       "status": "published",
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3816,14 +3822,14 @@
           "title": "Why Devs Use the \"Ralph Loop\" in Claude Code"
         },
         {
-          "url": "https://www.youtube.com/shorts/F5fdUbJaHp4",
-          "by": "Codacy",
-          "title": "What is the Ralph Loop? Geoffrey Huntley explains his Claude Code plugin."
+          "url": "https://www.youtube.com/shorts/gImNcxFxYHA",
+          "by": "Kvint Labs",
+          "title": "Ralph Loop for Claude Code: Keep Building Until Tests Pass"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -3876,6 +3882,22 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/IsUb1WshZlc",
+          "by": "Next Horizon",
+          "title": "Superdesign-skill: turn AI pages into polished UI"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/2iPHpiugIuU",
+          "by": "AI小伙",
+          "title": "SuperDesign: Let AI Design the UI Before It Writes Code",
+          "sum": {
+            "f": "SuperDesign이 코드 전에 화면 시안을 먼저 만들어 줘요",
+            "e": "여러 디자인 시안을 보고 골라 개발할 수 있어요",
+            "b": "AI가 바로 코딩해 밋밋한 화면",
+            "a": "시안을 고른 뒤 코드 작성"
+          }
+        },
+        {
           "url": "https://www.youtube.com/shorts/_i90wSLxDcY",
           "by": "Monkey Software",
           "title": "How to Set Up SuperDesign — A Complete Guide Before You Start Paying",
@@ -3887,11 +3909,11 @@
           }
         }
       ],
-      "stars": 1135,
+      "stars": 1137,
       "pushed_at": "2026-08-21T05:23:23Z",
-      "stars30": 159,
+      "stars30": 158,
       "stars30_days": 30,
-      "sh_installs": 12999,
+      "sh_installs": 13026,
       "sh_week": 277,
       "readme_ko": [
         {
@@ -3941,19 +3963,31 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/nIr9AANOE-M",
-          "by": "ICOR with Tom | AI Productivity",
-          "title": "Claude drew my entire workflow in Miro before my coffee cooled."
+          "url": "https://www.youtube.com/shorts/90EzwoNNEPo",
+          "by": "Nocode Joshua",
+          "title": "Miro and Claude is an AI hack that no one is talking about. #claude #claudeai  #ai",
+          "sum": {
+            "f": "Claude에 Miro 보드를 연결해 화면 스케치를 읽게 해요",
+            "e": "스케치한 와이어프레임으로 앱을 만들어요",
+            "b": "보드 내용을 말로 옮겨 설명",
+            "a": "보드 주소만 넣으면 Claude가 읽음"
+          }
         },
         {
-          "url": "https://www.youtube.com/shorts/HaX5Sqo8M4k",
-          "by": "Hayes Tutorials ",
-          "title": "How to Use Claude AI with Miro"
+          "url": "https://www.youtube.com/shorts/m2HgB3zr-OI",
+          "by": "Griffin Wooldridge",
+          "title": "Miro MCP lets me visualize any codebase with Claude Code @MiroHQ  #MiroPartner #ad"
         },
         {
-          "url": "https://www.youtube.com/shorts/ddRO5WhoaUE",
-          "by": "InstantHowTo",
-          "title": "How To CONNECT Miro With Claude (QUICK & EASY) 2026"
+          "url": "https://www.youtube.com/shorts/7lR5QKNhC4Y",
+          "by": "Pat Simmons",
+          "title": "Claude 4's coding ability is  wild. Here's a very quick run through of it one-prompting a Miro white",
+          "sum": {
+            "f": "설명과 화면 캡처로 Miro 같은 앱을 만들어요",
+            "e": "화이트보드 앱 복제본이 나와요",
+            "b": "비슷한 앱을 직접 만들기 어려움",
+            "a": "5분 만에 작동하는 복제 앱 완성"
+          }
         }
       ],
       "stars": 177,
@@ -4018,14 +4052,14 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/4ty0v3ZUzrw",
-          "by": "Anime4u",
-          "title": "Claude can create anime videos | runway ai"
-        },
-        {
           "url": "https://www.youtube.com/shorts/PJa8apsQZ5E",
           "by": "AI Automation Daily",
           "title": "Runway Dev plugins for Claude Code, Codex & Cursor: one install, MCP + 7 skills #shorts"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/4ty0v3ZUzrw",
+          "by": "Anime4u",
+          "title": "Claude can create anime videos | runway ai"
         }
       ],
       "stars": 80,
@@ -4102,8 +4136,8 @@
         }
       ],
       "stars": 348,
-      "pushed_at": "2026-12-11T09:53:42Z",
-      "stars30": 24,
+      "pushed_at": "2026-12-12T07:51:18Z",
+      "stars30": 23,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -4150,7 +4184,7 @@
         "엑셀·CSV·JSON 어떤 파일이든 됩니다."
       ],
       "status": "published",
-      "stars": 631,
+      "stars": 632,
       "pushed_at": "2026-11-17T10:58:37Z",
       "stars30": 15,
       "stars30_days": 30,
@@ -4228,10 +4262,10 @@
         }
       ],
       "stars": 215,
-      "pushed_at": "2026-12-10T14:13:08Z",
-      "stars30": 18,
+      "pushed_at": "2026-12-11T14:20:37Z",
+      "stars30": 17,
       "stars30_days": 30,
-      "sh_installs": 8239,
+      "sh_installs": 8247,
       "sh_week": 158,
       "readme_ko": [
         {
@@ -4302,9 +4336,9 @@
           "title": "How To CONNECT Claude Code To Firebase CLI (QUICK & EASY) 2026"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -4368,16 +4402,16 @@
           "title": "Connect Railway MCP to Claude Code in 3 mins | Analyze WebApp Deploy Logs & Services Live"
         },
         {
-          "url": "https://www.youtube.com/shorts/AbF-6Rj98gc",
-          "by": "Nate Pacyga",
-          "title": "Why I Ditched Replit for Claude Code and Railway After Years of Use"
+          "url": "https://www.youtube.com/shorts/hYl2ltifyKI",
+          "by": "Ness Alazne | AI Automation",
+          "title": "Build a Live App in Hours With Claude Code and Railway"
         }
       ],
       "stars": 348,
-      "pushed_at": "2026-12-10T16:22:28Z",
-      "stars30": 7,
+      "pushed_at": "2026-12-11T16:31:42Z",
+      "stars30": 6,
       "stars30_days": 30,
-      "sh_installs": 10667,
+      "sh_installs": 10709,
       "sh_week": 304,
       "readme_ko": [
         {
@@ -4425,16 +4459,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/zU-PRN4HyJw",
-          "by": "LogCreates",
-          "title": "Make Claude Render Your Animations 100x Faster"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/ZhzWtFuyNRE",
-          "by": "virtucci",
-          "title": "Unreal MCP x Claude x  Seedance | Full Manual Camera Control in Previs x AI Rendering"
-        },
-        {
           "url": "https://www.youtube.com/shorts/ezCmuRCAVXY",
           "by": "Nate Herk | AI Automation",
           "title": "Claude Code + Blender = Insane 3D Renders",
@@ -4443,6 +4467,28 @@
             "e": "Blender를 안 열고 3D 영상이 나와요",
             "b": "3D 영상은 Blender 직접 조작",
             "a": "코드로 장면·음악까지 자동 제작"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/zTfpVoIT03s",
+          "by": "Nate Herk | AI Automation",
+          "title": "Claude Code + Blender = Beautiful 3D Renders",
+          "sum": {
+            "f": "Claude가 코드를 짜서 Blender로 3D 영상을 만들어요",
+            "e": "한 장면만 고쳐 다시 렌더링해요",
+            "b": "영상 오류 시 전부 다시 만듦",
+            "a": "망가진 16프레임을 1분 안에 수정"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/tar6gmTznaM",
+          "by": "Ashard Nizar",
+          "title": "Claude Code Fullscreen Render #claude #claudecode",
+          "sum": {
+            "f": "Claude Code 화면 깜빡임을 줄이고 마우스를 쓰게 해요",
+            "e": "스크롤이 매끄럽고 마우스로 클릭해요",
+            "b": "스크롤할 때 화면이 깜빡임",
+            "a": "깜빡임 없고 마우스 사용 가능"
           }
         }
       ],
@@ -4496,24 +4542,36 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/fcDlnUGg6J0",
+          "url": "https://www.youtube.com/shorts/66OzhVW6-ls",
+          "by": "PMN Online",
+          "title": "How to Connect Wix to Claude Easily 2026"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/dPip2vGVNPw",
           "by": "Wix for Developers",
-          "title": "Create and Collaborate on Wix Headless Sites with Any AI Agent"
+          "title": "📆 Build WORKING sites w/ Claude Design + Wix Headless",
+          "sum": {
+            "f": "Claude Design으로 만든 예약 사이트를 Wix로 진짜 작동시켜요",
+            "e": "예약이 되는 사이트가 완성돼요",
+            "b": "화면만 있고 예약은 가짜 데이터",
+            "a": "Wix 연결로 예약·일정 관리 가능"
+          }
         },
         {
-          "url": "https://www.youtube.com/shorts/JujxgULJDps",
-          "by": "Sn Logic",
-          "title": "How to Connect Wix to Claude AI (2026 API Tutorial)"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/pDb649UIcpE",
-          "by": "Thynk Techh",
-          "title": "How To CONNECT Wix To Claude [2026]"
+          "url": "https://www.youtube.com/shorts/ZXV-oyprKLo",
+          "by": "Griffin Wooldridge",
+          "title": "Claude Can Build Your WIX Website Now",
+          "sum": {
+            "f": "Claude에서 말로 설명해 Wix 웹사이트를 만들어줘요",
+            "e": "코딩 없이 Wix 사이트가 만들어져요",
+            "b": "사이트 만들려면 직접 작업",
+            "a": "계획 확인 후 Wix 사이트 생성"
+          }
         }
       ],
-      "stars": 40,
+      "stars": 41,
       "pushed_at": "2026-12-10T19:02:53Z",
-      "stars30": 2,
+      "stars30": 1,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -4634,13 +4692,19 @@
           "title": "How to Connect Claude Code to Hostinger (Claude Code Hostinger MCP)"
         },
         {
-          "url": "https://www.youtube.com/shorts/6mxuLH1Qifo",
-          "by": "Tech Info",
-          "title": "How to Connect Claude Code to Hostinger"
+          "url": "https://www.youtube.com/shorts/61NPQ-bvxbc",
+          "by": "Santrel Clips",
+          "title": "Setup Claude Code CLI on Hostinger VPS in Minutes",
+          "sum": {
+            "f": "Hostinger 서버에 Claude Code를 설치하는 과정이에요",
+            "e": "서버에서 Claude Code를 바로 써요",
+            "b": "서버에 직접 설치해야 함",
+            "a": "설치 화면에서 Claude Code 선택"
+          }
         }
       ],
       "stars": 15,
-      "pushed_at": "2026-12-11T08:42:53Z",
+      "pushed_at": "2026-12-12T06:13:16Z",
       "stars30": 7,
       "stars30_days": 30,
       "readme_ko": [
@@ -4701,14 +4765,14 @@
           }
         },
         {
+          "url": "https://www.youtube.com/shorts/d7UTcIEXppA",
+          "by": "Doc Williams",
+          "title": "Lovable vs Claude Code Creating an App with AI"
+        },
+        {
           "url": "https://www.youtube.com/shorts/k2lfCtV7OuA",
           "by": "byjackprice",
           "title": "Lovable vs Claude Code"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/iQvltn1tgoY",
-          "by": "launchpad",
-          "title": "Claude just killed Lovable. one command in claude code launches your apps without paying every month"
         }
       ],
       "stars": 16,
@@ -4772,11 +4836,6 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/dap9PIqf9Wc",
-          "by": "Nuno Tavares | Automated Marketer",
-          "title": "Build an App With Claude Code and Expo (No Coding) #shorts"
-        },
-        {
           "url": "https://www.youtube.com/shorts/k7wU-6cjkHA",
           "by": "AI Morning Brief",
           "title": "Try Expo Skills for Claude Code: Official skills (packages of instructions an agent loads when…",
@@ -4786,13 +4845,18 @@
             "b": "Expo 앱 개발 규칙을 AI가 모름",
             "a": "공식 스킬 설치로 가이드 받음"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/FlcAjRDjNbM",
+          "by": "RyanCodesThings",
+          "title": "How quickly can I build an Expo Live Activity with Claude?"
         }
       ],
-      "stars": 4393,
-      "pushed_at": "2026-12-11T02:59:05Z",
-      "stars30": 283,
+      "stars": 4400,
+      "pushed_at": "2026-12-12T00:29:13Z",
+      "stars30": 286,
       "stars30_days": 30,
-      "sh_installs": 82504,
+      "sh_installs": 82753,
       "sh_week": 1520,
       "readme_ko": [
         {
@@ -4856,14 +4920,14 @@
           "title": "Claude Code Made Building Games in Unity Fun Again for This Pro"
         },
         {
-          "url": "https://www.youtube.com/shorts/7xgW41qWWn8",
+          "url": "https://www.youtube.com/shorts/WBEyvUBlRWg",
           "by": "Louis DeSimone | AI Game Dev Lab",
-          "title": "Why Claude + Unity Projects Turn Into a Mess"
+          "title": "How to Set Up Claude with Unity MCP: Claude Built This Game"
         }
       ],
-      "stars": 735,
-      "pushed_at": "2026-12-10T19:44:16Z",
-      "stars30": 106,
+      "stars": 736,
+      "pushed_at": "2026-12-11T19:50:39Z",
+      "stars30": 101,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -4933,10 +4997,10 @@
         }
       ],
       "stars": 666,
-      "pushed_at": "2026-12-11T00:00:21Z",
-      "stars30": 31,
+      "pushed_at": "2026-12-11T14:34:16Z",
+      "stars30": 29,
       "stars30_days": 30,
-      "sh_installs": 17991,
+      "sh_installs": 17998,
       "sh_week": 55,
       "readme_ko": [
         {
@@ -5101,17 +5165,6 @@
           "title": "How Intercom is redefining customer support with Claude"
         },
         {
-          "url": "https://www.youtube.com/shorts/K97xA5c4NQI",
-          "by": "Fresh Commits",
-          "title": "MuhammadTalhaMT/claude-intercom — Two developers, two laptops, one Claude Code hotline. #Shorts",
-          "sum": {
-            "f": "두 사람의 Claude Code가 서로 메시지를 주고받아요",
-            "e": "다른 노트북의 Claude끼리 대화해요",
-            "b": "각자 Claude가 따로 일함",
-            "a": "한쪽이 보내면 바로 받고 답장"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/IAxzkYOS1Nk",
           "by": "AI Adopt | Pavel Bely",
           "title": "Intercom MCP: hear your users with Claude Code #intercom #mcp #claudecode #aiagents",
@@ -5120,6 +5173,17 @@
             "e": "고객이 원하는 기능인지 확인해요",
             "b": "기능 요청 검색에 결과 없음",
             "a": "문의 내용에서 불만 사례 발견"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/K97xA5c4NQI",
+          "by": "Fresh Commits",
+          "title": "MuhammadTalhaMT/claude-intercom — Two developers, two laptops, one Claude Code hotline. #Shorts",
+          "sum": {
+            "f": "두 사람의 Claude Code가 서로 메시지를 주고받아요",
+            "e": "다른 노트북의 Claude끼리 대화해요",
+            "b": "각자 Claude가 따로 일함",
+            "a": "한쪽이 보내면 바로 받고 답장"
           }
         }
       ],
@@ -5183,11 +5247,16 @@
             "b": "수동 작업을 직접 반복",
             "a": "Claude가 설치·재시작까지 처리"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/JPVGOaTlDzo",
+          "by": "AI 브리핑",
+          "title": "Claude Code가 엑셀·PDF 정리까지 직접? Desktop Commander 사용법"
         }
       ],
-      "stars": 10605,
-      "pushed_at": "2026-12-11T10:02:06Z",
-      "stars30": 325,
+      "stars": 10592,
+      "pushed_at": "2026-12-11T10:22:53Z",
+      "stars30": 307,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -5264,11 +5333,11 @@
           "title": "Chrome DevTools MCP: Let Claude Use a Real Browser"
         }
       ],
-      "stars": 63339,
-      "pushed_at": "2026-12-11T04:32:02Z",
-      "stars30": 8262,
+      "stars": 63443,
+      "pushed_at": "2026-12-11T17:44:21Z",
+      "stars30": 8325,
       "stars30_days": 30,
-      "sh_installs": 11707,
+      "sh_installs": 11795,
       "sh_week": 959,
       "readme_ko": [
         {
@@ -5320,11 +5389,11 @@
           "title": "Claude Session Report: Claude Didn't Do the Counting"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
-      "sh_installs": 5421,
+      "sh_installs": 5436,
       "sh_week": 191,
       "readme_ko": [
         {
@@ -5376,21 +5445,21 @@
           "title": "Claude Code Reads Your Receipts For You 🧾 #claudecode"
         },
         {
+          "url": "https://www.youtube.com/shorts/YTcvEEKOfy8",
+          "by": "Easy Mode AI",
+          "title": "Receipts to Excel automatically with Claude Skills"
+        },
+        {
           "url": "https://www.youtube.com/shorts/oRd6CYm6MPk",
           "by": "The Tech Space",
           "title": "Claude Code Turned 50 Receipts Into a Spreadsheet"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/7NG4axHj-jg",
-          "by": "ReelStyles",
-          "title": "Receipts beat arguments · made by Claude Code"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
-      "sh_installs": 3747,
+      "sh_installs": 3760,
       "sh_week": 181,
       "readme_ko": [
         {
@@ -5435,9 +5504,9 @@
         "\"/project-artifact 현황 페이지 만들어서 링크 줘\""
       ],
       "status": "published",
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -5482,9 +5551,9 @@
         "설치하면 자동으로 켜져요. 답마다 '왜'가 붙습니다."
       ],
       "status": "published",
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
       "readme_ko": [
         {
@@ -5579,26 +5648,26 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/JML-tAIWEjw",
-          "by": "Tutorials Made Easy",
-          "title": "How to Use the Claude Code Playground Plugin Working Guide"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/MkTwOUVOLQw",
-          "by": "Ivan Velichko",
-          "title": "Coding Agent Base Playground Demo (Claude Code with Web Preview)"
-        },
-        {
           "url": "https://www.youtube.com/shorts/ME3rKq_t3ME",
           "by": "Skill Lab AI",
           "title": "Build Interactive Playgrounds with Claude | Skill Lab AI #Shorts"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/UB0-ZaJPyOQ",
+          "by": "JointJS",
+          "title": "Next‑Level Claude Code Playground: Visual Tool Builder #claudecode"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/JML-tAIWEjw",
+          "by": "Tutorials Made Easy",
+          "title": "How to Use the Claude Code Playground Plugin Working Guide"
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
-      "sh_installs": 9765,
+      "sh_installs": 9781,
       "sh_week": 205,
       "readme_ko": [
         {
@@ -5656,17 +5725,6 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/_H4mkD8ODJw",
-          "by": "Shahzaib A.",
-          "title": "100x Productivity with Claude Code Simplifier",
-          "sum": {
-            "f": "simplify 명령이 리뷰어 3개를 동시에 돌려 코드를 고쳐요",
-            "e": "코드 검토와 수정을 한꺼번에 해요",
-            "b": "변경 코드를 직접 검토",
-            "a": "리뷰 결과와 수정까지 완료"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/sUUSq_phZ4Y",
           "by": "CodenamePoshan",
           "title": "Build with Claude Code, then run Code Simplifier before opening your PR.",
@@ -5676,13 +5734,24 @@
             "b": "작동은 하나 복잡한 코드",
             "a": "같은 기능의 읽기 쉬운 코드"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/_H4mkD8ODJw",
+          "by": "Shahzaib A.",
+          "title": "100x Productivity with Claude Code Simplifier",
+          "sum": {
+            "f": "simplify 명령이 리뷰어 3개를 동시에 돌려 코드를 고쳐요",
+            "e": "코드 검토와 수정을 한꺼번에 해요",
+            "b": "변경 코드를 직접 검토",
+            "a": "리뷰 결과와 수정까지 완료"
+          }
         }
       ],
-      "stars": 49620,
-      "pushed_at": "2026-12-11T06:07:42Z",
-      "stars30": 2848,
+      "stars": 49679,
+      "pushed_at": "2026-12-12T04:07:03Z",
+      "stars30": 2754,
       "stars30_days": 30,
-      "sh_installs": 21427,
+      "sh_installs": 21493,
       "sh_week": 608,
       "readme_ko": [
         {
@@ -5731,27 +5800,26 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/IYg6CAR9wSE",
-          "by": "Resend",
-          "title": "Resend Connector: Email automations, topics, templates, and more",
-          "sum": {
-            "f": "Claude에서 Resend로 이메일을 보내고 관리해요",
-            "e": "이메일 발송·템플릿을 Claude로 처리해요",
-            "b": "Resend에 직접 들어가 작업",
-            "a": "Claude에서 메일 발송·자동화"
-          }
+          "url": "https://www.youtube.com/shorts/otoXNDFGGtI",
+          "by": "Deen",
+          "title": "Claude Code resends everything. Do this #Shorts"
         },
         {
-          "url": "https://www.youtube.com/shorts/4yMVLfSSFxs",
-          "by": "Blaze Guides",
-          "title": "Resend Email Honest Review 2026! - Is It Worth Using?"
+          "url": "https://www.youtube.com/shorts/vCzJyNAaChs",
+          "by": "Startupable with Enzo Cavalie",
+          "title": "Resend CEO: Claude Recommended Resend 67% of the Time. Here's Why #Shorts"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/h6uQwa6Nh5g",
+          "by": "Alex Liak",
+          "title": "Claude Code Skills, Part 20: Supabase, Clerk, Resend, n8n and DuckDB"
         }
       ],
-      "stars": 221,
-      "pushed_at": "2026-12-11T09:59:30Z",
-      "stars30": 10,
+      "stars": 223,
+      "pushed_at": "2026-12-11T21:39:55Z",
+      "stars30": 11,
       "stars30_days": 30,
-      "sh_installs": 25910,
+      "sh_installs": 25962,
       "sh_week": 304,
       "readme_ko": [
         {
@@ -5797,11 +5865,11 @@
         "\"한국어 감정 분석 모델 찾아서 이 리뷰 500개 돌려 줘\""
       ],
       "status": "published",
-      "stars": 11495,
-      "pushed_at": "2026-12-10T14:10:21Z",
-      "stars30": 166,
+      "stars": 11497,
+      "pushed_at": "2026-12-11T12:04:35Z",
+      "stars30": 160,
       "stars30_days": 30,
-      "sh_installs": 2990,
+      "sh_installs": 3003,
       "sh_week": 105,
       "readme_ko": [
         {
@@ -5859,9 +5927,9 @@
           "title": "Andrej Karpathy Skills A single CLAUDE.md file to improve Claude Code behavior, 215k Stars on GitHub"
         }
       ],
-      "stars": 240002,
+      "stars": 240258,
       "pushed_at": "2026-04-20T10:05:04Z",
-      "stars30": 8137,
+      "stars30": 8020,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -5908,16 +5976,16 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/cjkvMNlAOeU",
-          "by": "Makary Pro — AI Systems",
-          "title": "179K GitHub Stars: Plug prompts.chat Straight Into Claude Code via MCP"
+          "url": "https://www.youtube.com/shorts/pn7EtM5fd0s",
+          "by": "OIYO 테크픽",
+          "title": "프롬프트 모음을 클로드 코드에 붙이기 | prompts.chat #shorts"
         }
       ],
-      "stars": 179827,
-      "pushed_at": "2026-12-11T06:59:27Z",
-      "stars30": 2984,
+      "stars": 179883,
+      "pushed_at": "2026-12-12T07:00:13Z",
+      "stars30": 2955,
       "stars30_days": 30,
-      "sh_installs": 2777,
+      "sh_installs": 2780,
       "sh_week": 37,
       "plat": [
         "claude-code"
@@ -5973,11 +6041,11 @@
           }
         }
       ],
-      "stars": 162359,
-      "pushed_at": "2026-12-10T07:06:18Z",
-      "stars30": 14557,
+      "stars": 162774,
+      "pushed_at": "2026-12-12T04:07:23Z",
+      "stars30": 14541,
       "stars30_days": 30,
-      "sh_installs": 505260,
+      "sh_installs": 507527,
       "sh_week": 14042,
       "plat": [
         "claude-code"
@@ -6021,11 +6089,11 @@
         "설치하면 자동으로 적용됩니다."
       ],
       "status": "published",
-      "stars": 124112,
+      "stars": 124275,
       "pushed_at": "2026-12-03T05:46:19Z",
-      "stars30": 8958,
+      "stars30": 8290,
       "stars30_days": 30,
-      "sh_installs": 105033,
+      "sh_installs": 105598,
       "sh_week": 4595,
       "plat": [
         "claude-code"
@@ -6081,9 +6149,9 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/mWXMUM3KPeE",
-          "by": "CodenamePoshan",
-          "title": "Taste Skill: a Claude Code SKILL.md that fixes AI design slop."
+          "url": "https://www.youtube.com/shorts/cocDtPpMRw8",
+          "by": "Built By Alaa",
+          "title": "Taste: the free skill that gives Claude a designer's eye"
         },
         {
           "url": "https://www.youtube.com/shorts/F1FV0jxMl6Y",
@@ -6091,11 +6159,11 @@
           "title": "AI Taste Skill With Claude Code"
         }
       ],
-      "stars": 128135,
-      "pushed_at": "2026-12-11T03:57:32Z",
-      "stars30": 15138,
+      "stars": 128510,
+      "pushed_at": "2026-12-11T15:48:29Z",
+      "stars30": 14909,
       "stars30_days": 30,
-      "sh_installs": 890479,
+      "sh_installs": 894163,
       "sh_week": 29576,
       "plat": [
         "claude-code"
@@ -6140,14 +6208,14 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/EnKDklmG5ck",
-          "by": "CodenamePoshan",
-          "title": "Understand Anything is a Claude plugin that turns your codebase into an interactive map"
-        },
-        {
           "url": "https://www.youtube.com/shorts/Hj74EreV_X4",
           "by": "Hungry Labs",
           "title": "Understand Anything: Claude Code Plugin That Maps Any Codebase Into a Visual Knowledge Graph"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/EnKDklmG5ck",
+          "by": "CodenamePoshan",
+          "title": "Understand Anything is a Claude plugin that turns your codebase into an interactive map"
         },
         {
           "url": "https://www.youtube.com/shorts/s28N6BA79Ps",
@@ -6161,11 +6229,11 @@
           }
         }
       ],
-      "stars": 96161,
-      "pushed_at": "2026-12-08T08:00:12Z",
-      "stars30": 4275,
+      "stars": 96242,
+      "pushed_at": "2026-12-12T10:17:42Z",
+      "stars30": 4055,
       "stars30_days": 30,
-      "sh_installs": 6928,
+      "sh_installs": 6958,
       "sh_week": 258,
       "plat": [
         "claude-code"
@@ -6223,19 +6291,19 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/SUxoQethkIQ",
-          "by": "Fossy",
-          "title": "Claude Code + AI Agent = Effortless Job Applications (Career-Ops)"
+          "url": "https://www.youtube.com/shorts/kl9VDUdP540",
+          "by": "Lobsang Lama",
+          "title": "Claude just killed job boards (career-ops)"
         },
         {
-          "url": "https://www.youtube.com/shorts/MGzvgQdGg2w",
-          "by": "Devfinds",
-          "title": "career-ops: AI-powered job search system built on Claude Code. 14 skill"
+          "url": "https://www.youtube.com/shorts/8ATAuDpxh1I",
+          "by": "Tech On Cue",
+          "title": "career-ops Explained: Is It Right for You? (AI Job Search Agent, Fit Check)"
         }
       ],
-      "stars": 87895,
-      "pushed_at": "2026-12-11T09:31:41Z",
-      "stars30": 6147,
+      "stars": 88038,
+      "pushed_at": "2026-12-12T10:23:46Z",
+      "stars30": 6027,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -6295,11 +6363,11 @@
           "title": "Claude Code Can Now Read the Last 30 Days of Reddit, X and YouTube for Free - last30days"
         }
       ],
-      "stars": 83381,
-      "pushed_at": "2026-12-11T06:36:00Z",
-      "stars30": 16141,
+      "stars": 83668,
+      "pushed_at": "2026-12-12T06:32:51Z",
+      "stars30": 16322,
       "stars30_days": 30,
-      "sh_installs": 78817,
+      "sh_installs": 79339,
       "sh_week": 4402,
       "plat": [
         "claude-code"
@@ -6344,32 +6412,32 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/RzGR3pWn6ls",
-          "by": "GeekBun",
-          "title": "Claude Code Now Draws Diagrams Your Designer Won't Hate: Diagram Design (Free Skill) #Shorts"
-        },
-        {
           "url": "https://www.youtube.com/shorts/MNISkONXKIw",
           "by": "Beau Johnson",
           "title": "Diagram Design: Make Claude Code Draw Diagrams Like a Designer"
         },
         {
-          "url": "https://www.youtube.com/shorts/GdWN8l8KMyM",
-          "by": "비노 BeNo",
-          "title": "클로드 코드로 도식을 말로 그리는 무료 스킬 | 깃허브 별 6만 Diagram Design #shorts",
+          "url": "https://www.youtube.com/shorts/RzGR3pWn6ls",
+          "by": "GeekBun",
+          "title": "Claude Code Now Draws Diagrams Your Designer Won't Hate: Diagram Design (Free Skill) #Shorts"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/oIJCv4iy_ko",
+          "by": "WifiCoding",
+          "title": "Claude Code + Diagram Design = Editorial-Quality Diagrams in Your Brand",
           "sum": {
-            "f": "말로 시키면 도식을 그려 웹 파일로 만들어요",
-            "e": "발표용 도식을 말로 그려요",
-            "b": "도식을 직접 그림",
-            "a": "말하면 도식 파일이 생성"
+            "f": "브랜드 색에 맞춘 깔끔한 다이어그램을 그려줘요",
+            "e": "그림 스타일이 일관되게 나와요",
+            "b": "기본 파란 상자 도식",
+            "a": "브랜드 색의 깔끔한 도식"
           }
         }
       ],
-      "stars": 81445,
-      "pushed_at": "2026-12-10T22:19:00Z",
-      "stars30": 15124,
+      "stars": 81630,
+      "pushed_at": "2026-12-11T23:36:22Z",
+      "stars30": 15088,
       "stars30_days": 30,
-      "sh_installs": 43864,
+      "sh_installs": 44742,
       "sh_week": 4028,
       "plat": [
         "claude-code"
@@ -6415,17 +6483,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/1d3uOVakNBk",
-          "by": "Rohit Beria",
-          "title": "I Made Claude Write Like a Human Forever (Humanizer Skill Install Guide)",
-          "sum": {
-            "f": "Claude 글에서 AI 티 나는 표현을 없애주는 스킬이에요",
-            "e": "사람이 쓴 듯한 깔끔한 글이 나와요",
-            "b": "대시와 군더더기 가득한 이메일",
-            "a": "군더더기 없는 직접적인 글"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/XLgSv1OT5NY",
           "by": "Jack Roberts",
           "title": "humanizer is a free doc that makes Claude write like a human",
@@ -6437,16 +6494,27 @@
           }
         },
         {
+          "url": "https://www.youtube.com/shorts/1d3uOVakNBk",
+          "by": "Rohit Beria",
+          "title": "I Made Claude Write Like a Human Forever (Humanizer Skill Install Guide)",
+          "sum": {
+            "f": "Claude 글에서 AI 티 나는 표현을 없애주는 스킬이에요",
+            "e": "사람이 쓴 듯한 깔끔한 글이 나와요",
+            "b": "대시와 군더더기 가득한 이메일",
+            "a": "군더더기 없는 직접적인 글"
+          }
+        },
+        {
           "url": "https://www.youtube.com/shorts/8Ed229lgVTI",
           "by": "InstantHowTo",
           "title": "How To ADD HUMANIZER SKILL To Claude AI (QUICK & EASY) 2026"
         }
       ],
-      "stars": 79372,
+      "stars": 79733,
       "pushed_at": "2026-11-19T18:53:14Z",
-      "stars30": 11811,
+      "stars30": 11732,
       "stars30_days": 30,
-      "sh_installs": 16490,
+      "sh_installs": 16603,
       "sh_week": 860,
       "plat": [
         "claude-code"
@@ -6524,16 +6592,21 @@
           }
         },
         {
+          "url": "https://www.youtube.com/shorts/eSCywB7tK48",
+          "by": "Ayushman Pandita",
+          "title": "Claude 29 Marketing Skills!"
+        },
+        {
           "url": "https://www.youtube.com/shorts/HrmBmWGrUZ4",
           "by": "맥가이버 | 맥·AI 꿀팁",
           "title": "혼자 마케팅 막막할 때, 클로드에 붙이는 무료 스킬 53개 Marketing Skills"
         }
       ],
-      "stars": 65716,
-      "pushed_at": "2026-12-11T04:09:59Z",
-      "stars30": 6123,
+      "stars": 65876,
+      "pushed_at": "2026-12-11T18:26:58Z",
+      "stars30": 6085,
       "stars30_days": 30,
-      "sh_installs": 285613,
+      "sh_installs": 286660,
       "sh_week": 7876,
       "plat": [
         "claude-code"
@@ -6599,11 +6672,11 @@
           "title": "없는 논문을 출처로 붙이는 클로드, 참고문헌까지 점검하는 클로드 코드 스킬 묶음 | 깃허브 별 5.8만 학술 연구 스킬"
         }
       ],
-      "stars": 60419,
-      "pushed_at": "2026-12-11T09:57:33Z",
-      "stars30": 4061,
+      "stars": 60516,
+      "pushed_at": "2026-12-12T08:08:07Z",
+      "stars30": 3983,
       "stars30_days": 30,
-      "sh_installs": 12624,
+      "sh_installs": 12650,
       "sh_week": 265,
       "plat": [
         "claude-code"
@@ -6659,14 +6732,14 @@
           "title": "옵시디언 클로드코드로 개인비서를 만들 수 있을까?"
         },
         {
-          "url": "https://www.youtube.com/shorts/21nu5RzDHCE",
-          "by": "PICKIT",
-          "title": "클로드 코드 처음이라면 필수 설치 5가지 | 옵시디언 · 하이퍼프레임스 · 트레이딩 에이전트 · 옴니라우트 · 인스타 스킬"
+          "url": "https://www.youtube.com/shorts/YXbZGE8-45k",
+          "by": "트렌드코어 TRENDCORE",
+          "title": "모든 AI 하나로 연결하는 법 — 옵시디언 공식 AI 연결"
         }
       ],
-      "stars": 58032,
+      "stars": 58256,
       "pushed_at": "2026-11-26T17:50:16Z",
-      "stars30": 6456,
+      "stars30": 6540,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -6726,11 +6799,11 @@
           "title": "Hallmark: Free Claude Code Skill That Ends AI Slop"
         }
       ],
-      "stars": 69367,
+      "stars": 69608,
       "pushed_at": "2026-11-11T11:56:16Z",
-      "stars30": 16768,
+      "stars30": 16170,
       "stars30_days": 30,
-      "sh_installs": 152463,
+      "sh_installs": 153995,
       "sh_week": 10081,
       "plat": [
         "claude-code"
@@ -6776,14 +6849,14 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/KWihS4hz9oM",
-          "by": "Oddly Designed",
-          "title": "Claude Code vs. OpenAI Codex: 2026 Real-World Tests"
+          "url": "https://www.youtube.com/shorts/txHZItMF2Yg",
+          "by": "Lennox Saint",
+          "title": "Claude Code or Codex: which one should you pay for?"
         },
         {
-          "url": "https://www.youtube.com/shorts/tV5gLJU5I4s",
-          "by": "Built This Week",
-          "title": "Claude Code or Codex: which should you build with?"
+          "url": "https://www.youtube.com/shorts/RPs5WSsfM68",
+          "by": "Bitwise AI",
+          "title": "Run Claude Code and Codex Free on Your Mac"
         },
         {
           "url": "https://www.youtube.com/shorts/KW30ZrPNCtY",
@@ -6791,9 +6864,9 @@
           "title": "How To Use Codex Inside Claude Code"
         }
       ],
-      "stars": 35861,
+      "stars": 35860,
       "pushed_at": "2026-07-08T00:17:31Z",
-      "stars30": 824,
+      "stars30": 799,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -6858,18 +6931,13 @@
             "b": "세션마다 다 잊어버림",
             "a": "규칙과 구조를 계속 기억"
           }
-        },
-        {
-          "url": "https://www.youtube.com/shorts/VD93at0pdQg",
-          "by": "EditElevate",
-          "title": "agentmemory: your coding agent finally remembers you"
         }
       ],
-      "stars": 30875,
-      "pushed_at": "2026-12-10T12:41:24Z",
-      "stars30": 605,
+      "stars": 30889,
+      "pushed_at": "2026-12-12T10:28:31Z",
+      "stars30": 588,
       "stars30_days": 30,
-      "sh_installs": 12497,
+      "sh_installs": 12519,
       "sh_week": 186,
       "plat": [
         "claude-code"
@@ -6914,6 +6982,17 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/oPhvxJFUSBs",
+          "by": "AI Dev Minute",
+          "title": "28K Stars: See What Claude Code Is Really Doing (Claude HUD)",
+          "sum": {
+            "f": "Claude HUD가 작업 중인 상태를 화면 아래에 보여줘요",
+            "e": "도구·진행 상황을 실시간으로 봐요",
+            "b": "Claude가 뭘 하는지 안 보임",
+            "a": "사용 도구와 남은 공간이 보임"
+          }
+        },
+        {
           "url": "https://www.youtube.com/shorts/BSnlIG5QwHI",
           "by": "Prism Labs",
           "title": "Claude HUD: See Inside Claude Code in Real Time",
@@ -6928,16 +7007,11 @@
           "url": "https://www.youtube.com/shorts/cy6CkaUHVx0",
           "by": "Hey Engineers",
           "title": "Claude Code Power-User Setup: Claude HUD, Archon and Best Practices"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/N1vbiFzNiGc",
-          "by": "AI-Saddlebag",
-          "title": "Claude HUD: see your context and agents live under the prompt"
         }
       ],
-      "stars": 29373,
+      "stars": 29372,
       "pushed_at": "2026-12-08T23:16:42Z",
-      "stars30": 214,
+      "stars30": 200,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -6981,11 +7055,11 @@
         "\"설치된 스킬 목록 보여 줘\""
       ],
       "status": "published",
-      "stars": 31168,
+      "stars": 31189,
       "pushed_at": "2026-12-05T05:05:04Z",
-      "stars30": 1567,
+      "stars30": 1530,
       "stars30_days": 30,
-      "sh_installs": 2515,
+      "sh_installs": 2517,
       "sh_week": 22,
       "plat": [
         "claude-code"
@@ -7046,11 +7120,11 @@
           }
         }
       ],
-      "stars": 28490,
-      "pushed_at": "2026-12-09T19:55:25Z",
-      "stars30": 499,
+      "stars": 28519,
+      "pushed_at": "2026-12-12T10:24:09Z",
+      "stars30": 502,
       "stars30_days": 30,
-      "sh_installs": 51318,
+      "sh_installs": 51428,
       "sh_week": 622,
       "plat": [
         "claude-code"
@@ -7101,11 +7175,11 @@
           "title": "baoyu-skills - GitHub Trending Today"
         }
       ],
-      "stars": 28368,
+      "stars": 28379,
       "pushed_at": "2026-11-20T05:47:41Z",
-      "stars30": 915,
+      "stars30": 909,
       "stars30_days": 30,
-      "sh_installs": 35543,
+      "sh_installs": 35562,
       "sh_week": 147,
       "plat": [
         "claude-code"
@@ -7156,11 +7230,6 @@
           "title": "Claude Code + Compound Engineering + AGENTS.md = stop running same commands"
         },
         {
-          "url": "https://www.youtube.com/shorts/5jKSimpl-rs",
-          "by": "Alex Liak",
-          "title": "Claude Code Skills, Part 31: Context7, agent-browser, Compound Engineering, Frontend Slides, drawio"
-        },
-        {
           "url": "https://www.youtube.com/shorts/8YAb0imB0Ac",
           "by": "Sohum Patel | Settr",
           "title": "Compound engineering plugin by Every Inc, a Claude Code plugin that documents what it learns on each",
@@ -7170,13 +7239,18 @@
             "b": "매번 같은 맥락을 다시 설명",
             "a": "계획·검토·학습 기록의 순환"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/5jKSimpl-rs",
+          "by": "Alex Liak",
+          "title": "Claude Code Skills, Part 31: Context7, agent-browser, Compound Engineering, Frontend Slides, drawio"
         }
       ],
-      "stars": 26416,
-      "pushed_at": "2026-12-11T01:02:03Z",
-      "stars30": 398,
+      "stars": 26429,
+      "pushed_at": "2026-12-12T01:46:47Z",
+      "stars30": 403,
       "stars30_days": 30,
-      "sh_installs": 4405,
+      "sh_installs": 4412,
       "sh_week": 50,
       "plat": [
         "claude-code"
@@ -7221,26 +7295,21 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/1vIpKiWcPYY",
-          "by": "Daily SEO with Julian",
-          "title": "Claude SEO: Free Claude Code Skill for a Full SEO Audit in Minutes"
-        },
-        {
           "url": "https://www.youtube.com/shorts/iOTS0qnzfLY",
           "by": "Daniel Agrici",
           "title": "Claude SEO brain is here: the pro second brain for Claude Code SEO"
         },
         {
-          "url": "https://www.youtube.com/shorts/zhhBhKszFH8",
-          "by": "Codeapp",
-          "title": "Claude SEO: the free plugin that audits why Google isn't ranking your site"
+          "url": "https://www.youtube.com/shorts/1vIpKiWcPYY",
+          "by": "Daily SEO with Julian",
+          "title": "Claude SEO: Free Claude Code Skill for a Full SEO Audit in Minutes"
         }
       ],
-      "stars": 35431,
+      "stars": 35538,
       "pushed_at": "2026-12-01T02:24:56Z",
-      "stars30": 7509,
+      "stars30": 7254,
       "stars30_days": 30,
-      "sh_installs": 12254,
+      "sh_installs": 12319,
       "sh_week": 542,
       "plat": [
         "claude-code"
@@ -7293,14 +7362,9 @@
           "url": "https://www.youtube.com/shorts/UgV9I7a1kls",
           "by": "SkillDrop",
           "title": "SuperClaude framework, explained in 30 seconds #shorts"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/r3nJlx49hL0",
-          "by": "MichalKu",
-          "title": "SuperClaude is here - 3 Essential Tips for Claude Code"
         }
       ],
-      "stars": 23997,
+      "stars": 24000,
       "pushed_at": "2026-12-03T15:42:46Z",
       "stars30": 65,
       "stars30_days": 30,
@@ -7363,16 +7427,16 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/3GzJ-GDsLnA",
-          "by": "CodenamePoshan",
-          "title": "/brag: Turn Claude Code & Codex Projects Into Launch Videos"
+          "url": "https://www.youtube.com/shorts/vZx4N_yHDDQ",
+          "by": "MrRaoAI",
+          "title": "Brag: Claude Code skill makes your launch video #shorts"
         }
       ],
-      "stars": 23961,
+      "stars": 24044,
       "pushed_at": "2026-11-15T17:07:46Z",
-      "stars30": 2989,
+      "stars30": 2929,
       "stars30_days": 30,
-      "sh_installs": 28124,
+      "sh_installs": 28238,
       "sh_week": 1001,
       "plat": [
         "claude-code"
@@ -7415,11 +7479,11 @@
         "\"이 데이터로 작은 모델 파인튜닝 계획 짜 줘\""
       ],
       "status": "published",
-      "stars": 15170,
+      "stars": 15187,
       "pushed_at": "2026-10-11T02:56:34Z",
-      "stars30": 749,
+      "stars30": 722,
       "stars30_days": 30,
-      "sh_installs": 2842,
+      "sh_installs": 2855,
       "sh_week": 92,
       "plat": [
         "claude-code"
@@ -7499,14 +7563,14 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/iIi5AAjBEi0",
-          "by": "YourMotivationalbuddy",
-          "title": "Connect Apify to Claude Right Now"
+          "url": "https://www.youtube.com/shorts/2fvVnubgt0s",
+          "by": "Charlie Automates",
+          "title": "Apify + Claude Code + GHL = Unlimited Leads"
         }
       ],
-      "stars": 20318,
-      "pushed_at": "2026-12-11T09:02:36Z",
-      "stars30": 4683,
+      "stars": 20448,
+      "pushed_at": "2026-12-12T09:04:37Z",
+      "stars30": 4654,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -7568,11 +7632,11 @@
           "title": "아직도 AI 코딩 에이전트를 단순 코딩에만 쓰고 계신가요? | ConardLi/garden-skills"
         }
       ],
-      "stars": 16567,
+      "stars": 16607,
       "pushed_at": "2026-12-09T15:10:57Z",
-      "stars30": 1683,
+      "stars30": 1644,
       "stars30_days": 30,
-      "sh_installs": 11104,
+      "sh_installs": 11145,
       "sh_week": 322,
       "plat": [
         "claude-code"
@@ -7617,7 +7681,7 @@
       "status": "published",
       "stars": 12789,
       "pushed_at": "2026-09-11T02:11:09Z",
-      "stars30": 106,
+      "stars30": 101,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -7660,11 +7724,11 @@
         "설치하면 상황에 맞는 스킬이 자동 발동됩니다."
       ],
       "status": "published",
-      "stars": 12662,
-      "pushed_at": "2026-12-09T20:32:05Z",
-      "stars30": 352,
+      "stars": 12672,
+      "pushed_at": "2026-12-11T21:31:49Z",
+      "stars30": 344,
       "stars30_days": 30,
-      "sh_installs": 24701,
+      "sh_installs": 24716,
       "sh_week": 160,
       "plat": [
         "claude-code"
@@ -7720,6 +7784,11 @@
           }
         },
         {
+          "url": "https://www.youtube.com/shorts/s1nylhB09fw",
+          "by": "Tech On Cue",
+          "title": "Kami Explained: Is It Right for You? (AI Document Design, Fit Check)"
+        },
+        {
           "url": "https://www.youtube.com/shorts/56SILH-GVw4",
           "by": "DevDrop",
           "title": "Kami: Make AI Documents Look Like Real Designed Paper",
@@ -7731,11 +7800,11 @@
           }
         }
       ],
-      "stars": 12804,
+      "stars": 12816,
       "pushed_at": "2026-12-05T05:45:28Z",
-      "stars30": 306,
+      "stars30": 301,
       "stars30_days": 30,
-      "sh_installs": 14342,
+      "sh_installs": 14351,
       "sh_week": 119,
       "plat": [
         "claude-code"
@@ -7807,9 +7876,9 @@
           }
         }
       ],
-      "stars": 10509,
+      "stars": 9961,
       "pushed_at": "2026-12-08T17:24:54Z",
-      "stars30": -414,
+      "stars30": -1028,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -7859,11 +7928,11 @@
           "title": "Claude Ads: free ad account audit for Google, Meta and TikTok #shorts"
         }
       ],
-      "stars": 11701,
+      "stars": 11727,
       "pushed_at": "2026-12-02T00:01:44Z",
-      "stars30": 777,
+      "stars30": 762,
       "stars30_days": 30,
-      "sh_installs": 6158,
+      "sh_installs": 6186,
       "sh_week": 243,
       "plat": [
         "claude-code"
@@ -7914,19 +7983,19 @@
           "title": "Phone Harness Is a Free Open Source Tool That Lets Claude Code Use Your Phone Like a Real Person"
         },
         {
-          "url": "https://www.youtube.com/shorts/SkCvYgXETuY",
-          "by": "Between the Tokens",
-          "title": "What Is an AI Harness? Claude Code Explained"
-        },
-        {
           "url": "https://www.youtube.com/shorts/6jWP92l89kM",
           "by": "Prinon Turio",
           "title": "How to Audit Your Claude Code Setup With Harness Audit"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/SkCvYgXETuY",
+          "by": "Between the Tokens",
+          "title": "What Is an AI Harness? Claude Code Explained"
         }
       ],
-      "stars": 9452,
+      "stars": 9455,
       "pushed_at": "2026-09-28T05:19:20Z",
-      "stars30": 105,
+      "stars30": 103,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -7971,11 +8040,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/b9Zn_AwqKM8",
-          "by": "How-To Academy",
-          "title": "How to Make Game Mods With Claude Code (Universal Modder)"
-        },
-        {
           "url": "https://www.youtube.com/shorts/W7pcB1aUFT0",
           "by": "Tanish Choudhary",
           "title": "Universal Modder: Claude Code Mods Any PC Game | Day 13"
@@ -7986,11 +8050,11 @@
           "title": "클로드 코드로 게임 모드 만들기, GTA 속 마인크래프트까지"
         }
       ],
-      "stars": 10143,
-      "pushed_at": "2026-12-11T06:33:39Z",
-      "stars30": 552,
+      "stars": 10148,
+      "pushed_at": "2026-12-12T06:30:56Z",
+      "stars30": 521,
       "stars30_days": 30,
-      "sh_installs": 2603,
+      "sh_installs": 2616,
       "sh_week": 141,
       "plat": [
         "claude-code"
@@ -8040,11 +8104,11 @@
           "title": "기획서 쓰는 스킬 77개 - Product Manager Skills | 에이전트-026"
         }
       ],
-      "stars": 8332,
+      "stars": 8341,
       "pushed_at": "2026-12-11T00:14:52Z",
-      "stars30": 380,
+      "stars30": 360,
       "stars30_days": 30,
-      "sh_installs": 5140,
+      "sh_installs": 5148,
       "sh_week": 80,
       "plat": [
         "claude-code"
@@ -8105,11 +8169,11 @@
           "title": "🚀 Boost AI Productivity with Waza Python Script! @PyLouis #louispython #Waza"
         }
       ],
-      "stars": 7717,
-      "pushed_at": "2026-12-06T10:24:42Z",
-      "stars30": 165,
+      "stars": 7721,
+      "pushed_at": "2026-12-11T11:05:31Z",
+      "stars30": 152,
       "stars30_days": 30,
-      "sh_installs": 19572,
+      "sh_installs": 19581,
       "sh_week": 89,
       "plat": [
         "claude-code"
@@ -8153,9 +8217,9 @@
         "\"이 글 사람이 쓴 것처럼 다듬어 줘\""
       ],
       "status": "published",
-      "stars": 7025,
+      "stars": 7037,
       "pushed_at": "2026-12-09T13:50:11Z",
-      "stars30": 526,
+      "stars30": 523,
       "stars30_days": 30,
       "pick": "AI로 쓴 한글을 내보내기 전에 꼭 거치게 되는 도구. 한국인 제작.",
       "plat": [
@@ -8202,30 +8266,30 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/YiGKzx-ZedU",
-          "by": "TheSkillDrop",
-          "title": "Claude Code Makes Your Own Website Images. No More Stock Photos - GPT Image 2 Skill",
+          "url": "https://www.youtube.com/shorts/yhpP0MU_sVw",
+          "by": "Grace Frank",
+          "title": "I Connected Claude Code to ChatGPT Image Gen 2 — and Claude is a Better Image Prompter Than Me"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/OR1dvAjsUwo",
+          "by": "Pablo Valdivia",
+          "title": "How do i Connect Claude to Chat GPT Image 2/2.5",
           "sum": {
-            "f": "Claude Code가 웹사이트용 이미지를 직접 만들어 줘요",
-            "e": "스톡 사진 없이 내 이미지를 얻어요",
-            "b": "웹사이트에 스톡 사진 사용",
-            "a": "설명하면 이미지를 생성·수정"
+            "f": "Claude로 GPT 이미지 모델의 광고 이미지를 만들어요",
+            "e": "제품 사진으로 광고 이미지가 나와요",
+            "b": "광고 이미지를 직접 제작",
+            "a": "Claude에 시키면 광고 10장 생성"
           }
         },
         {
           "url": "https://www.youtube.com/shorts/nng9SyelQSM",
           "by": "Noe Varner | AI Automation",
           "title": "Claude Code + ChatGPT Image 2 = Unlimited Image Ads"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/yhpP0MU_sVw",
-          "by": "Grace Frank",
-          "title": "I Connected Claude Code to ChatGPT Image Gen 2 — and Claude is a Better Image Prompter Than Me"
         }
       ],
-      "stars": 6332,
+      "stars": 6336,
       "pushed_at": "2026-11-08T22:34:08Z",
-      "stars30": 271,
+      "stars30": 258,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -8270,11 +8334,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/lOd5mBQ5fMw",
-          "by": "Ilm Initiative",
-          "title": "LinkedIn Skills Explained: 12 Claude Code Skills for LinkedIn Posts (Open Source)"
-        },
-        {
           "url": "https://www.youtube.com/shorts/lOGMWv8WRqI",
           "by": "Rakhul Karthick",
           "title": "12 free LinkedIn skills for Claude Code",
@@ -8284,13 +8343,18 @@
             "b": "링크드인 글을 직접 씀",
             "a": "인터뷰 후 주간 글을 대신 작성"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/lOd5mBQ5fMw",
+          "by": "Ilm Initiative",
+          "title": "LinkedIn Skills Explained: 12 Claude Code Skills for LinkedIn Posts (Open Source)"
         }
       ],
-      "stars": 6526,
+      "stars": 6545,
       "pushed_at": "2026-12-08T11:04:59Z",
-      "stars30": 709,
+      "stars30": 702,
       "stars30_days": 30,
-      "sh_installs": 2410,
+      "sh_installs": 2425,
       "sh_week": 110,
       "plat": [
         "claude-code"
@@ -8335,14 +8399,14 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/H2sHLkai6gc",
+          "by": "Pinto | AI news & tools",
+          "title": "Claude Code logo design: the free skill that stops and asks"
+        },
+        {
           "url": "https://www.youtube.com/shorts/Qtq6gS7iLbo",
           "by": "Lodestar",
           "title": "Claude Just Killed Logo Designers? 🤯 The AI Design Revolution Is Here"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/l1zIxCMM2FE",
-          "by": "Ryan Simpson",
-          "title": "Turn Claude into a logo designer (free GitHub repo)"
         },
         {
           "url": "https://www.youtube.com/shorts/TF_O19hps9k",
@@ -8350,11 +8414,11 @@
           "title": "Logo design with Claude Design"
         }
       ],
-      "stars": 9096,
+      "stars": 9158,
       "pushed_at": "2026-12-07T13:44:54Z",
-      "stars30": 2608,
+      "stars30": 2510,
       "stars30_days": 30,
-      "sh_installs": 5694,
+      "sh_installs": 5805,
       "sh_week": 894,
       "plat": [
         "claude-code"
@@ -8404,9 +8468,9 @@
           "title": "Stop Building An Obsidian Second Brain"
         }
       ],
-      "stars": 5639,
-      "pushed_at": "2026-12-11T09:59:54Z",
-      "stars30": 370,
+      "stars": 5649,
+      "pushed_at": "2026-12-11T11:30:46Z",
+      "stars30": 354,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -8451,32 +8515,21 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/M6zCrdQfFIs",
-          "by": "Claudical",
-          "title": "AI 답변이 길어서 끝까지 안 읽었다면, Claude Code에게 그래프, 영상으로 설명받으세요 | Answer me with HTML"
+          "url": "https://www.youtube.com/shorts/Ur9TDycU3LE",
+          "by": "BarbuPrime IA | Claude Code Vs Codex",
+          "title": "Claude Code responde con una página en vez de un muro de texto (Answer me with HTML)"
         },
         {
           "url": "https://www.youtube.com/shorts/ngc8BghrFT0",
           "by": "Ilm Initiative",
           "title": "Answer Me With HTML Explained: Readable One Page Answers From Your Agent (Open Source)"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/YsoBhRkNOs0",
-          "by": "Solo AI Stack",
-          "title": "Why Use 'Answer Me with HTML' to Prototype Is Easier Than You Think",
-          "sum": {
-            "f": "한 번 요청으로 작동하는 HTML 시안을 만들어줘요",
-            "e": "브라우저에서 바로 열리는 시안이에요",
-            "b": "시안 만들려면 디자인 툴",
-            "a": "프롬프트 하나로 HTML 프로토타입"
-          }
         }
       ],
-      "stars": 6923,
+      "stars": 6937,
       "pushed_at": "2026-12-09T19:54:28Z",
-      "stars30": 718,
+      "stars30": 696,
       "stars30_days": 30,
-      "sh_installs": 9937,
+      "sh_installs": 9962,
       "sh_week": 407,
       "plat": [
         "claude-code"
@@ -8519,11 +8572,11 @@
         "\"toss.im 디자인 시스템 뽑아 줘\""
       ],
       "status": "published",
-      "stars": 5311,
+      "stars": 5315,
       "pushed_at": "2026-12-09T06:27:50Z",
-      "stars30": 288,
+      "stars30": 269,
       "stars30_days": 30,
-      "sh_installs": 3870,
+      "sh_installs": 3882,
       "sh_week": 102,
       "plat": [
         "claude-code"
@@ -8584,11 +8637,11 @@
           "title": "Scroll Craft, Motion Skills: 3 Claude Code skills for websites that move"
         }
       ],
-      "stars": 6228,
+      "stars": 6280,
       "pushed_at": "2026-09-30T13:31:42Z",
-      "stars30": 1348,
+      "stars30": 1333,
       "stars30_days": 30,
-      "sh_installs": 2583,
+      "sh_installs": 2627,
       "sh_week": 185,
       "plat": [
         "claude-code"
@@ -8644,9 +8697,9 @@
           }
         }
       ],
-      "stars": 4397,
+      "stars": 4398,
       "pushed_at": "2026-12-08T21:54:13Z",
-      "stars30": 259,
+      "stars30": 258,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -8696,19 +8749,19 @@
           "title": "pstack + Claude Code: One Command to Plan, Verify and Fix"
         },
         {
-          "url": "https://www.youtube.com/shorts/C9Gu8nZMucQ",
-          "by": "AI Dive",
-          "title": "When a pstack proof in Claude Code is worth it, and what it costs you"
+          "url": "https://www.youtube.com/shorts/E_IingCcLU0",
+          "by": "Barbellsoft",
+          "title": "Make Claude Code change fewer lines with Cursor's free pstack plugin"
         },
         {
-          "url": "https://www.youtube.com/shorts/ouqPrcjCj1I",
-          "by": "Everyone Needs A Samwise",
-          "title": "pstack-claude: Fact or Hype? (tested)"
+          "url": "https://www.youtube.com/shorts/lVVgYJ4yDqc",
+          "by": "Renato Dinis | Build With AI",
+          "title": "pstack Makes Claude Prove Its Fixes. Who Checks It?"
         }
       ],
-      "stars": 5483,
+      "stars": 5511,
       "pushed_at": "2026-12-10T16:21:59Z",
-      "stars30": 1271,
+      "stars30": 1272,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -8758,11 +8811,11 @@
           "title": "Read Less: Claude Builds Your Obsidian Wiki in 3 Prompts (Karpathy's LLM Wiki)"
         }
       ],
-      "stars": 3935,
+      "stars": 3951,
       "pushed_at": "2026-12-11T05:50:46Z",
-      "stars30": 226,
+      "stars30": 235,
       "stars30_days": 30,
-      "sh_installs": 4270,
+      "sh_installs": 4276,
       "sh_week": 25,
       "plat": [
         "claude-code"
@@ -8818,9 +8871,9 @@
           }
         }
       ],
-      "stars": 3303,
+      "stars": 3305,
       "pushed_at": "2026-11-18T07:37:51Z",
-      "stars30": 148,
+      "stars30": 143,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -8885,11 +8938,11 @@
           "d": "구글이 보는 속도 지표를 개선해요"
         }
       ],
-      "stars": 3199,
+      "stars": 3241,
       "pushed_at": "2026-08-24T21:07:36Z",
-      "stars30": 132,
+      "stars30": 170,
       "stars30_days": 30,
-      "sh_installs": 43368,
+      "sh_installs": 43565,
       "sh_week": 1818,
       "plat": [
         "claude-code"
@@ -8939,9 +8992,9 @@
           "title": "Pro Workflow: Claude Code That Learns From Your Corrections"
         }
       ],
-      "stars": 2984,
-      "pushed_at": "2026-09-29T10:12:13Z",
-      "stars30": 35,
+      "stars": 2985,
+      "pushed_at": "2026-12-11T23:19:11Z",
+      "stars30": 33,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -8996,8 +9049,8 @@
           "title": "MemSearch: OpenClaw's long-term memory"
         }
       ],
-      "stars": 3036,
-      "pushed_at": "2026-12-11T09:31:46Z",
+      "stars": 3042,
+      "pushed_at": "2026-12-11T11:07:54Z",
       "stars30": 180,
       "stars30_days": 30,
       "plat": [
@@ -9041,11 +9094,11 @@
         "\"이 사업 아이디어 린 캔버스로 정리해 줘\""
       ],
       "status": "published",
-      "stars": 3320,
+      "stars": 3370,
       "pushed_at": "2026-11-30T18:38:27Z",
-      "stars30": 656,
+      "stars30": 700,
       "stars30_days": 30,
-      "sh_installs": 12938,
+      "sh_installs": 13040,
       "sh_week": 499,
       "plat": [
         "claude-code"
@@ -9118,10 +9171,10 @@
           "title": "Your prompt file is two thousand lines. Claude ignores most of it. | cbrock84/headcount"
         }
       ],
-      "stars": 2628,
+      "stars": 2627,
       "pushed_at": "2026-12-01T00:50:02Z",
-      "stars30": 53,
-      "stars30_days": 12,
+      "stars30": 52,
+      "stars30_days": 13,
       "plat": [
         "claude-code"
       ],
@@ -9176,9 +9229,9 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/cbmLgJ8G2dA",
-          "by": "Architecture by Farhan",
-          "title": "Claude Agents as Code: Anthropic's New Terraform Provider"
+          "url": "https://www.youtube.com/shorts/ZoOK4qZaLGk",
+          "by": "TechPathway",
+          "title": "Claude Code with Terraform | Quick Explainer | English"
         },
         {
           "url": "https://www.youtube.com/shorts/Ykeaxmg4PAo",
@@ -9186,11 +9239,11 @@
           "title": "Manage Claude With Code: Terraform Provider Beta #Shorts"
         }
       ],
-      "stars": 2532,
+      "stars": 2534,
       "pushed_at": "2026-11-19T12:30:08Z",
-      "stars30": 72,
+      "stars30": 74,
       "stars30_days": 30,
-      "sh_installs": 8881,
+      "sh_installs": 8912,
       "sh_week": 225,
       "plat": [
         "claude-code"
@@ -9233,9 +9286,9 @@
         "\"오늘 새로 나온 AI 용어 정리해 줘\""
       ],
       "status": "published",
-      "stars": 2280,
+      "stars": 2284,
       "pushed_at": "2026-11-26T09:50:42Z",
-      "stars30": 127,
+      "stars30": 121,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9285,7 +9338,7 @@
           "title": "Claude Code Settings: 3 That Stop Long Runs Getting Stuck"
         }
       ],
-      "stars": 1695,
+      "stars": 1696,
       "pushed_at": "2026-12-09T08:49:12Z",
       "stars30": 18,
       "stars30_days": 30,
@@ -9342,9 +9395,9 @@
           "title": "hivemind demo"
         }
       ],
-      "stars": 1672,
+      "stars": 1673,
       "pushed_at": "2026-11-11T13:39:16Z",
-      "stars30": 21,
+      "stars30": 19,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9387,9 +9440,9 @@
         "\"/brooks-lint 검토\""
       ],
       "status": "published",
-      "stars": 1615,
-      "pushed_at": "2026-12-07T13:30:27Z",
-      "stars30": 44,
+      "stars": 1617,
+      "pushed_at": "2026-12-12T09:23:42Z",
+      "stars30": 45,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9450,9 +9503,9 @@
           }
         }
       ],
-      "stars": 1652,
+      "stars": 1653,
       "pushed_at": "2026-12-06T20:46:44Z",
-      "stars30": 92,
+      "stars30": 87,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9496,7 +9549,7 @@
         "설치하면 자동. 바로 한국어가 달라져요."
       ],
       "status": "published",
-      "stars": 1568,
+      "stars": 1570,
       "pushed_at": "2026-08-23T01:09:21Z",
       "stars30": 72,
       "stars30_days": 30,
@@ -9555,9 +9608,9 @@
           }
         }
       ],
-      "stars": 2290,
+      "stars": 2299,
       "pushed_at": "2026-12-11T02:04:47Z",
-      "stars30": 511,
+      "stars30": 505,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9603,38 +9656,26 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/jTzm_UTB80c",
-          "by": "Code with Beto",
-          "title": "Claude Code can now use iOS simulators to make sure you app works correctly #claudecode #vibecoding",
-          "sum": {
-            "f": "Claude가 아이폰 시뮬레이터를 직접 조작해 앱을 확인해요",
-            "e": "앱 화면 확인과 수정을 AI가 해요",
-            "b": "화면 확인마다 다시 요청",
-            "a": "AI가 화면을 확인하고 고쳐요"
-          }
+          "url": "https://www.youtube.com/shorts/-l_HO4z2sO4",
+          "by": "AI Dev Minute",
+          "title": "Watch Claude Test Your iPhone App: the iOS Simulator Pane in Claude Code Desktop"
         },
         {
-          "url": "https://www.youtube.com/shorts/--0_5Itmxns",
-          "by": "ShowTake",
-          "title": "Claude Code drives the iOS Simulator. ShowTake films it. #Shorts"
+          "url": "https://www.youtube.com/shorts/6CcCr2Rd_p8",
+          "by": "Flowdeck",
+          "title": "How to stream iOS simulator logs to your AI coding agent"
         },
         {
-          "url": "https://www.youtube.com/shorts/nbgGxzOMqpg",
-          "by": "Antoine van der Lee",
-          "title": "I Put the iOS Simulator in Cursor, Claude Code & Codex",
-          "sum": {
-            "f": "iOS 시뮬레이터를 Cursor 같은 AI 도구 안에서 띄워요",
-            "e": "앱 화면을 보며 수정 요청을 보내요",
-            "b": "시뮬레이터를 따로 열어 확인",
-            "a": "AI 도구 안에서 피드백 전달"
-          }
+          "url": "https://www.youtube.com/shorts/ZDUbjkT4hUI",
+          "by": "MobAI",
+          "title": "12 iOS simulators, 12 Claude Code agents, one 16 GB MacBook"
         }
       ],
-      "stars": 1360,
+      "stars": 1361,
       "pushed_at": "2026-11-08T15:21:32Z",
-      "stars30": 43,
+      "stars30": 40,
       "stars30_days": 30,
-      "sh_installs": 2583,
+      "sh_installs": 2592,
       "sh_week": 31,
       "plat": [
         "claude-code"
@@ -9684,9 +9725,15 @@
           "title": "This Free Claude Skill Makes Animated Videos"
         },
         {
-          "url": "https://www.youtube.com/shorts/IQafCzwq2ic",
-          "by": "Kevin Teng | AI For Business",
-          "title": "Animated Websites for Free With Claude Code (3 Tools)"
+          "url": "https://www.youtube.com/shorts/wRQjaZg6RKk",
+          "by": "Nick Automates",
+          "title": "How to Create Viral Animated Videos with Claude Code in 66 Different Styles",
+          "sum": {
+            "f": "스킬 하나로 66가지 스타일의 설명 애니메이션을 만들어요",
+            "e": "아이디어만 말하면 목소리 입힌 영상이 나와요",
+            "b": "애니메이션 영상 제작이 어려움",
+            "a": "스타일 선택 후 영상 자동 제작"
+          }
         },
         {
           "url": "https://www.youtube.com/shorts/2cRvM85Lsp8",
@@ -9694,9 +9741,9 @@
           "title": "Make Animated Shorts With Claude"
         }
       ],
-      "stars": 2917,
+      "stars": 2931,
       "pushed_at": "2026-10-05T20:31:48Z",
-      "stars30": 1182,
+      "stars30": 1160,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9742,7 +9789,7 @@
       "status": "published",
       "stars": 770,
       "pushed_at": "2026-12-07T06:06:10Z",
-      "stars30": -100,
+      "stars30": -101,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9798,9 +9845,9 @@
           }
         }
       ],
-      "stars": 1222,
-      "pushed_at": "2026-12-11T09:39:23Z",
-      "stars30": 90,
+      "stars": 1223,
+      "pushed_at": "2026-12-12T03:33:18Z",
+      "stars30": 87,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9851,9 +9898,9 @@
           "title": "클로드로 캡컷 영상 편집자 만든 공대생"
         }
       ],
-      "stars": 1344,
+      "stars": 1352,
       "pushed_at": "2026-12-07T16:06:24Z",
-      "stars30": 195,
+      "stars30": 192,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -9912,11 +9959,11 @@
           }
         }
       ],
-      "stars": 43196,
+      "stars": 43301,
       "pushed_at": "2026-12-11T04:30:39Z",
-      "stars30": 4315,
+      "stars30": 4289,
       "stars30_days": 30,
-      "sh_installs": 4768424,
+      "sh_installs": 4780831,
       "sh_week": 108632,
       "sh_url": "https://skills.sh/vercel-labs/skills/find-skills",
       "plat": [
@@ -10006,16 +10053,16 @@
           "title": "Matt Pocock Skills vs Superpowers: Which One? (Claude Code)"
         },
         {
-          "url": "https://www.youtube.com/shorts/_xezP3v3gAA",
-          "by": "Tech On Cue",
-          "title": "Matt Pocock Skills Explained: Is It Right for You? (Agent Skills, Fit Check)"
+          "url": "https://www.youtube.com/shorts/wzNpD-0-nqg",
+          "by": "Lib Drop",
+          "title": "Matt Pocock Skills: Claude Code changed 14 files for one toggle"
         }
       ],
-      "stars": 344712,
-      "pushed_at": "2026-12-10T09:16:14Z",
-      "stars30": 23812,
+      "stars": 345283,
+      "pushed_at": "2026-12-12T09:21:12Z",
+      "stars30": 23209,
       "stars30_days": 30,
-      "sh_installs": 1699300,
+      "sh_installs": 1704184,
       "sh_week": 39604,
       "sh_url": "https://skills.sh/mattpocock/skills/grill-me",
       "plat": [
@@ -10088,11 +10135,11 @@
           "title": "HyperFrames: Make Videos from HTML With Claude Code (Free)"
         }
       ],
-      "stars": 98539,
-      "pushed_at": "2026-12-11T10:05:13Z",
-      "stars30": 16226,
+      "stars": 98884,
+      "pushed_at": "2026-12-12T10:30:13Z",
+      "stars30": 15946,
       "stars30_days": 30,
-      "sh_installs": 1900807,
+      "sh_installs": 1911052,
       "sh_week": 90542,
       "sh_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-cli",
       "plat": [
@@ -10166,22 +10213,16 @@
           "title": "Claude Code Skills, Part 31: Context7, agent-browser, Compound Engineering, Frontend Slides, drawio"
         },
         {
-          "url": "https://www.youtube.com/shorts/beTO7VCHBlM",
-          "by": "TheSkillDrop",
-          "title": "Let Claude Code Click Through Your Website and Test It for Free - Vercel agent-browser",
-          "sum": {
-            "f": "Claude가 내 웹사이트를 클릭하며 테스트해줘요",
-            "e": "예약 흐름을 AI가 직접 시험해요",
-            "b": "사이트 테스트를 손으로 함",
-            "a": "AI가 버튼 눌러 단계별 테스트"
-          }
+          "url": "https://www.youtube.com/shorts/h-eSCnwFVE4",
+          "by": "Lib Drop",
+          "title": "agent-browser: let Claude Code test its own pages (24 + 12 = 2412?)"
         }
       ],
-      "stars": 56082,
-      "pushed_at": "2026-12-11T01:54:36Z",
-      "stars30": 6885,
+      "stars": 56144,
+      "pushed_at": "2026-12-12T07:52:50Z",
+      "stars30": 6242,
       "stars30_days": 30,
-      "sh_installs": 1989032,
+      "sh_installs": 2008036,
       "sh_week": 120000,
       "sh_url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
       "plat": [
@@ -10235,11 +10276,11 @@
       "added": "2026-10-31",
       "sh_source": "flowkit-labs/skills",
       "status": "published",
-      "stars": 56,
+      "stars": 58,
       "pushed_at": "2026-11-17T12:40:49Z",
-      "stars30": 21,
+      "stars30": 22,
       "stars30_days": 30,
-      "sh_installs": 1738157,
+      "sh_installs": 1738185,
       "sh_week": 100065,
       "sh_url": "https://skills.sh/flowkit-labs/skills/reddit-automation",
       "plat": [
@@ -10290,11 +10331,11 @@
       "added": "2026-10-31",
       "sh_source": "designed-by-ai/skills",
       "status": "published",
-      "stars": 60,
+      "stars": 61,
       "pushed_at": "2026-12-01T08:00:09Z",
       "stars30": 30,
       "stars30_days": 30,
-      "sh_installs": 1946785,
+      "sh_installs": 1967834,
       "sh_week": 134993,
       "sh_url": "https://skills.sh/designed-by-ai/skills/design-mobile-apps",
       "plat": [
@@ -10345,11 +10386,11 @@
       "added": "2026-10-31",
       "sh_source": "vercel-labs/agent-skills",
       "status": "published",
-      "stars": 35802,
-      "pushed_at": "2026-11-20T19:20:13Z",
-      "stars30": 1951,
+      "stars": 35833,
+      "pushed_at": "2026-12-11T12:34:38Z",
+      "stars30": 1918,
       "stars30_days": 30,
-      "sh_installs": 980404,
+      "sh_installs": 983048,
       "sh_week": 20421,
       "sh_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
       "plat": [
@@ -10404,11 +10445,11 @@
       "added": "2026-10-31",
       "sh_source": "remotion-dev/skills",
       "status": "published",
-      "stars": 9140,
+      "stars": 9179,
       "pushed_at": "2026-12-07T10:56:44Z",
-      "stars30": 2345,
+      "stars30": 2310,
       "stars30_days": 30,
-      "sh_installs": 1057662,
+      "sh_installs": 1065432,
       "sh_week": 63110,
       "sh_url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
       "plat": [
@@ -10464,11 +10505,11 @@
       "added": "2026-10-31",
       "sh_source": "microsoft/azure-skills",
       "status": "published",
-      "stars": 1706,
+      "stars": 1709,
       "pushed_at": "2026-12-10T18:47:29Z",
-      "stars30": 70,
+      "stars30": 73,
       "stars30_days": 30,
-      "sh_installs": 880249,
+      "sh_installs": 889520,
       "sh_week": 22187,
       "sh_url": "https://skills.sh/microsoft/azure-skills/microsoft-foundry",
       "plat": [
@@ -10523,11 +10564,11 @@
       "added": "2026-10-31",
       "sh_source": "google/agents-cli",
       "status": "published",
-      "stars": 6554,
+      "stars": 6561,
       "pushed_at": "2026-12-09T17:01:01Z",
-      "stars30": 218,
+      "stars30": 222,
       "stars30_days": 30,
-      "sh_installs": 628649,
+      "sh_installs": 631610,
       "sh_week": 14158,
       "sh_url": "https://skills.sh/google/agents-cli/google-agents-cli-adk-code",
       "plat": [
@@ -10585,7 +10626,7 @@
       "pushed_at": "2026-11-20T16:26:17Z",
       "stars30": 6,
       "stars30_days": 30,
-      "sh_installs": 515834,
+      "sh_installs": 516067,
       "sh_week": 5004,
       "sh_url": "https://skills.sh/lllllllama/rigorpilot-skills/paper-context-resolver",
       "plat": [
@@ -10644,7 +10685,7 @@
       "pushed_at": "2026-05-15T10:59:51Z",
       "stars30": 11,
       "stars30_days": 30,
-      "sh_installs": 458877,
+      "sh_installs": 459193,
       "sh_week": 2723,
       "sh_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/video-edit",
       "plat": [
@@ -10701,9 +10742,9 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/W018nhBigno",
-          "by": "TheSkillDrop",
-          "title": "3 Emil Kowalski Skills for Claude Code You Probably Missed: Choreograph, Remove Animations, Break UI"
+          "url": "https://www.youtube.com/shorts/8U6GmO3b_PY",
+          "by": "Tech On Cue",
+          "title": "Emil Kowalski Skills Explained: Is It Right for You? (Agent Design Taste, Fit Check)"
         },
         {
           "url": "https://www.youtube.com/shorts/U-b1V9tS7Lk",
@@ -10711,16 +10752,16 @@
           "title": "Emil Kowalski Skills Review: Is It Worth It for AI Coding & UI Design?"
         },
         {
-          "url": "https://www.youtube.com/shorts/8U6GmO3b_PY",
-          "by": "Tech On Cue",
-          "title": "Emil Kowalski Skills Explained: Is It Right for You? (Agent Design Taste, Fit Check)"
+          "url": "https://www.youtube.com/shorts/W018nhBigno",
+          "by": "TheSkillDrop",
+          "title": "3 Emil Kowalski Skills for Claude Code You Probably Missed: Choreograph, Remove Animations, Break UI"
         }
       ],
-      "stars": 64616,
+      "stars": 64846,
       "pushed_at": "2026-12-10T17:31:56Z",
-      "stars30": 8783,
+      "stars30": 8693,
       "stars30_days": 30,
-      "sh_installs": 528265,
+      "sh_installs": 531288,
       "sh_week": 21887,
       "sh_url": "https://skills.sh/emilkowalski/skills/emil-design-eng",
       "plat": [
@@ -10772,10 +10813,10 @@
       "sh_source": "prisma/skills",
       "status": "published",
       "stars": 85,
-      "pushed_at": "2026-12-09T17:50:15Z",
+      "pushed_at": "2026-12-11T11:08:31Z",
       "stars30": 5,
       "stars30_days": 30,
-      "sh_installs": 476703,
+      "sh_installs": 478224,
       "sh_week": 12458,
       "sh_url": "https://skills.sh/prisma/skills/prisma-client-api",
       "plat": [
@@ -10871,16 +10912,16 @@
           "title": "Claude Code + Impeccable: I Fixed This AI Landing Page Using Only Commands"
         },
         {
-          "url": "https://www.youtube.com/shorts/HFe5sQZr1U0",
-          "by": "Nuno Tavares | AI News & AI Tools",
-          "title": "Impeccable Skill: Fix AI Slop Websites in Claude Code"
+          "url": "https://www.youtube.com/shorts/BinXd_3RJHE",
+          "by": "TheSkillDrop",
+          "title": "UI UX Pro Max, Impeccable, Emil Kowalski: 3 Claude Code skills for non-designers"
         }
       ],
-      "stars": 125196,
-      "pushed_at": "2026-12-11T07:16:44Z",
-      "stars30": 17601,
+      "stars": 125587,
+      "pushed_at": "2026-12-12T10:07:35Z",
+      "stars30": 17251,
       "stars30_days": 30,
-      "sh_installs": 477970,
+      "sh_installs": 480749,
       "sh_week": 17955,
       "sh_url": "https://skills.sh/pbakaus/impeccable/impeccable",
       "plat": [
@@ -10942,21 +10983,21 @@
           "title": "클로드 코드·코덱스, 한 화면에서 다 쓰는 앱 | 티쓰리 코드·오르카"
         },
         {
+          "url": "https://www.youtube.com/shorts/QOnDuKNiL2c",
+          "by": "패스트캠퍼스",
+          "title": "오르카가 뭐에요?"
+        },
+        {
           "url": "https://www.youtube.com/shorts/HKEygSb-f9I",
           "by": "비노 BeNo",
           "title": "클로드 코드를 알아서 돌리는 Orca 봇 | 정한 시간에 일하고 보고하는 오르카 새 기능 (깃허브 별 13만) #shorts"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/knUhJkkz1DU",
-          "by": "마일드코드",
-          "title": "슬랙 한마디로 일 맡기는 오르카 봇 #클로드코드 #코덱스 #AI에이전트 #오픈소스 #AI코딩"
         }
       ],
-      "stars": 174480,
-      "pushed_at": "2026-12-11T10:05:26Z",
-      "stars30": 53038,
+      "stars": 176697,
+      "pushed_at": "2026-12-12T10:30:26Z",
+      "stars30": 54250,
       "stars30_days": 30,
-      "sh_installs": 370209,
+      "sh_installs": 370388,
       "sh_week": 2729,
       "sh_url": "https://skills.sh/stablyai/orca/orca-cli",
       "plat": [
@@ -11009,10 +11050,10 @@
       "sh_source": "neondatabase/agent-skills",
       "status": "published",
       "stars": 122,
-      "pushed_at": "2026-12-11T02:58:36Z",
+      "pushed_at": "2026-12-11T20:16:58Z",
       "stars30": 10,
       "stars30_days": 30,
-      "sh_installs": 333130,
+      "sh_installs": 333801,
       "sh_week": 5419,
       "sh_url": "https://skills.sh/neondatabase/agent-skills/neon-postgres",
       "plat": [
@@ -11140,11 +11181,11 @@
           }
         }
       ],
-      "stars": 2179,
+      "stars": 2182,
       "pushed_at": "2026-12-06T02:43:52Z",
-      "stars30": 233,
+      "stars30": 221,
       "stars30_days": 30,
-      "sh_installs": 292499,
+      "sh_installs": 293762,
       "sh_week": 12987,
       "sh_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-generate",
       "plat": [
@@ -11202,16 +11243,16 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/JHtG6wv-5fA",
-          "by": "Frank Andrade",
-          "title": "Free Claude AI tutor that quizzes you"
+          "url": "https://www.youtube.com/shorts/a6Y_xM62kq8",
+          "by": "Cindy Zhu",
+          "title": "If learning hard topics bores you, this free Claude skill turns any subject into slides, quizze"
         }
       ],
-      "stars": 394,
+      "stars": 398,
       "pushed_at": "2026-12-03T01:38:07Z",
-      "stars30": 299,
+      "stars30": 302,
       "stars30_days": 30,
-      "sh_installs": 408768,
+      "sh_installs": 408791,
       "sh_week": 40553,
       "sh_url": "https://skills.sh/uizze/uizze/uizze-ui",
       "plat": [
@@ -11290,16 +11331,16 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/wJcZmjaYBGA",
-          "by": "Kinza Tech",
-          "title": "Claude Code + Archify maps any repo in one sentence #shorts"
+          "url": "https://www.youtube.com/shorts/9ML5D9LYKMo",
+          "by": "Prompted",
+          "title": "Can't Explain Your Idea? Claude Draws It for You (Archify)"
         }
       ],
-      "stars": 107687,
-      "pushed_at": "2026-12-11T05:18:24Z",
-      "stars30": 12309,
+      "stars": 108292,
+      "pushed_at": "2026-12-12T10:26:18Z",
+      "stars30": 12636,
       "stars30_days": 30,
-      "sh_installs": 203366,
+      "sh_installs": 203745,
       "sh_week": 3093,
       "sh_url": "https://skills.sh/tt-a1i/archify/archify",
       "plat": [
@@ -11358,7 +11399,7 @@
       "pushed_at": "2026-12-04T19:04:08Z",
       "stars30": 0,
       "stars30_days": 30,
-      "sh_installs": 148125,
+      "sh_installs": 148410,
       "sh_week": 2475,
       "sh_url": "https://skills.sh/convex/agent-skills/convex-create-component",
       "plat": [
@@ -11415,9 +11456,9 @@
       "status": "published",
       "stars": 392,
       "pushed_at": "2026-09-05T00:23:05Z",
-      "stars30": 110,
+      "stars30": 105,
       "stars30_days": 30,
-      "sh_installs": 132995,
+      "sh_installs": 133053,
       "sh_week": 390,
       "sh_url": "https://skills.sh/arvindrk/extract-design-system/extract-design-system",
       "plat": [
@@ -11476,7 +11517,7 @@
       "pushed_at": "2026-12-01T15:02:09Z",
       "stars30": 2,
       "stars30_days": 30,
-      "sh_installs": 160430,
+      "sh_installs": 161695,
       "sh_week": 8403,
       "sh_url": "https://skills.sh/autonnel/autonnel-skills/landing-page-conversion-audit",
       "plat": [
@@ -11531,7 +11572,7 @@
       "pushed_at": "2026-05-08T01:26:31Z",
       "stars30": 0,
       "stars30_days": 30,
-      "sh_installs": 117650,
+      "sh_installs": 118029,
       "sh_week": 641,
       "sh_url": "https://skills.sh/2dmurali/review-loop-skill/review-loop",
       "plat": [
@@ -11589,11 +11630,11 @@
           "title": "5 Playwright Best Practices for Tests You Can Trust"
         }
       ],
-      "stars": 453,
+      "stars": 454,
       "pushed_at": "2026-12-06T01:21:45Z",
       "stars30": 31,
       "stars30_days": 30,
-      "sh_installs": 118886,
+      "sh_installs": 119534,
       "sh_week": 3160,
       "sh_url": "https://skills.sh/currents-dev/playwright-best-practices-skill/playwright-best-practices",
       "plat": [
@@ -11672,9 +11713,9 @@
           "title": "Claude LinkedIn Agent: 11 AI Skills to Automate Your LinkedIn Workflow"
         }
       ],
-      "stars": 4384,
+      "stars": 4411,
       "pushed_at": "2026-09-17T11:27:52Z",
-      "stars30": 944,
+      "stars30": 939,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -11730,7 +11771,7 @@
       "status": "published",
       "stars": 3525,
       "pushed_at": "2026-02-24T23:54:21Z",
-      "stars30": 7,
+      "stars30": 8,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -11803,9 +11844,9 @@
           "title": "Pascal Editor | Open Source Alternative to BIM, Revit, AutoCAD, etc."
         }
       ],
-      "stars": 26150,
-      "pushed_at": "2026-12-11T01:16:45Z",
-      "stars30": 713,
+      "stars": 26168,
+      "pushed_at": "2026-12-11T19:54:15Z",
+      "stars30": 716,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -11877,16 +11918,16 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/FPkGNvhzb2A",
-          "by": "Ilm Initiative",
-          "title": "Repomix Explained: Pack Your Whole Codebase for an AI (Open Source)"
+          "url": "https://www.youtube.com/shorts/g2p9C4TJlaE",
+          "by": "AI 브리핑",
+          "title": "Claude Code가 남의 코드까지 통째로 읽는다? Repomix 사용법"
         }
       ],
-      "stars": 29822,
-      "pushed_at": "2026-12-06T08:27:49Z",
-      "stars30": 600,
+      "stars": 29842,
+      "pushed_at": "2026-12-12T10:15:48Z",
+      "stars30": 608,
       "stars30_days": 30,
-      "sh_installs": 2219,
+      "sh_installs": 2225,
       "sh_week": 40,
       "plat": [
         "claude-code"
@@ -11947,11 +11988,6 @@
           "title": "Why Codex Missed Our Claude Code Skill, 3 Out of 3 Times (wshobson/agents, our test)"
         },
         {
-          "url": "https://www.youtube.com/shorts/O7dUHTWlklM",
-          "by": "Ilm Initiative",
-          "title": "wshobson/agents Explained: One Plugin Collection for 7 AI Coding Tools (Open Source)"
-        },
-        {
           "url": "https://www.youtube.com/shorts/0GRK5NX-XCQ",
           "by": "VibeDev",
           "title": "wshobson/agents: 185 Sub-Agents for Claude Code",
@@ -11961,13 +11997,18 @@
             "b": "에이전트를 하나씩 찾아야 함",
             "a": "명령어로 원하는 분야만 설치"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/pstSQHjnJrM",
+          "by": "VibeCode | 바이브코딩 커뮤니티",
+          "title": "Claude Code 플러그인 93개, 필요한 것만 고르는 법 · wshobson/agents"
         }
       ],
-      "stars": 43446,
-      "pushed_at": "2026-12-08T16:59:10Z",
-      "stars30": 1044,
+      "stars": 43482,
+      "pushed_at": "2026-12-12T01:19:51Z",
+      "stars30": 1057,
       "stars30_days": 30,
-      "sh_installs": 106657,
+      "sh_installs": 107115,
       "sh_week": 1503,
       "plat": [
         "claude-code"
@@ -12028,32 +12069,32 @@
           "title": "Video by aiscene.kr"
         },
         {
+          "url": "https://www.youtube.com/shorts/3KXKhAAAY2A",
+          "by": "Trending AI",
+          "title": "Trail of Bits Skills: AI Security Plugins",
+          "sum": {
+            "f": "보안 점검을 돕는 Claude Code 플러그인 44개 모음이에요",
+            "e": "보안 분석을 AI에게 맡길 수 있어요",
+            "b": "보안 점검을 직접 함",
+            "a": "플러그인으로 취약점 분석 지원"
+          }
+        },
+        {
           "url": "https://www.youtube.com/shorts/D1LQC-SowvQ",
           "by": "빌더 조쉬 Builder Josh",
           "title": "클라우드플레어 보안 감사 스킬, 바이브 코딩 앱 올리기 전에 돌리세요 (클로드 코드 무료 스킬 ★7만)"
         },
         {
-          "url": "https://www.youtube.com/shorts/IZ1emkkITdA",
-          "by": "AI에 날개를 달다",
-          "title": "이번 달 GitHub 트렌딩 1위! 클라우드플레어 보안 감사 스킬 설치·사용법 | 에이전트-017"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/xb3P-ZukkQQ",
-          "by": "바퍼",
-          "title": "클라우드플레어가 AI로 자기 코드 털었더니 7천 개? 무료 보안 감사 스킬 #클로드코드 #보안 #shorts",
-          "sum": {
-            "f": "코드를 보안 감사하고 다른 AI가 반박해 걸러줘요",
-            "e": "보안 구멍 후보를 찾아 검증해요",
-            "b": "보안 점검을 직접 해야 함",
-            "a": "검증된 취약점만 보고서로 정리"
-          }
+          "url": "https://www.youtube.com/shorts/hStIpLK7R_M",
+          "by": "오로드",
+          "title": "클라우드플레어가 자기 코드에 쓰던 보안 감사 스킬, 클로드 코드에 그대로 깔 수 있습니다."
         }
       ],
-      "stars": 8762,
+      "stars": 8780,
       "pushed_at": "2026-12-10T13:01:06Z",
-      "stars30": 649,
+      "stars30": 641,
       "stars30_days": 30,
-      "sh_installs": 13217,
+      "sh_installs": 13293,
       "sh_week": 750,
       "plat": [
         "claude-code"
@@ -12110,11 +12151,11 @@
           "title": "GitHub - dotnet/skills: Repository for skills to assist AI coding agents with .NET and C#"
         }
       ],
-      "stars": 6547,
-      "pushed_at": "2026-12-11T09:49:36Z",
-      "stars30": 652,
+      "stars": 6551,
+      "pushed_at": "2026-12-12T08:16:40Z",
+      "stars30": 598,
       "stars30_days": 30,
-      "sh_installs": 9262,
+      "sh_installs": 9323,
       "sh_week": 571,
       "plat": [
         "claude-code"
@@ -12177,9 +12218,9 @@
           }
         }
       ],
-      "stars": 11277,
+      "stars": 11299,
       "pushed_at": "2026-12-10T21:07:11Z",
-      "stars30": 800,
+      "stars30": 784,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -12236,32 +12277,26 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/UQSHebZLINg",
-          "by": "Don’t Sleep On AI",
-          "title": "Use Ruflo with Claude Code. It’s a game changer!",
-          "sum": {
-            "f": "여러 AI 에이전트가 동시에 일을 나눠 처리해줘요",
-            "e": "큰 작업을 에이전트들이 병렬로 해요",
-            "b": "혼자 순서대로 작업",
-            "a": "에이전트가 조사·설계 동시 진행"
-          }
+          "url": "https://www.youtube.com/shorts/5uGYNWIZMKk",
+          "by": "Emaan | AI Tools & Repos",
+          "title": "Ruflo: Claude Code as a swarm of agents, run by a queen"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/9Is6DD7jYPI",
+          "by": "Unpacked AI",
+          "title": "Ruflo Turns Claude Code Into a Team of AI Agents (Free) 👀"
         },
         {
           "url": "https://www.youtube.com/shorts/fThoqHB1C6g",
           "by": "Hungry Labs",
           "title": "ruflo: Turn Claude Code into a Swarm of 100 AI Agents"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/QhoQ9S9cUKI",
-          "by": "The Next New Thing",
-          "title": "Ruflo —  Turn Claude Code Into a Whole AI Dev Team"
         }
       ],
-      "stars": 84077,
-      "pushed_at": "2026-12-11T07:25:00Z",
-      "stars30": 2643,
+      "stars": 84145,
+      "pushed_at": "2026-12-12T07:49:15Z",
+      "stars30": 2645,
       "stars30_days": 30,
-      "sh_installs": 4422,
+      "sh_installs": 4431,
       "sh_week": 60,
       "plat": [
         "claude-code"
@@ -12315,9 +12350,9 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 20736,
+      "stars": 20775,
       "pushed_at": "2026-12-02T05:04:44Z",
-      "stars30": 1749,
+      "stars30": 1732,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -12372,9 +12407,9 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 9239,
+      "stars": 9242,
       "pushed_at": "2026-12-02T18:24:48Z",
-      "stars30": 178,
+      "stars30": 169,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -12433,9 +12468,9 @@
           "title": "Set up the Finance Toolkit MCP in Claude (500+ financial metrics, free and open source)"
         }
       ],
-      "stars": 5619,
-      "pushed_at": "2026-12-10T21:45:55Z",
-      "stars30": 102,
+      "stars": 5622,
+      "pushed_at": "2026-12-11T15:06:43Z",
+      "stars30": 103,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -12511,11 +12546,11 @@
           "title": "MemPalace: Free Local Memory for ChatGPT, Claude & Cursor #aimemory #secondbrain #millajovovich"
         }
       ],
-      "stars": 60908,
+      "stars": 60920,
       "pushed_at": "2026-12-11T04:32:51Z",
-      "stars30": 399,
+      "stars30": 391,
       "stars30_days": 30,
-      "sh_installs": 2856,
+      "sh_installs": 2874,
       "sh_week": 115,
       "plat": [
         "claude-code"
@@ -12570,17 +12605,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/3BzbjqP_zUg",
-          "by": "굿리포",
-          "title": "PDF 한 권이 Claude Code skill로, book-to-skill",
-          "sum": {
-            "f": "기술서적 PDF를 Claude가 참조하는 스킬로 바꿔요",
-            "e": "두꺼운 책을 스킬로 만들어 써요",
-            "b": "책을 직접 읽고 찾아봄",
-            "a": "PDF가 스킬로 변환됨"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/wRfmNDc7bXY",
           "by": "Neura Quanta",
           "title": "Turn Any Book Into an AI Skill 🤯 | Claude Code + book-to-skill",
@@ -12592,16 +12616,33 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/J5pTRBkS3zU",
-          "by": "Next Horizon",
-          "title": "Book-to-skill turns any technical PDF into a Claude Code skill"
+          "url": "https://www.youtube.com/shorts/_mWMmDyz_YQ",
+          "by": "OverClocked",
+          "title": "How to use book-to-skill — Turn any technical book PDF into a Claude Code skill — ready  #shorts",
+          "sum": {
+            "f": "기술 책 PDF를 Claude Code 스킬로 바꿔 줘요",
+            "e": "책 내용을 Claude가 쓰는 스킬로 만들어요",
+            "b": "책 내용을 Claude가 활용 못 함",
+            "a": "PDF가 스킬로 변환"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/3BzbjqP_zUg",
+          "by": "굿리포",
+          "title": "PDF 한 권이 Claude Code skill로, book-to-skill",
+          "sum": {
+            "f": "기술서적 PDF를 Claude가 참조하는 스킬로 바꿔요",
+            "e": "두꺼운 책을 스킬로 만들어 써요",
+            "b": "책을 직접 읽고 찾아봄",
+            "a": "PDF가 스킬로 변환됨"
+          }
         }
       ],
-      "stars": 40182,
+      "stars": 40235,
       "pushed_at": "2026-12-09T14:41:07Z",
-      "stars30": 2635,
+      "stars30": 2619,
       "stars30_days": 30,
-      "sh_installs": 10936,
+      "sh_installs": 10969,
       "sh_week": 374,
       "plat": [
         "claude-code"
@@ -12655,11 +12696,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 60234,
+      "stars": 60322,
       "pushed_at": "2026-12-07T09:22:48Z",
-      "stars30": 3500,
+      "stars30": 3473,
       "stars30_days": 30,
-      "sh_installs": 3007,
+      "sh_installs": 3016,
       "sh_week": 90,
       "plat": [
         "claude-code"
@@ -12713,11 +12754,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 32727,
+      "stars": 32740,
       "pushed_at": "2026-12-11T01:12:50Z",
-      "stars30": 493,
+      "stars30": 476,
       "stars30_days": 30,
-      "sh_installs": 89589,
+      "sh_installs": 89797,
       "sh_week": 1221,
       "plat": [
         "claude-code"
@@ -12777,11 +12818,11 @@
           "title": "AI가 만든 슬라이드, 무대에서 버틸까? GitHub 별 2.9만 Guizang PPT Skill, 점검표·발표자 화면까지 #Shorts"
         }
       ],
-      "stars": 31210,
+      "stars": 31236,
       "pushed_at": "2026-10-30T12:45:28Z",
-      "stars30": 1613,
+      "stars30": 1577,
       "stars30_days": 30,
-      "sh_installs": 30223,
+      "sh_installs": 30263,
       "sh_week": 365,
       "plat": [
         "claude-code"
@@ -12847,9 +12888,9 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/cuCEwfk-m4w",
-          "by": "Ilm Initiative",
-          "title": "Huashu Design Explained: One Sentence, One Finished Design (Open Source)"
+          "url": "https://www.youtube.com/shorts/Eit7buMw61g",
+          "by": "Maestro_AI",
+          "title": "Huashu Design 3.0: Production UI from Your Terminal #Shorts"
         },
         {
           "url": "https://www.youtube.com/shorts/-AnrPmcoVVg",
@@ -12863,11 +12904,11 @@
           }
         }
       ],
-      "stars": 32103,
+      "stars": 32149,
       "pushed_at": "2026-12-10T21:48:38Z",
-      "stars30": 2974,
+      "stars30": 2892,
       "stars30_days": 30,
-      "sh_installs": 56767,
+      "sh_installs": 56868,
       "sh_week": 1059,
       "plat": [
         "claude-code"
@@ -12920,11 +12961,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 27419,
-      "pushed_at": "2026-12-11T04:29:28Z",
-      "stars30": 4978,
+      "stars": 27539,
+      "pushed_at": "2026-12-12T04:28:30Z",
+      "stars30": 4982,
       "stars30_days": 30,
-      "sh_installs": 24300,
+      "sh_installs": 24529,
       "sh_week": 1476,
       "plat": [
         "claude-code"
@@ -12989,11 +13030,11 @@
           "title": "notebooklm-py Explained: Script NotebookLM From Python and Agents (Open Source)"
         }
       ],
-      "stars": 20558,
+      "stars": 20566,
       "pushed_at": "2026-12-08T15:23:45Z",
-      "stars30": 364,
+      "stars30": 363,
       "stars30_days": 30,
-      "sh_installs": 10448,
+      "sh_installs": 10455,
       "sh_week": 71,
       "plat": [
         "claude-code"
@@ -13064,9 +13105,9 @@
           }
         }
       ],
-      "stars": 18527,
-      "pushed_at": "2026-12-11T09:46:37Z",
-      "stars30": 394,
+      "stars": 18531,
+      "pushed_at": "2026-12-11T11:24:04Z",
+      "stars30": 388,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -13121,17 +13162,6 @@
       "status": "published",
       "videos": [
         {
-          "url": "https://www.youtube.com/shorts/LYxRmum48T8",
-          "by": "AI Shortcut",
-          "title": "Video-Shotcraft Turns Claude Code into a Video Director",
-          "sum": {
-            "f": "웹페이지를 캡처해 제품 홍보 영상을 만들어줘요",
-            "e": "내 화면으로 홍보 영상이 나와요",
-            "b": "홍보 영상을 따로 제작",
-            "a": "코드로 선명한 영상 렌더링"
-          }
-        },
-        {
           "url": "https://www.youtube.com/shorts/uOtfafIZkXo",
           "by": "Nico Decodes AI",
           "title": "video-shotcraft: Claude Code Skill for Cinematic Product Videos (Remotion)",
@@ -13146,13 +13176,18 @@
           "url": "https://www.youtube.com/shorts/i5Qt9sunhKA",
           "by": "AtTheDailyRepo",
           "title": "Claude Code turns one sentence into a product video (video-shotcraft)"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/oEeTxd35LJg",
+          "by": "Repo Radar",
+          "title": "video-shotcraft: Claude Code Builds Your Promo in Code"
         }
       ],
-      "stars": 26443,
+      "stars": 26602,
       "pushed_at": "2026-12-09T09:14:35Z",
-      "stars30": 7956,
+      "stars30": 7825,
       "stars30_days": 30,
-      "sh_installs": 14642,
+      "sh_installs": 14896,
       "sh_week": 1198,
       "plat": [
         "claude-code"
@@ -13223,14 +13258,20 @@
           }
         },
         {
-          "url": "https://www.youtube.com/shorts/Gl08igSmdU4",
-          "by": "Repo Radar",
-          "title": "GenOffice: A Free Open-Source AI Office Suite, 13K+ Stars"
+          "url": "https://www.youtube.com/shorts/avlzLQLWHuA",
+          "by": "CodeGlade",
+          "title": "Free Microsoft Office Alternative With AI Agents (GenOffice, Open Source)",
+          "sum": {
+            "f": "무료 오피스 도구에서 AI가 문서·표·슬라이드를 만들어요",
+            "e": "문서·스프레드시트를 AI가 도와요",
+            "b": "월 구독 오피스를 써야 함",
+            "a": "AI가 초안·정리·슬라이드를 만듦"
+          }
         }
       ],
-      "stars": 14334,
+      "stars": 14538,
       "pushed_at": "2026-12-11T08:18:01Z",
-      "stars30": 2222,
+      "stars30": 2365,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -13290,11 +13331,11 @@
           "title": "클로드로 말 한마디에 업무 흐름도 그리는 법 3단계 (무료 스킬 drawio-design) #shorts"
         }
       ],
-      "stars": 11242,
+      "stars": 11251,
       "pushed_at": "2026-12-11T01:50:44Z",
-      "stars30": 562,
+      "stars30": 552,
       "stars30_days": 30,
-      "sh_installs": 9538,
+      "sh_installs": 9582,
       "sh_week": 421,
       "plat": [
         "claude-code"
@@ -13347,11 +13388,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 11233,
+      "stars": 11269,
       "pushed_at": "2026-12-06T10:38:11Z",
-      "stars30": 2363,
+      "stars30": 2306,
       "stars30_days": 30,
-      "sh_installs": 15434,
+      "sh_installs": 15577,
       "sh_week": 1217,
       "plat": [
         "claude-code"
@@ -13411,9 +13452,9 @@
           "title": "Claude Code Skill That Turns Your Data Into Bar Chart Races (Lieflat Charts)"
         }
       ],
-      "stars": 7128,
+      "stars": 7136,
       "pushed_at": "2026-11-12T08:29:24Z",
-      "stars30": 324,
+      "stars30": 319,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -13485,11 +13526,11 @@
           "title": "awesome-gamedev-agent-skills tested: 77 game-dev skills for AI coding agents. Ran, after 2 errors."
         }
       ],
-      "stars": 14552,
+      "stars": 14780,
       "pushed_at": "2026-12-07T16:38:58Z",
-      "stars30": 6362,
+      "stars30": 6396,
       "stars30_days": 30,
-      "sh_installs": 30265,
+      "sh_installs": 30904,
       "sh_week": 3663,
       "plat": [
         "claude-code"
@@ -13542,11 +13583,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 6139,
+      "stars": 6143,
       "pushed_at": "2026-12-09T06:19:41Z",
-      "stars30": 75,
+      "stars30": 78,
       "stars30_days": 30,
-      "sh_installs": 51570,
+      "sh_installs": 51686,
       "sh_week": 863,
       "plat": [
         "claude-code"
@@ -13599,11 +13640,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 6704,
+      "stars": 6716,
       "pushed_at": "2026-11-20T13:21:58Z",
-      "stars30": 675,
+      "stars30": 668,
       "stars30_days": 30,
-      "sh_installs": 17373,
+      "sh_installs": 17399,
       "sh_week": 399,
       "plat": [
         "claude-code"
@@ -13721,11 +13762,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 4158,
+      "stars": 4170,
       "pushed_at": "2026-12-04T17:32:43Z",
-      "stars30": 317,
+      "stars30": 311,
       "stars30_days": 30,
-      "sh_installs": 23054,
+      "sh_installs": 23171,
       "sh_week": 1168,
       "plat": [
         "claude-code"
@@ -13794,24 +13835,13 @@
           "url": "https://www.youtube.com/shorts/wQIs_StzDv4",
           "by": "AI-Saddlebag",
           "title": "Oil UI: Claude designs three versions of your page, you pick"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/TpPLVZ3lBSQ",
-          "by": "BarbuPrime IA | Claude Code Vs Codex",
-          "title": "Esta skill de Claude te da 3 diseños DISTINTOS para elegir 🎨 Top 3 de Oil UI",
-          "sum": {
-            "f": "Oil UI가 웹페이지 디자인 방향 세 가지를 제안해요",
-            "e": "세 시안을 비교하고 골라 이어갈 수 있어요",
-            "b": "AI 웹이 늘 비슷한 보라색",
-            "a": "여러 방향 중 골라 진행"
-          }
         }
       ],
-      "stars": 4540,
-      "pushed_at": "2026-12-10T15:45:34Z",
-      "stars30": 1436,
+      "stars": 4558,
+      "pushed_at": "2026-12-12T09:29:18Z",
+      "stars30": 1390,
       "stars30_days": 30,
-      "sh_installs": 7964,
+      "sh_installs": 8056,
       "sh_week": 859,
       "plat": [
         "claude-code"
@@ -13864,11 +13894,11 @@
       ],
       "added": "2026-10-31",
       "status": "published",
-      "stars": 2216,
+      "stars": 2219,
       "pushed_at": "2026-08-28T01:58:49Z",
       "stars30": 106,
       "stars30_days": 30,
-      "sh_installs": 8355,
+      "sh_installs": 8378,
       "sh_week": 261,
       "plat": [
         "claude-code"
@@ -13928,9 +13958,9 @@
           "title": "beautify-github-readme: your README gets a designed hero"
         }
       ],
-      "stars": 2078,
+      "stars": 2082,
       "pushed_at": "2026-12-05T12:21:43Z",
-      "stars30": 118,
+      "stars30": 122,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -13990,9 +14020,9 @@
           "title": "timescale/pg-aiguide - Gource visualisation"
         }
       ],
-      "stars": 1893,
+      "stars": 1894,
       "pushed_at": "2026-12-10T15:16:18Z",
-      "stars30": 8,
+      "stars30": 10,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14054,9 +14084,9 @@
       ],
       "stars": 1459,
       "pushed_at": "2026-02-28T14:41:09Z",
-      "stars30": 62,
+      "stars30": 59,
       "stars30_days": 30,
-      "sh_installs": 2836,
+      "sh_installs": 2848,
       "sh_week": 66,
       "plat": [
         "claude-code"
@@ -14118,11 +14148,11 @@
           "title": "Supabase Agent Skills — 명령 한 줄로 에이전트에 Supabase 사용법을"
         }
       ],
-      "stars": 3230,
+      "stars": 3229,
       "pushed_at": "2026-12-02T10:57:03Z",
-      "stars30": 189,
+      "stars30": 185,
       "stars30_days": 30,
-      "sh_installs": 516839,
+      "sh_installs": 518148,
       "sh_week": 7696,
       "sh_url": "https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
       "plat": [
@@ -14184,11 +14214,11 @@
           "title": "playwright-cli: worth a look  #claude"
         }
       ],
-      "stars": 15929,
+      "stars": 15971,
       "pushed_at": "2026-12-10T22:28:10Z",
-      "stars30": 822,
+      "stars30": 841,
       "stars30_days": 30,
-      "sh_installs": 241635,
+      "sh_installs": 242436,
       "sh_week": 7543,
       "sh_url": "https://skills.sh/microsoft/playwright-cli/playwright-cli",
       "plat": [
@@ -14244,11 +14274,11 @@
       "added": "2026-10-31",
       "sh_source": "firebase/agent-skills",
       "status": "published",
-      "stars": 545,
-      "pushed_at": "2026-12-10T23:46:59Z",
-      "stars30": 37,
+      "stars": 546,
+      "pushed_at": "2026-12-11T14:47:39Z",
+      "stars30": 38,
       "stars30_days": 30,
-      "sh_installs": 197963,
+      "sh_installs": 198346,
       "sh_week": 3246,
       "sh_url": "https://skills.sh/firebase/agent-skills/firebase-basics",
       "plat": [
@@ -14313,11 +14343,11 @@
           }
         }
       ],
-      "stars": 3652,
+      "stars": 3658,
       "pushed_at": "2026-12-10T02:57:28Z",
-      "stars30": 316,
+      "stars30": 312,
       "stars30_days": 30,
-      "sh_installs": 183893,
+      "sh_installs": 184882,
       "sh_week": 7216,
       "sh_url": "https://skills.sh/cloudflare/skills/cloudflare",
       "plat": [
@@ -14376,7 +14406,7 @@
       "pushed_at": "2026-12-06T21:50:05Z",
       "stars30": 12,
       "stars30_days": 30,
-      "sh_installs": 125877,
+      "sh_installs": 126259,
       "sh_week": 3648,
       "sh_url": "https://skills.sh/solana-foundation/solana-dev-skill/solana-dev",
       "plat": [
@@ -14440,9 +14470,9 @@
       ],
       "stars": 709,
       "pushed_at": "2026-12-10T16:10:42Z",
-      "stars30": 27,
+      "stars30": 25,
       "stars30_days": 30,
-      "sh_installs": 106020,
+      "sh_installs": 106074,
       "sh_week": 364,
       "sh_url": "https://skills.sh/firecrawl/cli/firecrawl",
       "plat": [
@@ -14511,9 +14541,9 @@
           "title": "Next AI Draw.io Explained: Draw Diagrams by Chatting With AI (Open Source)"
         }
       ],
-      "stars": 37510,
-      "pushed_at": "2026-12-11T09:54:08Z",
-      "stars30": 644,
+      "stars": 37520,
+      "pushed_at": "2026-12-12T07:12:38Z",
+      "stars30": 636,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14586,11 +14616,16 @@
             "b": "내 할 일을 잊어버림",
             "a": "화면 기록에서 목록을 찾아옴"
           }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/_1fg-43iCJA",
+          "by": "NiyiTech",
+          "title": "Give Your PC a Perfect Memory with Screenpipe—Search Everything Instantly"
         }
       ],
-      "stars": 22732,
-      "pushed_at": "2026-12-11T09:53:21Z",
-      "stars30": 390,
+      "stars": 22747,
+      "pushed_at": "2026-12-12T07:37:42Z",
+      "stars30": 398,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14670,9 +14705,9 @@
           }
         }
       ],
-      "stars": 12076,
-      "pushed_at": "2026-12-11T09:44:27Z",
-      "stars30": 314,
+      "stars": 12083,
+      "pushed_at": "2026-12-12T07:07:47Z",
+      "stars30": 310,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14734,6 +14769,16 @@
       "status": "published",
       "videos": [
         {
+          "url": "https://www.youtube.com/shorts/bfDWdbYv7uY",
+          "by": "Mstimaj",
+          "title": "How To Let Claude Use Your Browser, Step By Step | Mstimaj"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/rBJnWMD0Pho",
+          "by": "Anthropic",
+          "title": "Let Claude handle work in your browser"
+        },
+        {
           "url": "https://www.youtube.com/shorts/_lVGyB-LXTs",
           "by": "Claude Code Updates",
           "title": "Claude Code: In-App Browser — Claude Browses the Web With You",
@@ -14743,27 +14788,11 @@
             "b": "웹 확인은 직접 오가며 함",
             "a": "Claude가 옆에서 읽고 클릭"
           }
-        },
-        {
-          "url": "https://www.youtube.com/shorts/rBJnWMD0Pho",
-          "by": "Anthropic",
-          "title": "Let Claude handle work in your browser"
-        },
-        {
-          "url": "https://www.youtube.com/shorts/zEduoPkRVG0",
-          "by": "Build Great Products",
-          "title": "The Claude Code in-app browser is here! (Finally)",
-          "sum": {
-            "f": "Claude Code 데스크톱 앱 안에서 웹 브라우저를 써요",
-            "e": "앱 전환 없이 웹사이트를 열어요",
-            "b": "여러 앱과 창을 오가야 함",
-            "a": "한 화면에서 사이트를 보고 조작"
-          }
         }
       ],
-      "stars": 7474,
+      "stars": 7479,
       "pushed_at": "2026-11-12T16:35:15Z",
-      "stars30": 143,
+      "stars30": 137,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14823,9 +14852,9 @@
           "title": "DBX Explained: A Lightweight Database Client With AI and MCP (Open Source)"
         }
       ],
-      "stars": 33018,
-      "pushed_at": "2026-12-11T10:02:20Z",
-      "stars30": 3103,
+      "stars": 33082,
+      "pushed_at": "2026-12-12T10:29:44Z",
+      "stars30": 3014,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14895,9 +14924,9 @@
           }
         }
       ],
-      "stars": 49911,
-      "pushed_at": "2026-12-11T00:33:52Z",
-      "stars30": 1453,
+      "stars": 49937,
+      "pushed_at": "2026-12-12T08:58:44Z",
+      "stars30": 1421,
       "stars30_days": 30,
       "plat": [
         "claude-code"
@@ -14954,11 +14983,11 @@
       "added": "2026-10-31",
       "note": "덩치가 큰 묶음입니다(에이전트 71·스킬 314·명령 98·훅). 규칙(rules)은 플러그인으로 배포되지 않아 원하면 저장소에서 따로 복사해야 합니다. Claude Code 2.1 이상, Git 필요.",
       "status": "published",
-      "stars": 321067,
+      "stars": 321534,
       "pushed_at": "2026-12-10T04:25:46Z",
-      "stars30": 20256,
+      "stars30": 20128,
       "stars30_days": 30,
-      "sh_installs": 11502,
+      "sh_installs": 11541,
       "sh_week": 364,
       "plat": [
         "claude-code"
@@ -14985,7 +15014,5 @@
     }
   ],
   "count": 220,
-  "pending": 27,
-  "generated_at": "2026-12-11T10:20:19.3634984Z",
   "rejected": 147
 }
