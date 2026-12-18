@@ -1,11 +1,6 @@
 {
   "pptx": [
     {
-      "url": "https://www.youtube.com/shorts/P-q1po06rrU",
-      "by": "TechMonster",
-      "title": "Claude Gave Me PPT Code Instead of a PowerPoint! How to Convert PPTXGenJS to PPTX 🚀"
-    },
-    {
       "url": "https://www.youtube.com/shorts/-zWO-7f_W5E",
       "by": "Pavan Adhav",
       "title": "One Prompt → 15 Slides: The Claude Code PPTX Skill"
@@ -13,14 +8,19 @@
   ],
   "xlsx": [
     {
-      "url": "https://www.youtube.com/shorts/MsSDefx69Zc",
-      "by": "Rohan Surve",
-      "title": "Excel sheet with real formulas, made by Claude: xlsx skill"
+      "url": "https://www.youtube.com/shorts/EH8F-usOiuA",
+      "by": "humanitarians ai",
+      "title": "Claude Skills Explained: XLSX | Spreadsheet Automation vs. Real Data Accuracy"
     },
     {
       "url": "https://www.youtube.com/shorts/wSLw9t4W0r0",
       "by": "Skill Lab AI",
       "title": "The official xlsx skill: real formulas, formatting, charts, read and fix xlsx/csv files"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/MsSDefx69Zc",
+      "by": "Rohan Surve",
+      "title": "Excel sheet with real formulas, made by Claude: xlsx skill"
     }
   ],
   "docx": [
@@ -35,9 +35,9 @@
       "title": "Create & Edit Word Docs With the docx Skill #Shorts"
     },
     {
-      "url": "https://www.youtube.com/shorts/NZL2U1zh5D0",
-      "by": "GuideGrid",
-      "title": "How to Generate DOCX Documents with Claude AI | Make DOCX Files Look Professional"
+      "url": "https://www.youtube.com/shorts/6YF94M6l6K0",
+      "by": "Cognitive Capital",
+      "title": "Generate Real .docx Files in Claude: Reports, Proposals, Redlines | Claude Master"
     }
   ],
   "pdf": [
@@ -88,22 +88,27 @@
   ],
   "github": [
     {
-      "url": "https://www.youtube.com/shorts/9UYqW3h_F5A",
-      "by": "Isabelle Hanson | Gold St Solutions | Claude",
-      "title": "How to install Github skills into Claude Cowork"
+      "url": "https://www.youtube.com/shorts/1Gxzk6JUj58",
+      "by": "InsiderForce",
+      "title": "5 GitHub Repos for Claude Code You Need to Install Right Now"
     },
     {
-      "url": "https://www.youtube.com/shorts/0ULEsxvde3c",
-      "by": "SoojinTech",
-      "title": "How to Sync Github with Claude Code"
+      "url": "https://www.youtube.com/shorts/CX-8UwttDUc",
+      "by": "Jack Roberts",
+      "title": "This Free GitHub Repo Fixes Claude's Average Ideas"
     },
     {
-      "url": "https://www.youtube.com/shorts/TQ_nKiVTzE4",
-      "by": "Design with May",
-      "title": "How to Install Claude Skills from GitHub (No Code)"
+      "url": "https://www.youtube.com/shorts/W5D1Izmj16E",
+      "by": "nicksaraev.daily1",
+      "title": "This GitHub repo makes it stupid simple to build entire games with Claude Code, totally free."
     }
   ],
   "playwright": [
+    {
+      "url": "https://www.youtube.com/shorts/22aTOh213q4",
+      "by": "Ozor",
+      "title": "Playwright MCP in Claude Code: setup in 3 steps"
+    },
     {
       "url": "https://www.youtube.com/shorts/2u_AuDXsQOo",
       "by": "Testing Funda by Zeeshan Asghar",
@@ -113,11 +118,6 @@
       "url": "https://www.youtube.com/shorts/hvIFm4330Bc",
       "by": "TestMu AI (Formerly LambdaTest)",
       "title": "Playwright MCP + Claude Code: Setup in One Command"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/0fLLrtoTNV8",
-      "by": "TestDino",
-      "title": "Playwright Tests Failing in CI? Ask Claude Code to Read the Trace"
     }
   ],
   "context7": [
@@ -127,43 +127,43 @@
       "title": "How To set Up Context7 in Claude Code in 3 Minutes."
     },
     {
-      "url": "https://www.youtube.com/shorts/yejRD0TyTTo",
-      "by": "Jessica Wang",
-      "title": "Context7 MCP Server #mcp #modelcontextprotocol #ai #llm #coding #development"
-    },
-    {
       "url": "https://www.youtube.com/shorts/jYtwQLouFFc",
       "by": "AiWithMushrif",
       "title": "Context7 Brings Current Docs to Claude Code"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/yejRD0TyTTo",
+      "by": "Jessica Wang",
+      "title": "Context7 MCP Server #mcp #modelcontextprotocol #ai #llm #coding #development"
     }
   ],
   "code-review": [
-    {
-      "url": "https://www.youtube.com/shorts/XuAUbxk5xt8",
-      "by": "ZazenCodes",
-      "title": "How I do code review with Claude Code using /code-review and /security-review..."
-    },
     {
       "url": "https://www.youtube.com/shorts/2fuhUoIlYNI",
       "by": "SoojinTech",
       "title": "How to Set up Claude Code-Reviewer Subagent?"
     },
     {
-      "url": "https://www.youtube.com/shorts/_7N6farP3sI",
-      "by": "ShortcutFoo",
-      "title": "Claude Code /code-review with REVIEW.md: your team's review rules"
+      "url": "https://www.youtube.com/shorts/YajWK1IF3bc",
+      "by": "Small Talk Claude",
+      "title": "Let Claude Code check your code before you push: /code-review explained"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/XuAUbxk5xt8",
+      "by": "ZazenCodes",
+      "title": "How I do code review with Claude Code using /code-review and /security-review..."
     }
   ],
   "supabase": [
     {
-      "url": "https://www.youtube.com/shorts/zwlNeCdJVXw",
-      "by": "ClaudeBriefly",
-      "title": "Claude Code in Supabase, Not in Production"
-    },
-    {
       "url": "https://www.youtube.com/shorts/f-LxIzb4vLs",
       "by": "Supabase",
       "title": "We just shipped an official Claude Connector for Supabase"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/zwlNeCdJVXw",
+      "by": "ClaudeBriefly",
+      "title": "Claude Code in Supabase, Not in Production"
     },
     {
       "url": "https://www.youtube.com/shorts/L_MfmeZM7Fk",
@@ -173,19 +173,19 @@
   ],
   "vercel": [
     {
-      "url": "https://www.youtube.com/shorts/yOl72UPusUo",
-      "by": "ClaudeBriefly",
-      "title": "Claude Code Deploys Your App to Vercel"
+      "url": "https://www.youtube.com/shorts/kA-tfNLGf9A",
+      "by": "Mindly Nova",
+      "title": "How to Deploy Claude Code Project On Vercel - Step by Step"
     },
     {
-      "url": "https://www.youtube.com/shorts/N8IBEJw5DwQ",
-      "by": "Digital Vlad",
-      "title": "Deploy a Vibe-Coded App to Vercel in 5 Minutes (Claude Code Did It For Me)"
+      "url": "https://www.youtube.com/shorts/4nDerujSkD0",
+      "by": "George Basics",
+      "title": "How to Deploy Claude Code Project On Vercel (Step-By-Step Guide)"
     },
     {
-      "url": "https://www.youtube.com/shorts/CzhWglzwTHs",
-      "by": "OrbitLoom",
-      "title": "Put your Claude Code app online: GitHub + Vercel deploy in seconds #claudecode #vibecoding #vercel"
+      "url": "https://www.youtube.com/shorts/QCJipZXbG3s",
+      "by": "Rees Calder",
+      "title": "Set up Claude Code, GitHub and Vercel in under a minute"
     }
   ],
   "cloudflare": [
@@ -200,17 +200,12 @@
       "title": "Cloudflare security audit skill for Claude Code: free AI bug hunter (85K stars)"
     },
     {
-      "url": "https://www.youtube.com/shorts/fZkTHRi-2cg",
-      "by": "Sohail Farooq",
-      "title": "Host Your Website for Free on Cloudflare | Claude Code"
+      "url": "https://www.youtube.com/shorts/ksGGJ9Y00xQ",
+      "by": "Hammad Yousuf | Claude Code & AI Agents",
+      "title": "Cloudflare Security Audit Skill: Claude Code Security Review"
     }
   ],
   "notion": [
-    {
-      "url": "https://www.youtube.com/shorts/45hPRdfDEsI",
-      "by": "Claude",
-      "title": "How Notion built with Claude Managed Agents"
-    },
     {
       "url": "https://www.youtube.com/shorts/3vv14e4XzuM",
       "by": "Elisa AI",
@@ -220,6 +215,11 @@
       "url": "https://www.youtube.com/shorts/vHeOAE9i2lg",
       "by": "Codemon",
       "title": "Connect Claude to Notion!"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/yCZBVOuaZP0",
+      "by": "George Vlasyev",
+      "title": "Connecting Claude AI to Notion"
     }
   ],
   "gdrive": [
@@ -229,14 +229,14 @@
       "title": "Claude for Google Workspace™"
     },
     {
+      "url": "https://www.youtube.com/shorts/3MLbz1Etfd4",
+      "by": "Isabelle Hanson | Gold St Solutions | Claude",
+      "title": "Claude Google Workspace Can Now Edit Google Docs, Sheets & Slides (Full Setup)"
+    },
+    {
       "url": "https://www.youtube.com/shorts/H__L1DqWw6c",
       "by": "Guide Hub (2026 WORKING GUIDES)",
       "title": "How To Connect Claude With Google Workspace (𝟮𝟬𝟮𝟲) | 100% WORKS | NO Yapping, To The Point & EASY"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/0EixbJlv324",
-      "by": "JustBOZ",
-      "title": "How To Set Up Google Workspace MCP In Claude Code - Full Guide"
     }
   ],
   "stripe": [
@@ -275,19 +275,19 @@
   ],
   "ponytail": [
     {
-      "url": "https://www.youtube.com/shorts/LBn2Ji0gnJ0",
-      "by": "Md Al Mamun",
-      "title": "How to Install and Use PonyTail in Claude Code"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/3cApNAW8gV0",
-      "by": "TechCodeRealm",
-      "title": "Ponytail: Stop Claude Code From Over-Engineering Everything 🤯 | AI Coding Agents"
-    },
-    {
       "url": "https://www.youtube.com/shorts/C_0X56fe15w",
       "by": "Jack Roberts",
       "title": "Ponytail makes Claude Code check before it writes a single line"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/qSa5D05MwWs",
+      "by": "Brennen Barney",
+      "title": "Caveman vs Ponytail: Which Actually Saves Money in Claude Code?  #claudecode #ponytail #caveman"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/a03QJfLoxZY",
+      "by": "AI World",
+      "title": "Ponytail for Claude Code: 10 Lines, Not 335"
     }
   ],
   "superpowers": [
@@ -297,82 +297,82 @@
       "title": "How to Install the Superpowers Plugin in Claude Code (OBRA SUPERPOWER SKILLS)"
     },
     {
-      "url": "https://www.youtube.com/shorts/rTEt96-Tq_E",
-      "by": "The Code City",
-      "title": "How to Install Superpowers In Claude Code (2026)"
-    },
-    {
       "url": "https://www.youtube.com/shorts/Kp7-bZNgbCE",
       "by": "DIY Smart Code",
       "title": "Claude Code Superpowers vs Everything Claude Code: Same Task, Measured"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/p9muv3h3RFU",
+      "by": "Skills For AI",
+      "title": "Superpowers: the plugin that makes Claude Code plan, test and review"
     }
   ],
   "claude-mem": [
     {
-      "url": "https://www.youtube.com/shorts/JNpZQrQJgs0",
-      "by": "Tech On Cue",
-      "title": "claude-mem Tutorial: Persistent Memory for Claude Code (Install, Recall, Privacy)"
+      "url": "https://www.youtube.com/shorts/lTsHJAL5V1M",
+      "by": "AI Dev Minute",
+      "title": "Give Claude Code A Memory Across Sessions (claude-mem, 100k Stars)"
     },
     {
-      "url": "https://www.youtube.com/shorts/HyVxFX5cDdg",
-      "by": "Claude Ops",
-      "title": "Claude Code Remembers Yesterday: claude-mem Real Run #Shorts"
+      "url": "https://www.youtube.com/shorts/34LWS9x9bKw",
+      "by": "빌더 조쉬 Builder Josh",
+      "title": "claude-mem — 클로드 코드가 어제 한 작업을 다음 날에도 기억하게 만드는 무료 플러그인 (깃허브 ★11.4만)"
     },
     {
-      "url": "https://www.youtube.com/shorts/pCDShihNrtk",
-      "by": "Code Fireworks",
-      "title": "Evolution of thedotmack/claude-mem code base #shorts"
+      "url": "https://www.youtube.com/shorts/wOC3ZhG5FPk",
+      "by": "jarvisstudio",
+      "title": "클로드 CLAUDE.md 만들기 | 클로드 기억, 클로드 코드 사용법 3단계"
     }
   ],
   "caveman": [
     {
-      "url": "https://www.youtube.com/shorts/dhhCiHqyDcY",
-      "by": "Guide Hub (2026 WORKING GUIDES)",
-      "title": "How To Add Caveman Skill in Claude (𝟮𝟬𝟮𝟲) | 100% WORKS | NO Yapping, To The Point! | FAST & EASY"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/UlE5vTzOpYE",
-      "by": "Tech Help Daily",
-      "title": "How to Add the Caveman Skill to Claude Code (Easy Method)"
+      "url": "https://www.youtube.com/shorts/qSa5D05MwWs",
+      "by": "Brennen Barney",
+      "title": "Caveman vs Ponytail: Which Actually Saves Money in Claude Code?  #claudecode #ponytail #caveman"
     },
     {
       "url": "https://www.youtube.com/shorts/0nO64outHWI",
       "by": "Github Awesome",
       "title": "Caveman: A Claude Code skill that forces your AI to talk like a literal caveman"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/lUqx6T6vYPE",
+      "by": "Chase AI",
+      "title": "Caveman Claude Code Is Meta (This Study Shows Proves it)"
     }
   ],
   "context-mode": [
+    {
+      "url": "https://www.youtube.com/shorts/On85gNJgUgg",
+      "by": "Skill MD",
+      "title": "Context Mode Claims 98% Less Context. Its Own Benchmark Says 82% for Code."
+    },
     {
       "url": "https://www.youtube.com/shorts/0M0EigWIS04",
       "by": "Github Awesome",
       "title": "Context Mode: cutting Claude Code's context consumption by 98 percent."
     },
     {
-      "url": "https://www.youtube.com/shorts/fXKL0GWpKiA",
-      "by": "The Repo Explainer",
-      "title": "Context Mode: keep tool output out of your Claude Code and Codex context window"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/-pOGGBe8PCQ",
-      "by": "Huzaifa Rehan",
-      "title": "Claude Code Context Mode: 315 KB Down to 5.4 KB"
+      "url": "https://www.youtube.com/shorts/I4YcOV6tLCM",
+      "by": "Prismwise",
+      "title": "Context Mode on Claude Code: promises 99% less context, my bill went from $0.14 to $0.13"
     }
   ],
   "gstack": [
     {
-      "url": "https://www.youtube.com/shorts/db79dWFB0Kw",
-      "by": "Howtomation Australia",
-      "title": "AI Repo Picks — garrytan/gstack"
+      "url": "https://www.youtube.com/shorts/u_xCcR2g_oc",
+      "by": "Sai Santosh Kumar (SSK)",
+      "title": "GStack Claude Code setup with 23 commands"
     },
     {
-      "url": "https://www.youtube.com/shorts/c8rumoWmQB8",
-      "by": "Tech On Cue",
-      "title": "gstack Explained: Is It Right for You? (Claude Code Skills, Fit Check)"
+      "url": "https://www.youtube.com/shorts/0NL9X_VhMCc",
+      "by": "cmdkai",
+      "title": "Garry Tan's Claude Code setup (gstack): start with 3 commands"
     },
     {
-      "url": "https://www.youtube.com/shorts/POI1GTVWJpA",
-      "by": "PEXT",
-      "title": "gstack explained with animation in 2 Minutes"
+      "url": "https://www.youtube.com/shorts/K2Ct0qQ130I",
+      "by": "Nathan Hodgson",
+      "title": "gstack turns Claude Code into a full team of 23 specialist agents."
     }
   ],
   "graphify": [
@@ -404,38 +404,38 @@
       "title": "Set up Headroom with Claude Code in 2 steps"
     },
     {
-      "url": "https://www.youtube.com/shorts/4omtiKAm9WM",
-      "by": "Uplika",
-      "title": "Headroom: a free proxy that compresses what Claude Code reads"
+      "url": "https://www.youtube.com/shorts/CxWZYzq2zsQ",
+      "by": "Trending Open Source Projects",
+      "title": "headroom — Compress LLM context, save tokens and costs"
     }
   ],
   "slack": [
-    {
-      "url": "https://www.youtube.com/shorts/XpXImenrSPI",
-      "by": "Anthropic",
-      "title": "Claude Code in Slack"
-    },
     {
       "url": "https://www.youtube.com/shorts/AECq03pcByo",
       "by": "PMN Online",
       "title": "How to Use Claude in Slack Easily 2026"
     },
     {
-      "url": "https://www.youtube.com/shorts/IntkOQV9c5s",
-      "by": "Slack",
-      "title": "Claude is now your teammate in Slack"
+      "url": "https://www.youtube.com/shorts/XpXImenrSPI",
+      "by": "Anthropic",
+      "title": "Claude Code in Slack"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/yB7xjOA05GM",
+      "by": "Claude",
+      "title": "How Slack uses Claude for AI search and summaries"
     }
   ],
   "canva": [
     {
-      "url": "https://www.youtube.com/shorts/L0CvZM6xVnQ",
-      "by": "Porter Metrics",
-      "title": "How to connect Canva to Claude"
-    },
-    {
       "url": "https://www.youtube.com/shorts/zQGgNSETqe0",
       "by": "Sabrina Ramonov 🍄",
       "title": "Claude + Canva Is a Literal Cheat Code"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/L0CvZM6xVnQ",
+      "by": "Porter Metrics",
+      "title": "How to connect Canva to Claude"
     },
     {
       "url": "https://www.youtube.com/shorts/NuEvWr0tKUY",
@@ -455,17 +455,12 @@
       "title": "Make Linear-Style Illustrations For Your Website With Claude Code"
     },
     {
-      "url": "https://www.youtube.com/shorts/p86CUSke7-k",
-      "by": "Skills For AI",
-      "title": "Manage Linear issues from Claude Code with the Linear MCP server"
+      "url": "https://www.youtube.com/shorts/6PBcYCsjKWg",
+      "by": "Hire Fraction",
+      "title": "Connect Claude Code to Linear. Your PM Board Updates Itself."
     }
   ],
   "atlassian": [
-    {
-      "url": "https://www.youtube.com/shorts/gfoCwgUCKQo",
-      "by": "AiNow",
-      "title": "Connect Atlassian (Jira) MCP to Claude Code in 2 Minutes (Part 2/3)"
-    },
     {
       "url": "https://www.youtube.com/shorts/RDen1Z_LLgM",
       "by": "Kyle Chalmers | Data + AI",
@@ -475,6 +470,11 @@
       "url": "https://www.youtube.com/shorts/jzI4T-j8_us",
       "by": "Kyle Chalmers | Data + AI",
       "title": "How to connect Claude to Jira with the official Atlassian Rovo connector"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/gfoCwgUCKQo",
+      "by": "AiNow",
+      "title": "Connect Atlassian (Jira) MCP to Claude Code in 2 Minutes (Part 2/3)"
     }
   ],
   "asana": [
@@ -506,9 +506,9 @@
       "title": "Claude + Zapier: One Connection, 8,000 Apps (Free Setup Guide)"
     },
     {
-      "url": "https://www.youtube.com/shorts/bW3dEiE8Zmo",
-      "by": "@cc60",
-      "title": "Zapier MCP for Claude Code (60 sec) — 8,000 apps in one server"
+      "url": "https://www.youtube.com/shorts/_WtD3uTvDpo",
+      "by": "RevOps500 Podcast",
+      "title": "Claude vs. Zapier: Is AI Changing Workflow Automation?"
     }
   ],
   "airtable": [
@@ -535,31 +535,21 @@
       "title": "How to use Dropbox with Claude and Claude Cowork"
     },
     {
+      "url": "https://www.youtube.com/shorts/5oZq_nE3fx4",
+      "by": "Prompt & Flow",
+      "title": "How to Use Claude with Dropbox"
+    },
+    {
       "url": "https://www.youtube.com/shorts/6Cl3Uso-v44",
       "by": "Tech Help Daily",
       "title": "How to Connect Claude Code to Dropbox (Easy Setup Tutorial)"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/VMzTGvI41as",
-      "by": "Token Weaving",
-      "title": "How to Connect Dropbox to Claude Code"
     }
   ],
   "discord": [
     {
-      "url": "https://www.youtube.com/shorts/50HqEcDG2Ik",
-      "by": "게으른 일잘러 LazyAchiever",
-      "title": "폰 하나로 컴퓨터 3대가 일합니다 | 디스코드 × 클로드 AI 에이전트"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/zrPIq-9kB2c",
-      "by": "혼자서 팀처럼",
-      "title": "휴대폰으로 집 컴퓨터 AI 직원에게 일 시키기 | 클로드 코드·디스코드  #클로드코드 #1인사업 #서브에이전트 #ai에이전트 #혼자서팀처럼  #ai직원"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/bGGUgXNtNgo",
-      "by": "Dawith_ai",
-      "title": "클로드 코드, 폰으로 원격 제어! 텔레그램/디스코드 연동 실화?! 🚀"
+      "url": "https://www.youtube.com/shorts/ZAF5vUUlPkg",
+      "by": "Nova AI Daily",
+      "title": "클로드의 역습! OpenClaw를 끝장낸 Claude Channels 출시 (텔레그램, 디스코드 연동)"
     }
   ],
   "browser-use": [
@@ -576,14 +566,14 @@
       "title": "Claude Code + Firecrawl = SCRAPE ANYTHING"
     },
     {
-      "url": "https://www.youtube.com/shorts/-GL36JqiaoI",
-      "by": "Firecrawl",
-      "title": "Firecrawl Now Runs on Your Laptop (Free, No API Key)"
-    },
-    {
       "url": "https://www.youtube.com/shorts/aH-Yxu8sgcg",
       "by": "Jay E | RoboNuggets",
       "title": "Connecting Firecrawl to Claude Code"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/vhAJZWO6U14",
+      "by": "Jack Roberts",
+      "title": "Claude MCP setup: Firecrawl, Playwright and Context7"
     }
   ],
   "exa": [
@@ -605,9 +595,9 @@
       "title": "Automate your ALL of your social media posts using postiz GitHub repo 📝 #ai #claude #github"
     },
     {
-      "url": "https://www.youtube.com/shorts/c3o_Leq360k",
-      "by": "Neural Drop",
-      "title": "Postiz: the free open-source scheduler Claude can run (14 platforms)"
+      "url": "https://www.youtube.com/shorts/z6N8jD9p3AU",
+      "by": "Yumi Kato Reviews",
+      "title": "Postiz Review: Can AI Really Run Your Posting? (2026)"
     }
   ],
   "remember": [
@@ -622,9 +612,9 @@
       "title": "Claude Code Remembers Yesterday: claude-mem Real Run #Shorts"
     },
     {
-      "url": "https://www.youtube.com/shorts/ONsjYOEr-qs",
-      "by": "Ramin Amirhaeri",
-      "title": "Claude Code /init: Make It Remember Your Project (CLAUDE.md)"
+      "url": "https://www.youtube.com/shorts/3jMTXn-xDCU",
+      "by": "nsaraevextra",
+      "title": "Here are 3 Obsidian tools that make Claude Code remember everything about your projects."
     }
   ],
   "hookify": [
@@ -694,9 +684,9 @@
       "title": "Why Devs Use the \"Ralph Loop\" in Claude Code"
     },
     {
-      "url": "https://www.youtube.com/shorts/OTtp8Y9wWH8",
-      "by": "Datadog Community",
-      "title": "How to Install Ralph Loop Plugin in Claude Code"
+      "url": "https://www.youtube.com/shorts/Ae2SG6du3G0",
+      "by": "The AI Toolbox",
+      "title": "Ralph Loop Explained: The Simplest Agent Loop for Claude Code"
     }
   ],
   "superdesign": [
@@ -704,45 +694,40 @@
       "url": "https://www.youtube.com/shorts/2iPHpiugIuU",
       "by": "AI小伙",
       "title": "SuperDesign: Let AI Design the UI Before It Writes Code"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/IsUb1WshZlc",
-      "by": "Next Horizon",
-      "title": "Superdesign-skill: turn AI pages into polished UI"
     }
   ],
   "miro": [
     {
-      "url": "https://www.youtube.com/shorts/nIr9AANOE-M",
-      "by": "ICOR with Tom | AI Productivity",
-      "title": "Claude drew my entire workflow in Miro before my coffee cooled."
+      "url": "https://www.youtube.com/shorts/90EzwoNNEPo",
+      "by": "Nocode Joshua",
+      "title": "Miro and Claude is an AI hack that no one is talking about. #claude #claudeai  #ai"
     },
     {
-      "url": "https://www.youtube.com/shorts/4T7zaSCWrv4",
-      "by": "Miro",
-      "title": "Miro MCP: AI-Powered 'Code-to-Diagram' with GitHub Copilot"
+      "url": "https://www.youtube.com/shorts/9dRGcDJ-Q7s",
+      "by": "Denis Volkhonskiy",
+      "title": "Claude Code built me a Miro clone"
     },
     {
-      "url": "https://www.youtube.com/shorts/alHvI1LBv-A",
-      "by": "Miro for Developers",
-      "title": "Create fun team retrospective boards in minutes with Claude Connector for Miro"
+      "url": "https://www.youtube.com/shorts/m2HgB3zr-OI",
+      "by": "Griffin Wooldridge",
+      "title": "Miro MCP lets me visualize any codebase with Claude Code @MiroHQ  #MiroPartner #ad"
     }
   ],
   "runway-api": [
     {
-      "url": "https://www.youtube.com/shorts/KhXxcU6cgzM",
-      "by": "Runway",
-      "title": "Introducing Runway MCP | Runway"
+      "url": "https://www.youtube.com/shorts/tl-3xJ7oY8k",
+      "by": "Nathan Hodgson",
+      "title": "Runway MCP: Make AI Video Inside Claude or ChatGPT"
     },
     {
-      "url": "https://www.youtube.com/shorts/RS7XcBgKw8w",
-      "by": "Abdul - Shopify & AI Expert",
-      "title": "How to Connect Claude to Runway"
+      "url": "https://www.youtube.com/shorts/4ty0v3ZUzrw",
+      "by": "Anime4u",
+      "title": "Claude can create anime videos | runway ai"
     },
     {
-      "url": "https://www.youtube.com/shorts/QFUR2GQLPtc",
-      "by": "Rayan-Solutions",
-      "title": "How to Connect Runway to Claude AI in 2026 | Step-by-Step Guide"
+      "url": "https://www.youtube.com/shorts/y6bvU0BeO-g",
+      "by": "SlopTV News",
+      "title": "How to add Runway Dev to Claude Code, Codex and Cursor"
     }
   ],
   "adobe": [
@@ -755,11 +740,6 @@
       "url": "https://www.youtube.com/shorts/Yb87kvbUaGk",
       "by": "글리터 AI 팩토리",
       "title": "클로드 코드 사용법, 클로드 안에서 어도비가 열립니다 #클로드코드사용법"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/vCRBImn8xG4",
-      "by": "AITOZ",
-      "title": "PDF 합치기, 어도비 말고 클로드 코드로 직접 만들었더니"
     }
   ],
   "mongodb": [
@@ -791,21 +771,21 @@
       "title": "How To CONNECT Claude Code To Firebase CLI (QUICK & EASY) 2026"
     },
     {
-      "url": "https://www.youtube.com/shorts/FzD2NxhjlzA",
-      "by": "Cassian Versio",
-      "title": "How To Integrate Claude Code with Firebase | Step by Step Guide for 2026"
+      "url": "https://www.youtube.com/shorts/qo4HLDRbjMs",
+      "by": "Chase Garsee",
+      "title": "Claude Code Slash Commands + Firebase MCP server 🏆"
     }
   ],
   "railway": [
     {
-      "url": "https://www.youtube.com/shorts/0HpcLKEeTq4",
-      "by": "Extreme Guides",
-      "title": "How to deploy Claude Code app to Railway[FULL GUIDE]"
-    },
-    {
       "url": "https://www.youtube.com/shorts/4Fk0ILvCFTY",
       "by": "AiNow",
       "title": "Connect Railway MCP to Claude Code in 3 mins | Analyze WebApp Deploy Logs & Services Live"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/0HpcLKEeTq4",
+      "by": "Extreme Guides",
+      "title": "How to deploy Claude Code app to Railway[FULL GUIDE]"
     },
     {
       "url": "https://www.youtube.com/shorts/AbF-6Rj98gc",
@@ -832,19 +812,19 @@
   ],
   "wix": [
     {
-      "url": "https://www.youtube.com/shorts/66OzhVW6-ls",
-      "by": "PMN Online",
-      "title": "How to Connect Wix to Claude Easily 2026"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/dPip2vGVNPw",
+      "url": "https://www.youtube.com/shorts/fcDlnUGg6J0",
       "by": "Wix for Developers",
-      "title": "📆 Build WORKING sites w/ Claude Design + Wix Headless"
+      "title": "Create and Collaborate on Wix Headless Sites with Any AI Agent"
     },
     {
-      "url": "https://www.youtube.com/shorts/ZXV-oyprKLo",
-      "by": "Griffin Wooldridge",
-      "title": "Claude Can Build Your WIX Website Now"
+      "url": "https://www.youtube.com/shorts/23efmts4mpc",
+      "by": "Tech Info",
+      "title": "How to Connect Claude to Wix"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/pWYrcNQ7BDM",
+      "by": "Three Step Guide",
+      "title": "How To Connect Claude AI To Wix (2026) (Complete Guide)"
     }
   ],
   "wordpress": [
@@ -866,9 +846,9 @@
       "title": "How to Install Claude Code on a Hostinger VPS"
     },
     {
-      "url": "https://www.youtube.com/shorts/6mxuLH1Qifo",
-      "by": "Tech Info",
-      "title": "How to Connect Claude Code to Hostinger"
+      "url": "https://www.youtube.com/shorts/61NPQ-bvxbc",
+      "by": "Santrel Clips",
+      "title": "Setup Claude Code CLI on Hostinger VPS in Minutes"
     }
   ],
   "lovable": [
@@ -883,17 +863,12 @@
       "title": "Lovable + Claude Code: The Ultimate Vibe-coding Stack"
     },
     {
-      "url": "https://www.youtube.com/shorts/k2lfCtV7OuA",
-      "by": "byjackprice",
-      "title": "Lovable vs Claude Code"
+      "url": "https://www.youtube.com/shorts/o2caWgluGIA",
+      "by": "Tech Info",
+      "title": "How to Connect Claude to Lovable"
     }
   ],
   "expo": [
-    {
-      "url": "https://www.youtube.com/shorts/vFW_TxKLyrE",
-      "by": "Fireship",
-      "title": "Expo in 100 Seconds"
-    },
     {
       "url": "https://www.youtube.com/shorts/MaCrq0hDnm4",
       "by": "Nate Calloway",
@@ -903,6 +878,11 @@
       "url": "https://www.youtube.com/shorts/k7wU-6cjkHA",
       "by": "AI Morning Brief",
       "title": "Try Expo Skills for Claude Code: Official skills (packages of instructions an agent loads when…"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/zG7E6d1r8_w",
+      "by": "Code with Beto",
+      "title": "Built a FIFA World Cup 2026 app with Expo + Claude in minutes ⚽ #reactnative #expo #buildinpublic"
     }
   ],
   "unity": [
@@ -912,14 +892,14 @@
       "title": "How to use Claude Code with Unity 6 using MCP"
     },
     {
+      "url": "https://www.youtube.com/shorts/HUchrl2_IN0",
+      "by": "Louis DeSimone | AI Game Dev Lab",
+      "title": "Claude Built This 3D Unity Game, From the Idea to Published"
+    },
+    {
       "url": "https://www.youtube.com/shorts/sgwO94DFkiw",
       "by": "Stefan 3D AI",
       "title": "Claude Code Made Building Games in Unity Fun Again for This Pro"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/F3qTEX4rQsI",
-      "by": "Tiarnan AI",
-      "title": "Claude just killed Game Design (UNITY)"
     }
   ],
   "shopify": [
@@ -934,9 +914,9 @@
       "title": "How to setup the Shopify AI toolkit in Claude Code"
     },
     {
-      "url": "https://www.youtube.com/shorts/tFYptcTuiZs",
-      "by": "TheSkillDrop",
-      "title": "Shopify AI Toolkit: Shopify built an official toolkit for Claude Code. Here's what it does"
+      "url": "https://www.youtube.com/shorts/GuF-O56jPQE",
+      "by": "Jonathan Lewell",
+      "title": "New Shopify AI Toolkit - Control Your Store with Claude Code"
     }
   ],
   "monday": [
@@ -948,14 +928,14 @@
   ],
   "intercom": [
     {
-      "url": "https://www.youtube.com/shorts/IAxzkYOS1Nk",
-      "by": "AI Adopt | Pavel Bely",
-      "title": "Intercom MCP: hear your users with Claude Code #intercom #mcp #claudecode #aiagents"
-    },
-    {
       "url": "https://www.youtube.com/shorts/WSkmFZsUpf0",
       "by": "Anthropic",
       "title": "How Intercom is redefining customer support with Claude"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/My9d-oz1Sw4",
+      "by": "Fin",
+      "title": "Intercom MCP Server"
     },
     {
       "url": "https://www.youtube.com/shorts/avGXhVvNq5o",
@@ -968,23 +948,28 @@
       "url": "https://www.youtube.com/shorts/cU3Z1BZY_i4",
       "by": "Codefinity",
       "title": "Claude + Desktop Commander MCP = your laptop basically runs itself #ClaudeAI #MCP #productivity"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/JPVGOaTlDzo",
+      "by": "AI 브리핑",
+      "title": "Claude Code가 엑셀·PDF 정리까지 직접? Desktop Commander 사용법"
     }
   ],
   "chrome-devtools": [
     {
-      "url": "https://www.youtube.com/shorts/zLHotEzE-5o",
-      "by": "OnboardAI",
-      "title": "How to Use MCP in Claude Code: Add Chrome DevTools in One Command"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/Brqcy1_6BeU",
-      "by": "AI Info",
-      "title": "Let Claude Code Click, Type & Browse the Web for Free 🖱️⚡ // Chrome DevTools + OpenCLI"
+      "url": "https://www.youtube.com/shorts/w39so1FRlmg",
+      "by": "AiWithMushrif",
+      "title": "Claude + Chrome DevTools MCP   Inspect the Live Browser"
     },
     {
       "url": "https://www.youtube.com/shorts/e0z7EQZT2b0",
       "by": "proflead | AI",
       "title": "Chrome DevTools MCP: How to use DevTools MCP in VS Code"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/rI0ov51AjfU",
+      "by": "The Code City",
+      "title": "How to Install Playwright and Chrome DevTools MCP in Claude Code (2027)"
     }
   ],
   "session-report": [
@@ -996,6 +981,11 @@
   ],
   "receipts": [
     {
+      "url": "https://www.youtube.com/shorts/QgLm3uaxtOg",
+      "by": "AI Automation Unlock",
+      "title": "Claude Code Turned 22 Receipts Into One Page #shorts"
+    },
+    {
       "url": "https://www.youtube.com/shorts/2NuKwgo4Sf8",
       "by": "Just Say It AI",
       "title": "Claude Code Reads Your Receipts For You 🧾 #claudecode"
@@ -1004,11 +994,6 @@
       "url": "https://www.youtube.com/shorts/oRd6CYm6MPk",
       "by": "The Tech Space",
       "title": "Claude Code Turned 50 Receipts Into a Spreadsheet"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/mjsHZXfNdT4",
-      "by": "ONDRAVO",
-      "title": "An AI Agent That Logs Your Receipts (Claude Code)"
     }
   ],
   "playground": [
@@ -1035,48 +1020,48 @@
       "title": "Code Simplifier Sub Agent #claude #code #ai #subagent #softwareengineer #tech #vibecode"
     },
     {
+      "url": "https://www.youtube.com/shorts/sUUSq_phZ4Y",
+      "by": "CodenamePoshan",
+      "title": "Build with Claude Code, then run Code Simplifier before opening your PR."
+    },
+    {
       "url": "https://www.youtube.com/shorts/_H4mkD8ODJw",
       "by": "Shahzaib A.",
       "title": "100x Productivity with Claude Code Simplifier"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/A6dD8dpkiOI",
-      "by": "Laravel News",
-      "title": "Laravel Claude Code Simplifier Plugin"
     }
   ],
   "resend": [
     {
-      "url": "https://www.youtube.com/shorts/h6uQwa6Nh5g",
-      "by": "Alex Liak",
-      "title": "Claude Code Skills, Part 20: Supabase, Clerk, Resend, n8n and DuckDB"
+      "url": "https://www.youtube.com/shorts/IYg6CAR9wSE",
+      "by": "Resend",
+      "title": "Resend Connector: Email automations, topics, templates, and more"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/t38nzWxzYOM",
+      "by": "21st | Building Blocks for the Agentic Internet",
+      "title": "Turn Your Docs Agent into a Support Agent with Resend Email | 21st SDK + Claude Code"
     },
     {
       "url": "https://www.youtube.com/shorts/vCzJyNAaChs",
       "by": "Startupable with Enzo Cavalie",
       "title": "Resend CEO: Claude Recommended Resend 67% of the Time. Here's Why #Shorts"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/IYg6CAR9wSE",
-      "by": "Resend",
-      "title": "Resend Connector: Email automations, topics, templates, and more"
     }
   ],
   "karpathy-skills": [
-    {
-      "url": "https://www.youtube.com/shorts/BAeR8TGFvDs",
-      "by": "Jack Roberts",
-      "title": "Claude Code Skills 2.0 (Andrej Karpathy Skills)"
-    },
     {
       "url": "https://www.youtube.com/shorts/zZdqGGzx2Zw",
       "by": "40SecondBrief",
       "title": "Andrej Karpathy Skills.MD | Claude | Codex"
     },
     {
-      "url": "https://www.youtube.com/shorts/nSNWR7yfnCE",
-      "by": "Open Projects",
-      "title": "Andrej Karpathy Skills A single CLAUDE.md file to improve Claude Code behavior, 215k Stars on GitHub"
+      "url": "https://www.youtube.com/shorts/BAeR8TGFvDs",
+      "by": "Jack Roberts",
+      "title": "Claude Code Skills 2.0 (Andrej Karpathy Skills)"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/KOE0rF95nws",
+      "by": "SixtySecFlow",
+      "title": "How to Use Andrej Karpathy Skills with Claude"
     }
   ],
   "prompts-chat": [
@@ -1105,21 +1090,26 @@
       "title": "Taste Skill: a Claude Code SKILL.md that fixes AI design slop."
     },
     {
-      "url": "https://www.youtube.com/shorts/Kn4Iy61klVc",
-      "by": "Skills For AI",
-      "title": "Taste Skill: better design for AI-built frontends"
+      "url": "https://www.youtube.com/shorts/F1FV0jxMl6Y",
+      "by": "Always Be Curious (ABC)",
+      "title": "AI Taste Skill With Claude Code"
     }
   ],
   "understand-anything": [
+    {
+      "url": "https://www.youtube.com/shorts/EnKDklmG5ck",
+      "by": "CodenamePoshan",
+      "title": "Understand Anything is a Claude plugin that turns your codebase into an interactive map"
+    },
     {
       "url": "https://www.youtube.com/shorts/Hj74EreV_X4",
       "by": "Hungry Labs",
       "title": "Understand Anything: Claude Code Plugin That Maps Any Codebase Into a Visual Knowledge Graph"
     },
     {
-      "url": "https://www.youtube.com/shorts/EnKDklmG5ck",
-      "by": "CodenamePoshan",
-      "title": "Understand Anything is a Claude plugin that turns your codebase into an interactive map"
+      "url": "https://www.youtube.com/shorts/s28N6BA79Ps",
+      "by": "Kuro",
+      "title": "Understand Anything - Turn Any Codebase Into an Interactive Knowledge Graph"
     }
   ],
   "career-ops": [
@@ -1129,14 +1119,14 @@
       "title": "Career-Ops: Open-Source AI Job Search System Built on Claude Code"
     },
     {
-      "url": "https://www.youtube.com/shorts/SUxoQethkIQ",
-      "by": "Fossy",
-      "title": "Claude Code + AI Agent = Effortless Job Applications (Career-Ops)"
-    },
-    {
       "url": "https://www.youtube.com/shorts/MGzvgQdGg2w",
       "by": "Devfinds",
       "title": "career-ops: AI-powered job search system built on Claude Code. 14 skill"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/UOwL0XZCeQ4",
+      "by": "Trinath Reddy",
+      "title": "Stop Applying Blindly: Let AI Filter Your Job Search (career-ops + Claude Code)"
     }
   ],
   "last30days": [
@@ -1151,26 +1141,26 @@
       "title": "Claude Code Can Now Read the Last 30 Days of Reddit, X and YouTube for Free - last30days"
     },
     {
-      "url": "https://www.youtube.com/shorts/iQ-hA5ArEMw",
-      "by": "Arjun Palakkazhi",
-      "title": "last30days: a Claude Code skill that reads a month of Reddit and Hacker News before you build"
+      "url": "https://www.youtube.com/shorts/GkbQ5JPE-3Q",
+      "by": "AI Worth Knowing",
+      "title": "There's a new Claude Code skill called /last30days — it scans almost 20 real sources (Reddit, X, You"
     }
   ],
   "diagram-design": [
     {
-      "url": "https://www.youtube.com/shorts/MNISkONXKIw",
-      "by": "Beau Johnson",
-      "title": "Diagram Design: Make Claude Code Draw Diagrams Like a Designer"
+      "url": "https://www.youtube.com/shorts/oIJCv4iy_ko",
+      "by": "WifiCoding",
+      "title": "Claude Code + Diagram Design = Editorial-Quality Diagrams in Your Brand"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/Y-viSpohz4k",
+      "by": "Git Hype",
+      "title": "cathrynlavery/diagram-design - Editorial diagram design for Claude Code, Codex, GitHub Copilot…"
     },
     {
       "url": "https://www.youtube.com/shorts/NEWneaJQEBA",
       "by": "IT문익점",
       "title": "Claude Code 다이어그램이 밋밋할 때, 디자이너처럼 그려 주는 스킬 Diagram Design (별 8.2만) #shorts"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/GdWN8l8KMyM",
-      "by": "비노 BeNo",
-      "title": "클로드 코드로 도식을 말로 그리는 무료 스킬 | 깃허브 별 6만 Diagram Design #shorts"
     }
   ],
   "humanizer": [
@@ -1195,11 +1185,6 @@
       "url": "https://www.youtube.com/shorts/gTTddkqqppw",
       "by": "Vasco Yaps",
       "title": "How to actually install Marketing Skills in Claude"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/5XrGpEGYnh0",
-      "by": "AI for Normal People",
-      "title": "marketingskills: Marketing Skills for Claude Code and AI Agents"
     }
   ],
   "academic-research": [
@@ -1214,9 +1199,9 @@
       "title": "Academic Research Skills: Streamline Your Research to Final Draft with Claude Code"
     },
     {
-      "url": "https://www.youtube.com/shorts/V4tgdOeeZmg",
-      "by": "Rey's Github Archive",
-      "title": "academic-research-skills: Academic Research Skills for Claude Code: research  write  rev #shorts"
+      "url": "https://www.youtube.com/shorts/U7I9wn1pcUM",
+      "by": "비노 BeNo",
+      "title": "없는 논문을 출처로 붙이는 클로드, 참고문헌까지 점검하는 클로드 코드 스킬 묶음 | 깃허브 별 5.8만 학술 연구 스킬"
     }
   ],
   "obsidian-skills": [
@@ -1238,9 +1223,9 @@
   ],
   "hallmark": [
     {
-      "url": "https://www.youtube.com/shorts/2USadGNM0os",
-      "by": "Rakhul Karthick",
-      "title": "Hallmark: The Design Skill for Claude Code"
+      "url": "https://www.youtube.com/shorts/JB_Gj1nGtwk",
+      "by": "Fork This.",
+      "title": "Hallmark: Free Claude Code Skill That Ends AI Slop"
     },
     {
       "url": "https://www.youtube.com/shorts/FLfOauWh0BE",
@@ -1248,26 +1233,26 @@
       "title": "Hallmark: Claude Code Skill That Stops AI Slop"
     },
     {
-      "url": "https://www.youtube.com/shorts/JB_Gj1nGtwk",
-      "by": "Fork This.",
-      "title": "Hallmark: Free Claude Code Skill That Ends AI Slop"
+      "url": "https://www.youtube.com/shorts/2USadGNM0os",
+      "by": "Rakhul Karthick",
+      "title": "Hallmark: The Design Skill for Claude Code"
     }
   ],
   "codex-plugin": [
     {
+      "url": "https://www.youtube.com/shorts/75HtfieDbss",
+      "by": "Pokeblade",
+      "title": "Claude Code Vs Codex What Are Developers Choosing 🧑🏻‍💻"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/vFl4xDnAMJ4",
+      "by": "Boundary",
+      "title": "Use Claude to Talk to Codex"
+    },
+    {
       "url": "https://www.youtube.com/shorts/KW30ZrPNCtY",
       "by": "Explaining AI",
       "title": "How To Use Codex Inside Claude Code"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/zdadBmQALvA",
-      "by": "Zac Frulloni",
-      "title": "Claude Code vs Codex: Who Wins Now?"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/AyMC5E19q70",
-      "by": "Simon Grimm",
-      "title": "Claude Code vs Codex: 34 vs 81 minutes for the same app"
     }
   ],
   "agentmemory": [
@@ -1282,9 +1267,9 @@
       "title": "agentmemory: Persistent Memory for Claude Code, Cursor, and Any MCP Agent"
     },
     {
-      "url": "https://www.youtube.com/shorts/mLVAmwMFycA",
-      "by": "Daily Tech Talks",
-      "title": "agentmemory: persistent memory for Claude Code, Cursor and Codex"
+      "url": "https://www.youtube.com/shorts/3hdv4t5GJhI",
+      "by": "mas94_com",
+      "title": "Agentmemory gives AI coding agents persistent searchable memory"
     }
   ],
   "claude-hud": [
@@ -1337,65 +1322,70 @@
   ],
   "claude-seo": [
     {
+      "url": "https://www.youtube.com/shorts/x5ocgH0NR-8",
+      "by": "Frank Andrade",
+      "title": "Claude SEO: free AI skill for site audits"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/1vIpKiWcPYY",
+      "by": "Daily SEO with Julian",
+      "title": "Claude SEO: Free Claude Code Skill for a Full SEO Audit in Minutes"
+    },
+    {
       "url": "https://www.youtube.com/shorts/iOTS0qnzfLY",
       "by": "Daniel Agrici",
       "title": "Claude SEO brain is here: the pro second brain for Claude Code SEO"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/-W-8HJrFubo",
-      "by": "Daily SEO with Julian",
-      "title": "Claude SEO: A Free SEO Team Inside Claude Code (26 Skills, 19 Agents)"
     }
   ],
   "superclaude": [
-    {
-      "url": "https://www.youtube.com/shorts/2H3PuagUYR8",
-      "by": "Datadog Community",
-      "title": "Using SuperClaude with Claude Code 2"
-    },
     {
       "url": "https://www.youtube.com/shorts/UgV9I7a1kls",
       "by": "SkillDrop",
       "title": "SuperClaude framework, explained in 30 seconds #shorts"
     },
     {
-      "url": "https://www.youtube.com/shorts/RAM8BruE0LQ",
-      "by": "fabric.market",
-      "title": "SuperClaude-Org/SuperClaude_Framework"
+      "url": "https://www.youtube.com/shorts/2H3PuagUYR8",
+      "by": "Datadog Community",
+      "title": "Using SuperClaude with Claude Code 2"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/r3nJlx49hL0",
+      "by": "MichalKu",
+      "title": "SuperClaude is here - 3 Essential Tips for Claude Code"
     }
   ],
   "brag": [
     {
-      "url": "https://www.youtube.com/shorts/XW-axYvq4w4",
-      "by": "With Manny",
-      "title": "Brag Makes Launch Videos with Claude #brag #Claude #GitHub #opensource"
+      "url": "https://www.youtube.com/shorts/ejGgqecMQ6U",
+      "by": "Daniel Ávila",
+      "title": "Como usar o plugin brag no Claude Code: do teaser à série de treinamento"
     },
     {
-      "url": "https://www.youtube.com/shorts/UbovWH2JAeM",
-      "by": "Kevin Singh",
-      "title": "This Claude Code Skill Turns Your Project into a Promo Video in 10 Minutes! | Bragg AI"
+      "url": "https://www.youtube.com/shorts/gdF_e1bNwh4",
+      "by": "Tech On Cue",
+      "title": "/brag Explained: Is It Right for You? (Launch Videos, Fit Check)"
     },
     {
-      "url": "https://www.youtube.com/shorts/3GzJ-GDsLnA",
-      "by": "CodenamePoshan",
-      "title": "/brag: Turn Claude Code & Codex Projects Into Launch Videos"
+      "url": "https://www.youtube.com/shorts/os3Kd1YR76o",
+      "by": "BarbuPrime IA | Claude Code Vs Codex",
+      "title": "Claude Code hace el VIDEO de lanzamiento de tu proyecto 🎬 Skill /brag"
     }
   ],
   "apify": [
     {
-      "url": "https://www.youtube.com/shorts/J7w1SbJ6b6E",
-      "by": "Tech Help Daily",
-      "title": "How to Connect Apify to Claude (Full Setup Guide)"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/yWezkZHGGSE",
-      "by": "Online Fanatic",
-      "title": "How to Connect Apify to Claude AI"
-    },
-    {
       "url": "https://www.youtube.com/shorts/hBbvef2e3n8",
       "by": "Apify",
       "title": "Connect Apify to Claude and Just Ask for the Data #claudeai #apify #ai"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/2fvVnubgt0s",
+      "by": "Charlie Automates",
+      "title": "Apify + Claude Code + GHL = Unlimited Leads"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/wqwsSlbWKxk",
+      "by": "Human Side of AI with Flora ",
+      "title": "Claude code plus the Apify connector"
     }
   ],
   "garden-skills": [
@@ -1422,6 +1412,11 @@
       "title": "Kami: a Claude Code skill that enforces one design language across every document it generates"
     },
     {
+      "url": "https://www.youtube.com/shorts/s1nylhB09fw",
+      "by": "Tech On Cue",
+      "title": "Kami Explained: Is It Right for You? (AI Document Design, Fit Check)"
+    },
+    {
       "url": "https://www.youtube.com/shorts/56SILH-GVw4",
       "by": "DevDrop",
       "title": "Kami: Make AI Documents Look Like Real Designed Paper"
@@ -1434,14 +1429,14 @@
       "title": "How AutoHarness Makes Claude Code Self-Learning | Tigerless Labs"
     },
     {
+      "url": "https://www.youtube.com/shorts/lLEo07N0vH4",
+      "by": "Claymates Tech",
+      "title": "Autoharness: Claude Code writes its own skills #shorts"
+    },
+    {
       "url": "https://www.youtube.com/shorts/s8d074v2rLM",
       "by": "Tech On Cue",
       "title": "AutoHarness: Claude Code that learns from your work #shorts"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/OWikbfzdyV0",
-      "by": "Git stars",
-      "title": "autoharness is a self-learning skill layer for Claude Code."
     }
   ],
   "claude-ads": [
@@ -1453,6 +1448,11 @@
   ],
   "harness": [
     {
+      "url": "https://www.youtube.com/shorts/qlxcFuPQ850",
+      "by": "Autonomous",
+      "title": "Harness Pro: every Claude Code agent on one desk device"
+    },
+    {
       "url": "https://www.youtube.com/shorts/SkCvYgXETuY",
       "by": "Between the Tokens",
       "title": "What Is an AI Harness? Claude Code Explained"
@@ -1461,11 +1461,6 @@
       "url": "https://www.youtube.com/shorts/lDMrFdJ0phQ",
       "by": "Arty | AI Tools",
       "title": "Phone Harness adds Claude Code phone control — #AI #Claude #Automation"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/6jWP92l89kM",
-      "by": "Prinon Turio",
-      "title": "How to Audit Your Claude Code Setup With Harness Audit"
     }
   ],
   "universal-modder": [
@@ -1506,11 +1501,6 @@
   ],
   "gpt-image": [
     {
-      "url": "https://www.youtube.com/shorts/yhpP0MU_sVw",
-      "by": "Grace Frank",
-      "title": "I Connected Claude Code to ChatGPT Image Gen 2 — and Claude is a Better Image Prompter Than Me"
-    },
-    {
       "url": "https://www.youtube.com/shorts/nng9SyelQSM",
       "by": "Noe Varner | AI Automation",
       "title": "Claude Code + ChatGPT Image 2 = Unlimited Image Ads"
@@ -1519,6 +1509,11 @@
       "url": "https://www.youtube.com/shorts/YiGKzx-ZedU",
       "by": "TheSkillDrop",
       "title": "Claude Code Makes Your Own Website Images. No More Stock Photos - GPT Image 2 Skill"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/yhpP0MU_sVw",
+      "by": "Grace Frank",
+      "title": "I Connected Claude Code to ChatGPT Image Gen 2 — and Claude is a Better Image Prompter Than Me"
     }
   ],
   "linkedin-skills": [
@@ -1535,22 +1530,27 @@
   ],
   "logo-design": [
     {
-      "url": "https://www.youtube.com/shorts/Qtq6gS7iLbo",
-      "by": "Lodestar",
-      "title": "Claude Just Killed Logo Designers? 🤯 The AI Design Revolution Is Here"
-    },
-    {
       "url": "https://www.youtube.com/shorts/TF_O19hps9k",
       "by": "Nick Babich",
       "title": "Logo design with Claude Design"
     },
     {
-      "url": "https://www.youtube.com/shorts/H2sHLkai6gc",
-      "by": "Pinto | AI news & tools",
-      "title": "Claude Code logo design: the free skill that stops and asks"
+      "url": "https://www.youtube.com/shorts/Qtq6gS7iLbo",
+      "by": "Lodestar",
+      "title": "Claude Just Killed Logo Designers? 🤯 The AI Design Revolution Is Here"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/BgJaH92dda0",
+      "by": "츄즈잇 CHOO's IT",
+      "title": "클로드 로고 만들기 logo design 스킬 무료 AI 로고 디자인 시안 28개 디자이너 없이"
     }
   ],
   "obsidian-second-brain": [
+    {
+      "url": "https://www.youtube.com/shorts/_JYQdL6IRUU",
+      "by": "AI With Mahmut",
+      "title": "Obsidian Second Brain + Claude Code #shorts"
+    },
     {
       "url": "https://www.youtube.com/shorts/AkHNvgUwgKU",
       "by": "아론AI",
@@ -1578,9 +1578,9 @@
   ],
   "notfair": [
     {
-      "url": "https://www.youtube.com/shorts/xKXl754V5q4",
+      "url": "https://www.youtube.com/shorts/8scPbB7coMA",
       "by": "Notfair Ads",
-      "title": "Connect Claude AI to Meta Ads in 30 Seconds | NotFair"
+      "title": "Connect Claude AI to Google Ads in 30 Seconds | NotFair"
     }
   ],
   "pstack": [
@@ -1657,14 +1657,14 @@
       "title": "Claude Code for DevOps: setup and your first real Terraform change"
     },
     {
-      "url": "https://www.youtube.com/shorts/cbmLgJ8G2dA",
-      "by": "Architecture by Farhan",
-      "title": "Claude Agents as Code: Anthropic's New Terraform Provider"
-    },
-    {
       "url": "https://www.youtube.com/shorts/ZoOK4qZaLGk",
       "by": "TechPathway",
       "title": "Claude Code with Terraform | Quick Explainer | English"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/cbmLgJ8G2dA",
+      "by": "Architecture by Farhan",
+      "title": "Claude Agents as Code: Anthropic's New Terraform Provider"
     }
   ],
   "cc-settings": [
@@ -1681,9 +1681,9 @@
       "title": "Hivemind by Activeloop: Shared Memory and Reusable Skills for AI Coding Agents | OpenViST Listing"
     },
     {
-      "url": "https://www.youtube.com/shorts/wmBzH3som4A",
-      "by": "Adrian Erlikhman",
-      "title": "hivemind demo"
+      "url": "https://www.youtube.com/shorts/fN5jg9JzxXo",
+      "by": "Huynh Ngoc Thuan - Devops Engineer",
+      "title": "HiveMind - Agentic Memory for AI Agent Fleets on CockroachDB × AWS (Hackathon Demo)"
     }
   ],
   "attention-span": [
@@ -1722,26 +1722,26 @@
       "title": "Claude Code drives the iOS Simulator. ShowTake films it. #Shorts"
     },
     {
-      "url": "https://www.youtube.com/shorts/yQIpi4C9hd0",
-      "by": "☕️ Claude Code Cafe",
-      "title": "🔔 Claude Code Desktop Gets an iOS Simulator Pane #claude #claudecode #ios"
+      "url": "https://www.youtube.com/shorts/ZDUbjkT4hUI",
+      "by": "MobAI",
+      "title": "12 iOS simulators, 12 Claude Code agents, one 16 GB MacBook"
     }
   ],
   "animate": [
     {
-      "url": "https://www.youtube.com/shorts/_hjRJkdDplc",
-      "by": "TechWithEmma",
-      "title": "I Built These Animated Shorts Generator With Claude Code. Here’s How"
+      "url": "https://www.youtube.com/shorts/KgcoA2jCr5g",
+      "by": "UsmanWithAi",
+      "title": "How to Make 3D Animated Films With Claude Code"
     },
     {
-      "url": "https://www.youtube.com/shorts/bYMlex44kWM",
-      "by": "ReelStyles",
-      "title": "Free Claude Code Kit Makes Animated Videos"
+      "url": "https://www.youtube.com/shorts/ZUgD9LnNcd8",
+      "by": "Ayomide Adeji",
+      "title": "This Free Claude Skill Makes Animated Videos"
     },
     {
-      "url": "https://www.youtube.com/shorts/ga_CrvloNCQ",
-      "by": "Bobby Reyes",
-      "title": "Claude Code AI workflow for animated videos #AI #AITools #Claude"
+      "url": "https://www.youtube.com/shorts/oM0hej17qVA",
+      "by": "Charlie Hills",
+      "title": "These 6 free Claude skills can animate anything"
     }
   ],
   "power-platform": [
@@ -1777,9 +1777,9 @@
       "title": "Matt Pocock Skills vs Superpowers: Which One? (Claude Code)"
     },
     {
-      "url": "https://www.youtube.com/shorts/_xezP3v3gAA",
-      "by": "Tech On Cue",
-      "title": "Matt Pocock Skills Explained: Is It Right for You? (Agent Skills, Fit Check)"
+      "url": "https://www.youtube.com/shorts/wzNpD-0-nqg",
+      "by": "Lib Drop",
+      "title": "Matt Pocock Skills: Claude Code changed 14 files for one toggle"
     }
   ],
   "hyperframes": [
@@ -1794,33 +1794,33 @@
       "title": "HyperFrames: Claude Makes Animated Reels"
     },
     {
-      "url": "https://www.youtube.com/shorts/CWNO1t_TFy8",
-      "by": "I Tech AI",
-      "title": "HyperFrames Claude: How to Use HyperFrames for AI Video"
+      "url": "https://www.youtube.com/shorts/ogMWTj-sOL0",
+      "by": "Nextworthy",
+      "title": "Claude can now edit videos with HyperFrames (open source)"
     }
   ],
   "agent-browser": [
     {
+      "url": "https://www.youtube.com/shorts/WUCTj2HgqtE",
+      "by": "CodePen",
+      "title": "Use Claude Code & CodePen via the agent-browser CLI Tool"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/i2dH_QlA8S4",
+      "by": "HyScaler",
+      "title": "How to Use agent-browser: Vercel's Browser for AI Agents (Tutorial)"
+    },
+    {
       "url": "https://www.youtube.com/shorts/1ioS9WEvovw",
       "by": "One Minute Skill",
       "title": "agent-browser: Real Browser Sessions for Claude Code — Skill #Shorts"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/5jKSimpl-rs",
-      "by": "Alex Liak",
-      "title": "Claude Code Skills, Part 31: Context7, agent-browser, Compound Engineering, Frontend Slides, drawio"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/oQfSTnb57Z4",
-      "by": "Kris Torrington | AI Automation",
-      "title": "Claude Code Browser Control: agent-browser Tests Your App 🖱️"
     }
   ],
   "emil-design-skills": [
     {
-      "url": "https://www.youtube.com/shorts/8U6GmO3b_PY",
-      "by": "Tech On Cue",
-      "title": "Emil Kowalski Skills Explained: Is It Right for You? (Agent Design Taste, Fit Check)"
+      "url": "https://www.youtube.com/shorts/W018nhBigno",
+      "by": "TheSkillDrop",
+      "title": "3 Emil Kowalski Skills for Claude Code You Probably Missed: Choreograph, Remove Animations, Break UI"
     },
     {
       "url": "https://www.youtube.com/shorts/U-b1V9tS7Lk",
@@ -1828,9 +1828,9 @@
       "title": "Emil Kowalski Skills Review: Is It Worth It for AI Coding & UI Design?"
     },
     {
-      "url": "https://www.youtube.com/shorts/W018nhBigno",
-      "by": "TheSkillDrop",
-      "title": "3 Emil Kowalski Skills for Claude Code You Probably Missed: Choreograph, Remove Animations, Break UI"
+      "url": "https://www.youtube.com/shorts/8U6GmO3b_PY",
+      "by": "Tech On Cue",
+      "title": "Emil Kowalski Skills Explained: Is It Right for You? (Agent Design Taste, Fit Check)"
     }
   ],
   "impeccable": [
@@ -1840,9 +1840,9 @@
       "title": "Impeccable Fixes Claude Code's Greatest Problem"
     },
     {
-      "url": "https://www.youtube.com/shorts/M4v8Y1MPkfo",
-      "by": "Claude Ops",
-      "title": "Impeccable for Claude Code: Fix AI Design Slop with 24 Commands #Shorts"
+      "url": "https://www.youtube.com/shorts/U9y2KkQJqzM",
+      "by": "Chris Alarcon | AI Agents for Non-Developers",
+      "title": "Taste and Impeccable Fix Claude's Generic AI Websites"
     },
     {
       "url": "https://www.youtube.com/shorts/HO_eRf9amCY",
@@ -1852,9 +1852,9 @@
   ],
   "orca-skills": [
     {
-      "url": "https://www.youtube.com/shorts/_ABAQwVW4pg",
-      "by": "해봄연구소",
-      "title": "클로드 코드에 버그 맡기고 폰 알림만 받는 앱, 오르카"
+      "url": "https://www.youtube.com/shorts/LNc35bG59Vs",
+      "by": "AI학과 민둥이 | 요즘 AI 사용법",
+      "title": "클로드 코드·코덱스, 한 화면에서 다 쓰는 앱 | 티쓰리 코드·오르카"
     },
     {
       "url": "https://www.youtube.com/shorts/HKEygSb-f9I",
@@ -1862,9 +1862,9 @@
       "title": "클로드 코드를 알아서 돌리는 Orca 봇 | 정한 시간에 일하고 보고하는 오르카 새 기능 (깃허브 별 13만) #shorts"
     },
     {
-      "url": "https://www.youtube.com/shorts/LNc35bG59Vs",
-      "by": "AI학과 민둥이 | 요즘 AI 사용법",
-      "title": "클로드 코드·코덱스, 한 화면에서 다 쓰는 앱 | 티쓰리 코드·오르카"
+      "url": "https://www.youtube.com/shorts/QOnDuKNiL2c",
+      "by": "패스트캠퍼스",
+      "title": "오르카가 뭐에요?"
     }
   ],
   "higgsfield": [
@@ -1883,19 +1883,19 @@
   ],
   "archify": [
     {
+      "url": "https://www.youtube.com/shorts/UTJnhGt9dng",
+      "by": "Md Al Mamun",
+      "title": "How to install Archify in Claude"
+    },
+    {
       "url": "https://www.youtube.com/shorts/4ynlde2K2IE",
       "by": "StraightToPoint",
       "title": "How to Get AI to Diagram Your Architecture With 1 Skill! (Archify)"
     },
     {
-      "url": "https://www.youtube.com/shorts/uy2Tvk66u44",
-      "by": "AI Dev Minute",
-      "title": "Turn Any Codebase Into An Interactive Diagram With Claude Code (Archify, 85k Stars)"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/_kEkhX8x74E",
-      "by": "Kurt Computer",
-      "title": "Archify: free Claude Code skill that draws diagrams"
+      "url": "https://www.youtube.com/shorts/mrfPWwBama4",
+      "by": "Sasi Kiran",
+      "title": "Claude Skills: Convert Code to Architecture | Archify #claude #softwareengineer #architecture  #ai"
     }
   ],
   "playwright-best-practices": [
@@ -1914,6 +1914,11 @@
   ],
   "pascal-editor": [
     {
+      "url": "https://www.youtube.com/shorts/0GFR9XTugrM",
+      "by": "Verdict Loop",
+      "title": "Pascal Editor: AI Built This Beach House From Nothing"
+    },
+    {
       "url": "https://www.youtube.com/shorts/mlfiW9cPzW0",
       "by": "BarbuPrime IA | Claude Code Vs Codex",
       "title": "Claude Code ya construye casas en 3D 🏠 Pascal Editor: ¿mito o verdad?"
@@ -1926,14 +1931,14 @@
   ],
   "repomix": [
     {
-      "url": "https://www.youtube.com/shorts/HTlHfNFmpwc",
-      "by": "CodenamePoshan",
-      "title": "Repomix: Give Claude Code & Codex Your Entire Codebase to Analyze"
-    },
-    {
       "url": "https://www.youtube.com/shorts/8c9ICWtRb6k",
       "by": "Amine AI",
       "title": "Repomix + GLM-5.2: Full-Context Claude Code for Pennies"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/HTlHfNFmpwc",
+      "by": "CodenamePoshan",
+      "title": "Repomix: Give Claude Code & Codex Your Entire Codebase to Analyze"
     },
     {
       "url": "https://www.youtube.com/shorts/w2_l6mANPyE",
@@ -1948,14 +1953,14 @@
       "title": "wshobson/agents: 185 Sub-Agents for Claude Code"
     },
     {
+      "url": "https://www.youtube.com/shorts/pstSQHjnJrM",
+      "by": "VibeCode | 바이브코딩 커뮤니티",
+      "title": "Claude Code 플러그인 93개, 필요한 것만 고르는 법 · wshobson/agents"
+    },
+    {
       "url": "https://www.youtube.com/shorts/P5pNcbXqfjo",
       "by": "Top Github",
       "title": "wshobson/agents — Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode,"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/pYvMSlm4Nuw",
-      "by": "Beckon AI",
-      "title": "Why Codex Missed Our Claude Code Skill, 3 Out of 3 Times (wshobson/agents, our test)"
     }
   ],
   "trailofbits-skills": [
@@ -1984,9 +1989,9 @@
   ],
   "mobile-mcp": [
     {
-      "url": "https://www.youtube.com/shorts/Fhk-Gf6Kcrk",
-      "by": "Titan",
-      "title": "How To Use Claude Code On Mobile! Tutorial"
+      "url": "https://www.youtube.com/shorts/SkpwzfR4A1E",
+      "by": "Claude",
+      "title": "Claude's new mobile app updates are here"
     },
     {
       "url": "https://www.youtube.com/shorts/h0QFPBBdQy4",
@@ -2001,14 +2006,14 @@
       "title": "Use Ruflo with Claude Code. It’s a game changer!"
     },
     {
-      "url": "https://www.youtube.com/shorts/W7rqSOVuP34",
-      "by": "Rickcodelab",
-      "title": "Ruflo: Give Claude Code 60+ AI Agents 🤯"
+      "url": "https://www.youtube.com/shorts/_JC6by3ezzk",
+      "by": "AI Walkthru",
+      "title": "Ruflo: Turn Claude Code Into a Swarm of AI Agents, Free and Open Source #shorts"
     },
     {
-      "url": "https://www.youtube.com/shorts/kRJZM3a43e8",
-      "by": "Faceless Dude",
-      "title": "AI agent swarm inside Claude Code (Ruflo, free)"
+      "url": "https://www.youtube.com/shorts/M4Vbm6ynwnc",
+      "by": "Hell d3m0n",
+      "title": "Ruflo: Open-Source Multi-Agent Harness for Claude Code and Codex"
     }
   ],
   "financetoolkit": [
@@ -2042,9 +2047,9 @@
       "title": "PDF 한 권이 Claude Code skill로, book-to-skill"
     },
     {
-      "url": "https://www.youtube.com/shorts/wRfmNDc7bXY",
-      "by": "Neura Quanta",
-      "title": "Turn Any Book Into an AI Skill 🤯 | Claude Code + book-to-skill"
+      "url": "https://www.youtube.com/shorts/_mWMmDyz_YQ",
+      "by": "OverClocked",
+      "title": "How to use book-to-skill — Turn any technical book PDF into a Claude Code skill — ready  #shorts"
     },
     {
       "url": "https://www.youtube.com/shorts/J5pTRBkS3zU",
@@ -2061,26 +2066,26 @@
   ],
   "huashu-design": [
     {
-      "url": "https://www.youtube.com/shorts/cxV8CHzFrn8",
-      "by": "AI Honeycove",
-      "title": "Huashu Design clones Claude Design #huashudesign #claudedesign #aicoding"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/cuCEwfk-m4w",
-      "by": "Ilm Initiative",
-      "title": "Huashu Design Explained: One Sentence, One Finished Design (Open Source)"
+      "url": "https://www.youtube.com/shorts/nWRw28ANwjw",
+      "by": "IT문익점",
+      "title": "Claude한테 PPT 맡길 때, 디자이너급으로 뽑아 주는 스킬 Huashu Design (별 3.2만) #shorts"
     },
     {
       "url": "https://www.youtube.com/shorts/-AnrPmcoVVg",
       "by": "BarbuPrime IA | Claude Code Vs Codex",
       "title": "Claude Code: 3 cosas que diseña Huashu Design con UNA frase 🎨"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/cxV8CHzFrn8",
+      "by": "AI Honeycove",
+      "title": "Huashu Design clones Claude Design #huashudesign #claudedesign #aicoding"
     }
   ],
   "notebooklm-py": [
     {
-      "url": "https://www.youtube.com/shorts/kWm3bw8IQgc",
-      "by": "Ilm Initiative",
-      "title": "notebooklm-py Explained: Script NotebookLM From Python and Agents (Open Source)"
+      "url": "https://www.youtube.com/shorts/aSHVA8UwMfc",
+      "by": "BarbuPrime IA | Claude Code Vs Codex",
+      "title": "Claude Code + NotebookLM: que otro lea tus documentos 📚 (notebooklm-py)"
     }
   ],
   "wrenai": [
@@ -2124,9 +2129,9 @@
       "title": "GenOffice: free, open-source office suite with an AI panel"
     },
     {
-      "url": "https://www.youtube.com/shorts/Lc9R8L1Cy78",
-      "by": "Kurt Computer",
-      "title": "Open source Microsoft Office alternative with AI: GenOffice"
+      "url": "https://www.youtube.com/shorts/BrRUFFTaq64",
+      "by": "AI-Saddlebag",
+      "title": "GenOffice: your agent builds a real .pptx deck from one line"
     }
   ],
   "drawio-skill": [
@@ -2238,13 +2243,28 @@
       "url": "https://www.youtube.com/shorts/xeNRJysJ9ys",
       "by": "AI-Saddlebag",
       "title": "Next AI Draw.io: Claude draws an animated AWS diagram live"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/mhPaT1Ewqno",
+      "by": "Byte Drop",
+      "title": "AI draws your architecture diagram? Next AI Draw.io, tested"
     }
   ],
   "screenpipe": [
     {
+      "url": "https://www.youtube.com/shorts/XCU8JhjG7vk",
+      "by": "screenpipe",
+      "title": "Computer History for Claude — powered by screenpipe"
+    },
+    {
       "url": "https://www.youtube.com/shorts/eJOPGX_7zJo",
       "by": "screenpipe",
       "title": "How I retrieve my to-do list in 3s: screenpipe chat, Claude, Claude code"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/_1fg-43iCJA",
+      "by": "NiyiTech",
+      "title": "Give Your PC a Perfect Memory with Screenpipe—Search Everything Instantly"
     }
   ],
   "codeburn": [
@@ -2259,9 +2279,9 @@
       "title": "What ate your Claude limit? /usage, then CodeBurn"
     },
     {
-      "url": "https://www.youtube.com/shorts/f9zMO15HNyE",
-      "by": "Chase AI",
-      "title": "CodeBurn Is The Latest Usage Tracker Blowing up On Github"
+      "url": "https://www.youtube.com/shorts/5_87HjdFZLc",
+      "by": "Github Awesome",
+      "title": "codeburn: a Terminal UI that shows you exactly where your $200 Claude Code bill went"
     }
   ],
   "browser-mcp": [
@@ -2283,9 +2303,9 @@
   ],
   "dbx": [
     {
-      "url": "https://www.youtube.com/shorts/h_8HSQ2BZAg",
-      "by": "Ilm Initiative",
-      "title": "DBX Explained: A Lightweight Database Client With AI and MCP (Open Source)"
+      "url": "https://www.youtube.com/shorts/0L9R0OVIkks",
+      "by": "Open Projects",
+      "title": "DBX : 100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server."
     }
   ],
   "codebase-memory": [
@@ -2293,6 +2313,11 @@
       "url": "https://www.youtube.com/shorts/y8SAyK0R9wo",
       "by": "Hungry Labs",
       "title": "codebase-memory-mcp: The MCP That Cuts Claude Tokens by 120x"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/xlvSZvbDTtY",
+      "by": "Ruang Dosen",
+      "title": "AI Coding Boros Token? Hemat Sampai 10x dengan codebase-memory-mcp (Gratis & Open Source)"
     }
   ]
 }
