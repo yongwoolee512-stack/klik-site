@@ -1,7 +1,7 @@
 [
   {
     "source": "uizze.sh",
-    "installs": 1221151,
+    "installs": 1240312,
     "week": 1437,
     "top_skill": "ui-taste",
     "skills_n": 2,
@@ -13,7 +13,7 @@
   },
   {
     "source": "101-skills/superpowers",
-    "installs": 1175031,
+    "installs": 1178029,
     "week": 32580,
     "top_skill": "ai-video-generation",
     "skills_n": 26,
@@ -31,7 +31,7 @@
   },
   {
     "source": "open.feishu.cn",
-    "installs": 1014401,
+    "installs": 1016181,
     "week": 20329,
     "top_skill": "lark-doc",
     "skills_n": 29,
@@ -49,7 +49,7 @@
   },
   {
     "source": "magentosh/superpowers",
-    "installs": 985338,
+    "installs": 985828,
     "week": 5001,
     "top_skill": "ai-image-generation",
     "skills_n": 26,
@@ -67,7 +67,7 @@
   },
   {
     "source": "qu-skills/superpowers",
-    "installs": 967342,
+    "installs": 968999,
     "week": 60730,
     "top_skill": "ai-avatar-video",
     "skills_n": 26,
@@ -85,7 +85,7 @@
   },
   {
     "source": "skills-shell/superpowers",
-    "installs": 945698,
+    "installs": 946387,
     "week": 18073,
     "top_skill": "ai-image-generation",
     "skills_n": 26,
@@ -102,23 +102,8 @@
     ]
   },
   {
-    "source": "gencraft-labs/skills",
-    "installs": 916862,
-    "week": 101270,
-    "top_skill": "ai-music",
-    "skills_n": 5,
-    "official": false,
-    "skills": [
-      "ai-music",
-      "video-edit",
-      "ai-image-generation",
-      "ai-video-generation",
-      "image-to-video"
-    ]
-  },
-  {
     "source": "beltsh/superpowers",
-    "installs": 912738,
+    "installs": 938228,
     "week": 201101,
     "top_skill": "ai-video-generation",
     "skills_n": 37,
@@ -135,8 +120,23 @@
     ]
   },
   {
+    "source": "gencraft-labs/skills",
+    "installs": 916868,
+    "week": 101270,
+    "top_skill": "ai-music",
+    "skills_n": 5,
+    "official": false,
+    "skills": [
+      "ai-music",
+      "video-edit",
+      "ai-image-generation",
+      "ai-video-generation",
+      "image-to-video"
+    ]
+  },
+  {
     "source": "bankai-skills/superpowers",
-    "installs": 707094,
+    "installs": 707773,
     "week": 20174,
     "top_skill": "ai-image-generation",
     "skills_n": 26,
@@ -154,7 +154,7 @@
   },
   {
     "source": "its-a-skill-issue/superpowers",
-    "installs": 668868,
+    "installs": 669560,
     "week": 15984,
     "top_skill": "ai-image-generation",
     "skills_n": 26,
@@ -172,7 +172,7 @@
   },
   {
     "source": "larksuite/cli",
-    "installs": 524773,
+    "installs": 525019,
     "week": 5385,
     "top_skill": "lark-doc",
     "skills_n": 29,
@@ -190,7 +190,7 @@
   },
   {
     "source": "wind-alice/alicemarket",
-    "installs": 285947,
+    "installs": 286154,
     "week": 8074,
     "top_skill": "wind-mcp-skill",
     "skills_n": 3,
@@ -215,7 +215,7 @@
   },
   {
     "source": "uxpilot-ai/frontend-design-skill",
-    "installs": 255894,
+    "installs": 255920,
     "week": 136836,
     "top_skill": "ui-design",
     "skills_n": 1,
@@ -226,7 +226,7 @@
   },
   {
     "source": "sentry/dev",
-    "installs": 225008,
+    "installs": 225697,
     "week": 5719,
     "top_skill": "sentry-cli",
     "skills_n": 1,
@@ -237,7 +237,7 @@
   },
   {
     "source": "antibrow/anti-detect-browser-skills",
-    "installs": 202682,
+    "installs": 203929,
     "week": 8673,
     "top_skill": "anti-detect-browser",
     "skills_n": 3,
@@ -249,8 +249,26 @@
     ]
   },
   {
+    "source": "vercel-react-kit.surge.sh",
+    "installs": 197370,
+    "week": 0,
+    "top_skill": "react-best-practices",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "react-best-practices",
+      "vercel-react-best-practices",
+      "nextjs-app-router-patterns",
+      "react",
+      "nextjs",
+      "web-design-guidelines",
+      "frontend-design",
+      "find-skills"
+    ]
+  },
+  {
     "source": "shadcn-ui/ui",
-    "installs": 194681,
+    "installs": 195700,
     "week": 9886,
     "top_skill": "shadcn",
     "skills_n": 2,
@@ -262,7 +280,7 @@
   },
   {
     "source": "proseify.xyz",
-    "installs": 189490,
+    "installs": 192504,
     "week": 29966,
     "top_skill": "anti-prose-slop",
     "skills_n": 1,
@@ -273,7 +291,7 @@
   },
   {
     "source": "liarjsdev/liarjs-skills",
-    "installs": 164487,
+    "installs": 165618,
     "week": 7969,
     "top_skill": "browser-fingerprint-audit",
     "skills_n": 4,
@@ -286,8 +304,44 @@
     ]
   },
   {
+    "source": "shadcn-tokens-ui.surge.sh",
+    "installs": 159315,
+    "week": 0,
+    "top_skill": "shadcn-ui",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "shadcn-ui",
+      "tailwind-design-system",
+      "ui-taste",
+      "anti-ui-slop",
+      "tailwind-v4-theme",
+      "tailwind-css",
+      "shadcn-components",
+      "design"
+    ]
+  },
+  {
+    "source": "ai-video-gen-kit.surge.sh",
+    "installs": 157348,
+    "week": 0,
+    "top_skill": "ai-video-generation",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "ai-video-generation",
+      "ai-image-generation",
+      "ai-avatar-video",
+      "image-to-video",
+      "luma-dream-machine",
+      "kling-ai-video",
+      "pika-labs-animation",
+      "sora-video-prompts"
+    ]
+  },
+  {
     "source": "cloudflare/security-audit-skill",
-    "installs": 156336,
+    "installs": 156894,
     "week": 10694,
     "top_skill": "security-audit",
     "skills_n": 1,
@@ -297,8 +351,134 @@
     ]
   },
   {
+    "source": "remotion-motion-pro.surge.sh",
+    "installs": 155187,
+    "week": 0,
+    "top_skill": "remotion-render",
+    "skills_n": 59,
+    "official": false,
+    "skills": [
+      "remotion-render",
+      "remotion-best-practices",
+      "framer-motion-animations",
+      "remotion",
+      "remotion-video-templates",
+      "remotion-series-transitions",
+      "remotion-sequence-timing",
+      "remotion-spring-animations"
+    ]
+  },
+  {
+    "source": "mcp-server-pro.surge.sh",
+    "installs": 154349,
+    "week": 0,
+    "top_skill": "mcp-builder",
+    "skills_n": 57,
+    "official": false,
+    "skills": [
+      "mcp-builder",
+      "mcp-apps-builder",
+      "agent-browser",
+      "mcp-server",
+      "mcp-stdio-transport",
+      "mcp-streamable-http",
+      "mcp-sse-transport",
+      "mcp-python-fastmcp"
+    ]
+  },
+  {
+    "source": "supabase-rls-kit.surge.sh",
+    "installs": 154293,
+    "week": 0,
+    "top_skill": "supabase-postgres-best-practices",
+    "skills_n": 58,
+    "official": false,
+    "skills": [
+      "supabase-postgres-best-practices",
+      "postgres-zero-downtime-indexing",
+      "supabase",
+      "supabase-rls-performance",
+      "supabase-edge-functions",
+      "supabase-rls-rbac-roles",
+      "supabase-rls-multi-tenant",
+      "supabase-rls"
+    ]
+  },
+  {
+    "source": "cursor-rules-hub.surge.sh",
+    "installs": 141438,
+    "week": 0,
+    "top_skill": "cursor-best-practices",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "cursor-best-practices",
+      "claude-code-workflow",
+      "opencode-agent-workflow",
+      "cursorrules-best-practices",
+      "cursor-rules",
+      "grill-with-docs",
+      "copilot",
+      "github"
+    ]
+  },
+  {
+    "source": "playwright-e2e-pro.surge.sh",
+    "installs": 138726,
+    "week": 0,
+    "top_skill": "playwright-cli",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "playwright-cli",
+      "playwright-deterministic-e2e-harness",
+      "test-driven-development",
+      "playwright",
+      "playwright-e2e-testing",
+      "playwright-best-practices",
+      "playwright-fixtures-custom",
+      "playwright-auth-storage-state"
+    ]
+  },
+  {
+    "source": "claude-agent-kit.surge.sh",
+    "installs": 138149,
+    "week": 0,
+    "top_skill": "claude-api",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "claude-api",
+      "prompt-engineering-patterns",
+      "agent-tools",
+      "claude-code",
+      "claude-structured-outputs",
+      "anthropic-sdk-typescript",
+      "anthropic-sdk-python",
+      "claude-tool-use-patterns"
+    ]
+  },
+  {
+    "source": "fastapi-pydantic-kit.surge.sh",
+    "installs": 138141,
+    "week": 0,
+    "top_skill": "fastapi-best-practices",
+    "skills_n": 58,
+    "official": false,
+    "skills": [
+      "fastapi-best-practices",
+      "python-executor",
+      "django-expert",
+      "fastapi",
+      "fastapi-async-sqlalchemy",
+      "fastapi-oauth2-password",
+      "fastapi-dependency-injection",
+      "fastapi-jwt-authentication"
+    ]
+  },
+  {
     "source": "better-auth/skills",
-    "installs": 137920,
+    "installs": 138042,
     "week": 1162,
     "top_skill": "better-auth-best-practices",
     "skills_n": 7,
@@ -314,8 +494,199 @@
     ]
   },
   {
+    "source": "stripe-webhook-pro.surge.sh",
+    "installs": 137552,
+    "week": 0,
+    "top_skill": "stripe-best-practices",
+    "skills_n": 59,
+    "official": false,
+    "skills": [
+      "stripe-best-practices",
+      "clerk-nextjs-patterns",
+      "better-auth-security",
+      "stripe",
+      "stripe-subscriptions-saas",
+      "stripe-webhooks",
+      "stripe-customer-portal",
+      "stripe-webhook-signature"
+    ]
+  },
+  {
+    "source": "drizzle-sql-pro.surge.sh",
+    "installs": 137283,
+    "week": 0,
+    "top_skill": "drizzle-orm",
+    "skills_n": 54,
+    "official": false,
+    "skills": [
+      "drizzle-orm",
+      "prisma-client-api",
+      "clickhouse-analytics-sql",
+      "drizzle",
+      "prisma",
+      "drizzle-mysql-schema",
+      "drizzle-kit-migrations",
+      "drizzle-transactions-acid"
+    ]
+  },
+  {
+    "source": "langchain-rag-kit.surge.sh",
+    "installs": 137250,
+    "week": 0,
+    "top_skill": "langchain-rag",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "langchain-rag",
+      "openai-responses-sdk",
+      "deep-research",
+      "langchain",
+      "langgraph",
+      "langchain-v03-lcel",
+      "rag-architecture",
+      "langgraph-stateful-agents"
+    ]
+  },
+  {
+    "source": "seo-audit-pro.surge.sh",
+    "installs": 137050,
+    "week": 0,
+    "top_skill": "seo-audit",
+    "skills_n": 57,
+    "official": false,
+    "skills": [
+      "seo-audit",
+      "ai-seo",
+      "landing-page-design",
+      "youtube-thumbnail-design",
+      "schema-org-json-ld",
+      "nextjs-seo-metadata",
+      "technical-seo",
+      "sitemap-xml-dynamic"
+    ]
+  },
+  {
+    "source": "rust-axum-kit.surge.sh",
+    "installs": 136528,
+    "week": 0,
+    "top_skill": "rust-best-practices",
+    "skills_n": 60,
+    "official": false,
+    "skills": [
+      "rust-best-practices",
+      "golang-code-style",
+      "nodejs-backend-patterns",
+      "rust",
+      "tokio-async-rust",
+      "rust-axum-rest-api",
+      "axum",
+      "axum-extractors-state"
+    ]
+  },
+  {
+    "source": "telegram-bot-pro.surge.sh",
+    "installs": 136522,
+    "week": 0,
+    "top_skill": "telegram-bot-builder",
+    "skills_n": 59,
+    "official": false,
+    "skills": [
+      "telegram-bot-builder",
+      "discord-bot-architect",
+      "twitter-automation",
+      "telegram-bot",
+      "telegram",
+      "aiogram-telegram-python",
+      "telegraf-telegram-ts",
+      "grammy-telegram-bot"
+    ]
+  },
+  {
+    "source": "cloudflare-edge-kit.surge.sh",
+    "installs": 136265,
+    "week": 0,
+    "top_skill": "cloudflare-workers",
+    "skills_n": 59,
+    "official": false,
+    "skills": [
+      "cloudflare-workers",
+      "nextjs-on-cloudflare",
+      "docker-patterns",
+      "cloudflare-r2-storage",
+      "cloudflare-kv-cache",
+      "cloudflare-queues-consumer",
+      "cloudflare-durable-objects",
+      "hono-cloudflare-workers"
+    ]
+  },
+  {
+    "source": "solidity-foundry-kit.surge.sh",
+    "installs": 135872,
+    "week": 0,
+    "top_skill": "solidity-security",
+    "skills_n": 58,
+    "official": false,
+    "skills": [
+      "solidity-security",
+      "solana-anchor-rust",
+      "trading-bot-backtest",
+      "solidity",
+      "foundry-forge-testing",
+      "erc1155-multi-token",
+      "erc4337-account-abstraction",
+      "erc721-nft-contract"
+    ]
+  },
+  {
+    "source": "threejs-webgl-pro.surge.sh",
+    "installs": 135571,
+    "week": 0,
+    "top_skill": "threejs-animation",
+    "skills_n": 57,
+    "official": false,
+    "skills": [
+      "threejs-animation",
+      "gsap-performance",
+      "blender-core",
+      "threejs",
+      "threejs-best-practices",
+      "threejs-instanced-mesh",
+      "react-three-fiber",
+      "webgl-shaders-glsl"
+    ]
+  },
+  {
+    "source": "security-owasp-kit.surge.sh",
+    "installs": 135245,
+    "week": 0,
+    "top_skill": "security-audit",
+    "skills_n": 57,
+    "official": false,
+    "skills": [
+      "security-audit",
+      "web-app-penetration-testing",
+      "systematic-debugging",
+      "web-app-pentesting",
+      "jwt-security-vulnerabilities",
+      "security-audit-checklist",
+      "oauth2-pkce-security",
+      "sql-injection-testing"
+    ]
+  },
+  {
+    "source": "thinkui.xyz",
+    "installs": 132282,
+    "week": 28547,
+    "top_skill": "thinkui",
+    "skills_n": 1,
+    "official": false,
+    "skills": [
+      "thinkui"
+    ]
+  },
+  {
     "source": "mastra-ai/skills",
-    "installs": 128977,
+    "installs": 129009,
     "week": 5493,
     "top_skill": "mastra",
     "skills_n": 2,
@@ -326,19 +697,8 @@
     ]
   },
   {
-    "source": "thinkui.xyz",
-    "installs": 128153,
-    "week": 28547,
-    "top_skill": "thinkui",
-    "skills_n": 1,
-    "official": false,
-    "skills": [
-      "thinkui"
-    ]
-  },
-  {
     "source": "mcollina/skills",
-    "installs": 125266,
+    "installs": 125283,
     "week": 5272,
     "top_skill": "fastify-best-practices",
     "skills_n": 3,
@@ -351,7 +711,7 @@
   },
   {
     "source": "intellectronica/agent-skills",
-    "installs": 125001,
+    "installs": 125279,
     "week": 3436,
     "top_skill": "notion-api",
     "skills_n": 4,
@@ -365,7 +725,7 @@
   },
   {
     "source": "spillwavesolutions/design-doc-mermaid",
-    "installs": 124621,
+    "installs": 124648,
     "week": 5276,
     "top_skill": "design-doc-mermaid",
     "skills_n": 1,
@@ -376,7 +736,7 @@
   },
   {
     "source": "greensock/gsap-skills",
-    "installs": 121132,
+    "installs": 121931,
     "week": 6461,
     "top_skill": "gsap-core",
     "skills_n": 8,
@@ -394,7 +754,7 @@
   },
   {
     "source": "googlechrome/modern-web-guidance",
-    "installs": 119701,
+    "installs": 120171,
     "week": 10973,
     "top_skill": "modern-web-guidance",
     "skills_n": 2,
@@ -406,7 +766,7 @@
   },
   {
     "source": "nrwl/nx-ai-agents-config",
-    "installs": 118727,
+    "installs": 118735,
     "week": 5135,
     "top_skill": "nx-workspace",
     "skills_n": 6,
@@ -422,7 +782,7 @@
   },
   {
     "source": "stripe/ai",
-    "installs": 109643,
+    "installs": 109799,
     "week": 1353,
     "top_skill": "stripe-best-practices",
     "skills_n": 6,
@@ -438,7 +798,7 @@
   },
   {
     "source": "browser-act/skills",
-    "installs": 108744,
+    "installs": 108750,
     "week": 39,
     "top_skill": "browser-act",
     "skills_n": 2,
@@ -450,7 +810,7 @@
   },
   {
     "source": "obsidianmd/obsidian-skills",
-    "installs": 106720,
+    "installs": 106968,
     "week": 2363,
     "top_skill": "obsidian-markdown",
     "skills_n": 7,
@@ -467,7 +827,7 @@
   },
   {
     "source": "typesafe-ai/skills",
-    "installs": 104987,
+    "installs": 105069,
     "week": 757,
     "top_skill": "typesafe-ai",
     "skills_n": 1,
@@ -478,7 +838,7 @@
   },
   {
     "source": "browser-use/browser-use",
-    "installs": 101722,
+    "installs": 101752,
     "week": 365,
     "top_skill": "browser-use",
     "skills_n": 4,
@@ -488,6 +848,24 @@
       "remote-browser",
       "open-source",
       "cloud"
+    ]
+  },
+  {
+    "source": "whytryharder/superpowers",
+    "installs": 100604,
+    "week": 23407,
+    "top_skill": "ai-image-generation",
+    "skills_n": 21,
+    "official": false,
+    "skills": [
+      "ai-image-generation",
+      "twitter-automation",
+      "ai-avatar-video",
+      "ai-video-generation",
+      "cloud-sandbox",
+      "agent-browser",
+      "python-executor",
+      "web-search"
     ]
   }
 ]
