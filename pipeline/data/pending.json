@@ -406,6 +406,13 @@
     "first_seen": "2026-11-26"
   },
   {
+    "full_name": "zenstory-ai/oh-story",
+    "stars": 9643,
+    "kind": "skills-npx",
+    "desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+    "first_seen": "2026-12-22"
+  },
+  {
     "full_name": "nexu-io/openmotion",
     "stars": 9525,
     "kind": "skills-npx",
@@ -1071,17 +1078,17 @@
     "first_seen": "2026-12-09"
   },
   {
-    "full_name": "hex/claude-council",
-    "stars": 1000,
-    "kind": "plugin",
-    "desc": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
-    "first_seen": "2026-12-19"
-  },
-  {
     "full_name": "ccplugins/awesome-claude-code-plugins",
     "stars": 1000,
     "kind": "plugin",
     "desc": "Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code",
     "first_seen": "2026-11-08"
+  },
+  {
+    "full_name": "hex/claude-council",
+    "stars": 1000,
+    "kind": "plugin",
+    "desc": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
+    "first_seen": "2026-12-19"
   }
 ]
