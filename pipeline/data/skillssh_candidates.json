@@ -1,7 +1,7 @@
 [
   {
     "source": "larksuite/cli",
-    "installs": 527554,
+    "installs": 528911,
     "week": 7381,
     "top_skill": "lark-doc",
     "skills_n": 29,
@@ -19,7 +19,7 @@
   },
   {
     "source": "wind-alice/alicemarket",
-    "installs": 287124,
+    "installs": 287602,
     "week": 7607,
     "top_skill": "wind-mcp-skill",
     "skills_n": 3,
@@ -44,7 +44,7 @@
   },
   {
     "source": "sentry/dev",
-    "installs": 227746,
+    "installs": 228886,
     "week": 5195,
     "top_skill": "sentry-cli",
     "skills_n": 1,
@@ -55,7 +55,7 @@
   },
   {
     "source": "shadcn-ui/ui",
-    "installs": 198433,
+    "installs": 199718,
     "week": 10337,
     "top_skill": "shadcn",
     "skills_n": 2,
@@ -67,7 +67,7 @@
   },
   {
     "source": "liarjsdev/liarjs-skills",
-    "installs": 167978,
+    "installs": 169109,
     "week": 7965,
     "top_skill": "browser-fingerprint-audit",
     "skills_n": 4,
@@ -81,7 +81,7 @@
   },
   {
     "source": "cloudflare/security-audit-skill",
-    "installs": 158368,
+    "installs": 159004,
     "week": 7612,
     "top_skill": "security-audit",
     "skills_n": 1,
@@ -92,7 +92,7 @@
   },
   {
     "source": "better-auth/skills",
-    "installs": 138439,
+    "installs": 138577,
     "week": 976,
     "top_skill": "better-auth-best-practices",
     "skills_n": 7,
@@ -109,7 +109,7 @@
   },
   {
     "source": "mastra-ai/skills",
-    "installs": 129189,
+    "installs": 129238,
     "week": 4686,
     "top_skill": "mastra",
     "skills_n": 2,
@@ -121,7 +121,7 @@
   },
   {
     "source": "intellectronica/agent-skills",
-    "installs": 126429,
+    "installs": 126989,
     "week": 3481,
     "top_skill": "notion-api",
     "skills_n": 4,
@@ -135,7 +135,7 @@
   },
   {
     "source": "mcollina/skills",
-    "installs": 125379,
+    "installs": 125413,
     "week": 4408,
     "top_skill": "fastify-best-practices",
     "skills_n": 3,
@@ -147,19 +147,8 @@
     ]
   },
   {
-    "source": "spillwavesolutions/design-doc-mermaid",
-    "installs": 124747,
-    "week": 4441,
-    "top_skill": "design-doc-mermaid",
-    "skills_n": 1,
-    "official": false,
-    "skills": [
-      "design-doc-mermaid"
-    ]
-  },
-  {
     "source": "greensock/gsap-skills",
-    "installs": 124065,
+    "installs": 124970,
     "week": 6814,
     "top_skill": "gsap-core",
     "skills_n": 8,
@@ -176,8 +165,19 @@
     ]
   },
   {
+    "source": "spillwavesolutions/design-doc-mermaid",
+    "installs": 124775,
+    "week": 4441,
+    "top_skill": "design-doc-mermaid",
+    "skills_n": 1,
+    "official": false,
+    "skills": [
+      "design-doc-mermaid"
+    ]
+  },
+  {
     "source": "googlechrome/modern-web-guidance",
-    "installs": 121606,
+    "installs": 122230,
     "week": 7457,
     "top_skill": "modern-web-guidance",
     "skills_n": 2,
@@ -189,7 +189,7 @@
   },
   {
     "source": "nrwl/nx-ai-agents-config",
-    "installs": 118792,
+    "installs": 118805,
     "week": 4297,
     "top_skill": "nx-workspace",
     "skills_n": 6,
@@ -205,15 +205,15 @@
   },
   {
     "source": "stripe/ai",
-    "installs": 110383,
+    "installs": 110606,
     "week": 1436,
     "top_skill": "stripe-best-practices",
     "skills_n": 6,
     "official": true,
     "skills": [
       "stripe-best-practices",
-      "upgrade-stripe",
       "stripe-projects",
+      "upgrade-stripe",
       "stripe-directory",
       "connect-recommend",
       "stripe-docs"
@@ -221,7 +221,7 @@
   },
   {
     "source": "browser-act/skills",
-    "installs": 108760,
+    "installs": 108764,
     "week": 65,
     "top_skill": "browser-act",
     "skills_n": 2,
@@ -233,7 +233,7 @@
   },
   {
     "source": "obsidianmd/obsidian-skills",
-    "installs": 107422,
+    "installs": 107664,
     "week": 2121,
     "top_skill": "obsidian-markdown",
     "skills_n": 7,
@@ -250,7 +250,7 @@
   },
   {
     "source": "typesafe-ai/skills",
-    "installs": 105271,
+    "installs": 105335,
     "week": 712,
     "top_skill": "typesafe-ai",
     "skills_n": 1,
@@ -261,7 +261,7 @@
   },
   {
     "source": "browser-use/browser-use",
-    "installs": 101893,
+    "installs": 101957,
     "week": 317,
     "top_skill": "browser-use",
     "skills_n": 4,
@@ -275,13 +275,24 @@
   },
   {
     "source": "vercel/turborepo",
-    "installs": 100213,
+    "installs": 100319,
     "week": 1844,
     "top_skill": "turborepo",
     "skills_n": 1,
     "official": true,
     "skills": [
       "turborepo"
+    ]
+  },
+  {
+    "source": "herdrdev/herdr",
+    "installs": 100296,
+    "week": 2828,
+    "top_skill": "herdr",
+    "skills_n": 1,
+    "official": false,
+    "skills": [
+      "herdr"
     ]
   }
 ]
