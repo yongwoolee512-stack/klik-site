@@ -630,6 +630,13 @@
     "first_seen": "2026-10-31"
   },
   {
+    "full_name": "mcncarl/yichen-skills",
+    "stars": 5598,
+    "kind": "skills-npx",
+    "desc": "公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code and Codex. Personal non-commercial use.",
+    "first_seen": "2026-12-25"
+  },
+  {
     "full_name": "JimLiu/baoyu-design",
     "stars": 5544,
     "kind": "skills-npx",
@@ -1085,17 +1092,17 @@
     "first_seen": "2026-12-09"
   },
   {
-    "full_name": "hex/claude-council",
-    "stars": 1000,
-    "kind": "plugin",
-    "desc": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
-    "first_seen": "2026-12-19"
-  },
-  {
     "full_name": "ccplugins/awesome-claude-code-plugins",
     "stars": 1000,
     "kind": "plugin",
     "desc": "Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code",
     "first_seen": "2026-11-08"
+  },
+  {
+    "full_name": "hex/claude-council",
+    "stars": 1000,
+    "kind": "plugin",
+    "desc": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
+    "first_seen": "2026-12-19"
   }
 ]
