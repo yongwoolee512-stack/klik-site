@@ -1,849 +1,849 @@
 {
   "pptx": {
+    "skill": "pptx",
     "skills_n": 20,
     "source": "anthropics/skills",
-    "skill": "pptx",
     "week": 5673,
-    "installs": 285483
+    "installs": 286010
   },
   "xlsx": {
+    "skill": "xlsx",
     "skills_n": 20,
     "source": "anthropics/skills",
-    "skill": "xlsx",
     "week": 4845,
-    "installs": 224676
+    "installs": 225156
   },
   "docx": {
+    "skill": "docx",
     "skills_n": 20,
     "source": "anthropics/skills",
-    "skill": "docx",
     "week": 5103,
-    "installs": 245386
+    "installs": 245877
   },
   "pdf": {
+    "skill": "pdf",
     "skills_n": 20,
     "source": "anthropics/skills",
-    "skill": "pdf",
     "week": 5153,
-    "installs": 257986
+    "installs": 258499
   },
   "frontend": {
+    "skill": "frontend-design",
     "skills_n": 10,
     "source": "anthropics/claude-code",
-    "skill": "frontend-design",
     "week": 0,
     "installs": 63898
   },
   "figma": {
+    "skill": "figma-use",
     "skills_n": 11,
     "source": "figma/mcp-server-guide",
-    "skill": "figma-use",
     "week": 316,
-    "installs": 11720
+    "installs": 11752
   },
   "context7": {
+    "skill": "context7-cli",
     "skills_n": 3,
     "source": "upstash/context7",
-    "skill": "context7-cli",
     "week": 393,
-    "installs": 10916
+    "installs": 10951
   },
   "code-review": {
+    "skill": "frontend-design",
     "skills_n": 10,
     "source": "anthropics/claude-code",
-    "skill": "frontend-design",
     "week": 0,
     "installs": 63898
   },
   "computer-use": {
+    "skill": "frontend-design",
     "skills_n": 10,
     "source": "anthropics/claude-code",
-    "skill": "frontend-design",
     "week": 0,
     "installs": 63898
   },
   "ponytail": {
+    "skill": "ponytail",
     "skills_n": 7,
     "source": "dietrichgebert/ponytail",
-    "skill": "ponytail",
     "week": 9701,
-    "installs": 182902
+    "installs": 183696
   },
   "superpowers": {
+    "skill": "brainstorming",
     "skills_n": 15,
     "source": "obra/superpowers",
-    "skill": "brainstorming",
     "week": 9870,
-    "installs": 477686
+    "installs": 478359
   },
   "claude-mem": {
+    "skill": "mem-search",
     "skills_n": 20,
     "source": "thedotmack/claude-mem",
-    "skill": "mem-search",
     "week": 218,
-    "installs": 10624
+    "installs": 10640
   },
   "caveman": {
+    "skill": "caveman",
     "skills_n": 23,
     "source": "juliusbrussee/caveman",
-    "skill": "caveman",
     "week": 10635,
-    "installs": 695627
+    "installs": 696540
   },
   "context-mode": {
+    "skill": "context-mode",
     "skills_n": 1,
     "source": "mksglu/context-mode",
-    "skill": "context-mode",
     "week": 0,
     "installs": 3017
   },
   "gstack": {
+    "skill": "gstack",
     "skills_n": 1,
     "source": "garrytan/gstack",
-    "skill": "gstack",
     "week": 243,
-    "installs": 26087
+    "installs": 26109
   },
   "graphify": {
+    "skill": "graphify",
     "skills_n": 1,
     "source": "graphify-labs/graphify",
-    "skill": "graphify",
     "week": 1074,
-    "installs": 20046
+    "installs": 20162
   },
   "postiz": {
+    "skill": "postiz",
     "skills_n": 1,
     "source": "gitroomhq/postiz-agent",
-    "skill": "postiz",
     "week": 232,
-    "installs": 6781
+    "installs": 6810
   },
   "claude-md-management": {
+    "skill": "frontend-design",
     "skills_n": 27,
     "source": "anthropics/claude-plugins-official",
-    "skill": "frontend-design",
     "week": 567,
-    "installs": 22306
+    "installs": 22345
   },
   "security-guidance": {
+    "skill": "frontend-design",
     "skills_n": 27,
     "source": "anthropics/claude-plugins-official",
-    "skill": "frontend-design",
     "week": 567,
-    "installs": 22306
+    "installs": 22345
   },
   "superdesign": {
+    "skill": "superdesign",
     "skills_n": 1,
     "source": "superdesigndev/superdesign-skill",
-    "skill": "superdesign",
     "week": 227,
-    "installs": 13591
+    "installs": 13612
   },
   "mongodb": {
+    "skill": "mongodb-query-optimizer",
     "skills_n": 7,
     "source": "mongodb/agent-skills",
-    "skill": "mongodb-query-optimizer",
     "week": 137,
-    "installs": 8492
+    "installs": 8505
   },
   "railway": {
+    "skill": "use-railway",
     "skills_n": 1,
     "source": "railwayapp/railway-skills",
-    "skill": "use-railway",
     "week": 275,
-    "installs": 11466
+    "installs": 11504
   },
   "expo": {
+    "skill": "expo-dev-client",
     "skills_n": 39,
     "source": "expo/skills",
-    "skill": "expo-dev-client",
     "week": 1720,
-    "installs": 85162
+    "installs": 85348
   },
   "shopify": {
+    "skill": "shopify-admin",
     "skills_n": 22,
     "source": "shopify/shopify-ai-toolkit",
-    "skill": "shopify-admin",
     "week": 35,
-    "installs": 18188
+    "installs": 18190
   },
   "chrome-devtools": {
+    "skill": "chrome-devtools-cli",
     "skills_n": 7,
     "source": "chromedevtools/chrome-devtools-mcp",
-    "skill": "chrome-devtools-cli",
     "week": 923,
-    "installs": 14365
+    "installs": 14408
   },
   "session-report": {
+    "skill": "session-report",
     "skills_n": 27,
     "source": "anthropics/claude-plugins-official",
-    "skill": "session-report",
     "week": 189,
-    "installs": 5654
+    "installs": 5659
   },
   "receipts": {
+    "skill": "receipts",
     "skills_n": 27,
     "source": "anthropics/claude-plugins-official",
-    "skill": "receipts",
     "week": 183,
-    "installs": 3964
+    "installs": 3969
   },
   "playground": {
+    "skill": "playground",
     "skills_n": 27,
     "source": "anthropics/claude-plugins-official",
-    "skill": "playground",
     "week": 203,
-    "installs": 10022
+    "installs": 10029
   },
   "code-simplifier": {
+    "skill": "frontend-design",
     "skills_n": 27,
     "source": "anthropics/claude-plugins-official",
-    "skill": "frontend-design",
     "week": 567,
-    "installs": 22306
+    "installs": 22345
   },
   "resend": {
+    "skill": "resend",
     "skills_n": 5,
     "source": "resend/resend-skills",
-    "skill": "resend",
     "week": 357,
-    "installs": 26699
+    "installs": 26745
   },
   "huggingface": {
+    "skill": "huggingface-datasets",
     "skills_n": 7,
     "source": "huggingface/skills",
-    "skill": "huggingface-datasets",
     "week": 67,
-    "installs": 3209
+    "installs": 3220
   },
   "prompts-chat": {
+    "skill": "skill-lookup",
     "skills_n": 1,
     "source": "f/prompts.chat",
-    "skill": "skill-lookup",
     "week": 43,
-    "installs": 2886
+    "installs": 2901
   },
   "ui-ux-pro-max": {
+    "skill": "ui-ux-pro-max",
     "skills_n": 13,
     "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "skill": "ui-ux-pro-max",
     "week": 15827,
-    "installs": 534112
+    "installs": 535627
   },
   "addy-agent-skills": {
+    "skill": "code-review-and-quality",
     "skills_n": 26,
     "source": "addyosmani/agent-skills",
-    "skill": "code-review-and-quality",
     "week": 4128,
-    "installs": 112807
+    "installs": 113198
   },
   "taste-skill": {
+    "skill": "design-taste-frontend",
     "skills_n": 16,
     "source": "leonxlnx/taste-skill",
-    "skill": "design-taste-frontend",
     "week": 26972,
-    "installs": 933934
+    "installs": 935723
   },
   "last30days": {
+    "skill": "last30days",
     "skills_n": 1,
     "source": "mvanhorn/last30days-skill",
-    "skill": "last30days",
     "week": 4362,
-    "installs": 85530
+    "installs": 85876
   },
   "diagram-design": {
+    "skill": "diagram-design",
     "skills_n": 1,
     "source": "cathrynlavery/diagram-design",
-    "skill": "diagram-design",
     "week": 4758,
-    "installs": 51528
+    "installs": 51745
   },
   "humanizer": {
+    "skill": "humanizer",
     "skills_n": 1,
     "source": "blader/humanizer",
-    "skill": "humanizer",
     "week": 908,
-    "installs": 18182
+    "installs": 18263
   },
   "marketing-skills": {
+    "skill": "copywriting",
     "skills_n": 72,
     "source": "coreyhaines31/marketingskills",
-    "skill": "copywriting",
     "week": 8025,
-    "installs": 299885
+    "installs": 300675
   },
   "academic-research": {
+    "skill": "academic-paper",
     "skills_n": 4,
     "source": "imbad0202/academic-research-skills",
-    "skill": "academic-paper",
     "week": 305,
-    "installs": 13226
+    "installs": 13256
   },
   "hallmark": {
+    "skill": "hallmark",
     "skills_n": 1,
     "source": "nutlope/hallmark",
-    "skill": "hallmark",
     "week": 12164,
-    "installs": 174037
+    "installs": 174943
   },
   "agentmemory": {
+    "skill": "agentmemory-agents",
     "skills_n": 17,
     "source": "rohitg00/agentmemory",
-    "skill": "agentmemory-agents",
     "week": 164,
-    "installs": 12760
+    "installs": 12777
   },
   "alireza-skills": {
+    "skill": "engineering-skills",
     "skills_n": 1,
     "source": "alirezarezvani/claude-skills",
-    "skill": "engineering-skills",
     "week": 14,
-    "installs": 2534
+    "installs": 2535
   },
   "planning-with-files": {
+    "skill": "planning-with-files",
     "skills_n": 7,
     "source": "othmanadi/planning-with-files",
-    "skill": "planning-with-files",
     "week": 804,
-    "installs": 52702
+    "installs": 52769
   },
   "baoyu-skills": {
+    "skill": "baoyu-post-to-wechat",
     "skills_n": 24,
     "source": "jimliu/baoyu-skills",
-    "skill": "baoyu-post-to-wechat",
     "week": 152,
-    "installs": 35788
+    "installs": 35799
   },
   "compound-engineering": {
+    "skill": "ce-brainstorm",
     "skills_n": 24,
     "source": "everyinc/compound-engineering-plugin",
-    "skill": "ce-brainstorm",
     "week": 63,
-    "installs": 4504
+    "installs": 4512
   },
   "claude-seo": {
+    "skill": "seo",
     "skills_n": 26,
     "source": "agricidaniel/claude-seo",
-    "skill": "seo",
     "week": 450,
-    "installs": 13102
+    "installs": 13145
   },
   "brag": {
+    "skill": "brag",
     "skills_n": 2,
     "source": "latent-spaces/brag",
-    "skill": "brag",
     "week": 897,
-    "installs": 29582
+    "installs": 29680
   },
   "ai-research-skills": {
+    "skill": "ml-paper-writing",
     "skills_n": 1,
     "source": "orchestra-research/ai-research-skills",
-    "skill": "ml-paper-writing",
     "week": 84,
-    "installs": 2993
+    "installs": 2999
   },
   "garden-skills": {
+    "skill": "web-design-engineer",
     "skills_n": 5,
     "source": "conardli/garden-skills",
-    "skill": "web-design-engineer",
     "week": 253,
-    "installs": 11618
+    "installs": 11640
   },
   "fullstack-skills": {
+    "skill": "laravel-specialist",
     "skills_n": 66,
     "source": "jeffallan/claude-skills",
-    "skill": "laravel-specialist",
     "week": 161,
-    "installs": 25026
+    "installs": 25040
   },
   "kami": {
+    "skill": "kami",
     "skills_n": 1,
     "source": "tw93/kami",
-    "skill": "kami",
     "week": 101,
-    "installs": 14502
+    "installs": 14510
   },
   "claude-ads": {
+    "skill": "ads-meta",
     "skills_n": 23,
     "source": "agricidaniel/claude-ads",
-    "skill": "ads-meta",
     "week": 205,
-    "installs": 6470
+    "installs": 6480
   },
   "universal-modder": {
+    "skill": "reverse-engineering",
     "skills_n": 5,
     "source": "rehan-remade/universal-modder",
-    "skill": "reverse-engineering",
     "week": 97,
-    "installs": 2819
+    "installs": 2836
   },
   "pm-skills": {
+    "skill": "prd-development",
     "skills_n": 43,
     "source": "deanpeters/product-manager-skills",
-    "skill": "prd-development",
     "week": 81,
-    "installs": 5221
+    "installs": 5240
   },
   "waza": {
+    "skill": "health",
     "skills_n": 9,
     "source": "tw93/waza",
-    "skill": "health",
     "week": 111,
-    "installs": 19723
+    "installs": 19735
   },
   "linkedin-skills": {
+    "skill": "linkedin-marketing",
     "skills_n": 1,
     "source": "sergebulaev/linkedin-skills",
-    "skill": "linkedin-marketing",
     "week": 100,
-    "installs": 2571
+    "installs": 2584
   },
   "logo-design": {
+    "skill": "logo-design",
     "skills_n": 1,
     "source": "kaankiziltug/logo-design-skill",
-    "skill": "logo-design",
     "week": 896,
-    "installs": 7580
+    "installs": 7696
   },
   "answer-with-html": {
+    "skill": "answer-me-with-html",
     "skills_n": 1,
     "source": "qingyuna/answer-me-with-html",
-    "skill": "answer-me-with-html",
     "week": 284,
-    "installs": 10421
+    "installs": 10426
   },
   "design-extract": {
+    "skill": "extract-design",
     "skills_n": 1,
     "source": "manavarya09/design-extract",
-    "skill": "extract-design",
     "week": 62,
-    "installs": 4021
+    "installs": 4028
   },
   "scroll-craft": {
+    "skill": "scroll-craft",
     "skills_n": 1,
     "source": "nateherkai/scroll-craft",
-    "skill": "scroll-craft",
     "week": 250,
-    "installs": 3061
+    "installs": 3076
   },
   "obsidian-wiki": {
+    "skill": "llm-wiki",
     "skills_n": 24,
     "source": "ar9av/obsidian-wiki",
-    "skill": "llm-wiki",
     "week": 25,
-    "installs": 4317
+    "installs": 4319
   },
   "web-quality": {
+    "skill": "web-quality-audit",
     "skills_n": 6,
     "source": "addyosmani/web-quality-skills",
-    "skill": "web-quality-audit",
     "week": 1377,
-    "installs": 46141
+    "installs": 46293
   },
   "wondel-skills": {
+    "skill": "ux-heuristics",
     "skills_n": 65,
     "source": "wondelai/skills",
-    "skill": "ux-heuristics",
     "week": 872,
-    "installs": 14479
+    "installs": 14563
   },
   "terraform-skill": {
+    "skill": "terraform-skill",
     "skills_n": 1,
     "source": "antonbabenko/terraform-skill",
-    "skill": "terraform-skill",
     "week": 268,
-    "installs": 9807
+    "installs": 9827
   },
   "ios-simulator": {
+    "skill": "ios-simulator-skill",
     "skills_n": 1,
     "source": "conorluddy/ios-simulator-skill",
-    "skill": "ios-simulator-skill",
     "week": 40,
-    "installs": 2726
+    "installs": 2744
   },
   "find-skills": {
+    "skill": "find-skills",
     "skills_n": 1,
     "source": "vercel-labs/skills",
-    "skill": "find-skills",
     "week": 97404,
-    "installs": 4921615
+    "installs": 4925792
   },
   "mattpocock-skills": {
+    "skill": "grill-me",
     "skills_n": 58,
     "source": "mattpocock/skills",
-    "skill": "grill-me",
     "week": 38872,
-    "installs": 1767549
+    "installs": 1770820
   },
   "hyperframes": {
+    "skill": "hyperframes-cli",
     "skills_n": 51,
     "source": "heygen-com/hyperframes",
-    "skill": "hyperframes-cli",
     "week": 79514,
-    "installs": 2045313
+    "installs": 2054652
   },
   "agent-browser": {
+    "skill": "agent-browser",
     "skills_n": 1,
     "source": "vercel-labs/agent-browser",
-    "skill": "agent-browser",
     "week": 135891,
-    "installs": 2257894
+    "installs": 2265872
   },
   "reddit-automation": {
+    "skill": "reddit-automation",
     "skills_n": 2,
     "source": "flowkit-labs/skills",
-    "skill": "reddit-automation",
     "week": 10,
     "installs": 14
   },
   "sleek-design-mobile": {
+    "skill": "design-mobile-apps",
     "skills_n": 1,
     "source": "designed-by-ai/skills",
-    "skill": "design-mobile-apps",
     "week": 11,
     "installs": 14
   },
   "vercel-agent-skills": {
+    "skill": "web-design-guidelines",
     "skills_n": 9,
     "source": "vercel-labs/agent-skills",
-    "skill": "web-design-guidelines",
     "week": 28006,
-    "installs": 1021741
+    "installs": 1024235
   },
   "remotion-skills": {
+    "skill": "remotion-best-practices",
     "skills_n": 15,
     "source": "remotion-dev/skills",
-    "skill": "remotion-best-practices",
     "week": 59660,
-    "installs": 1166302
+    "installs": 1172624
   },
   "azure-skills": {
+    "skill": "microsoft-foundry",
     "skills_n": 34,
     "source": "microsoft/azure-skills",
-    "skill": "microsoft-foundry",
     "week": 67057,
-    "installs": 954030
+    "installs": 954907
   },
   "google-agents-cli": {
+    "skill": "google-agents-cli-adk-code",
     "skills_n": 7,
     "source": "google/agents-cli",
-    "skill": "google-agents-cli-adk-code",
     "week": 15657,
-    "installs": 662036
+    "installs": 662839
   },
   "rigorpilot": {
+    "skill": "paper-context-resolver",
     "skills_n": 11,
     "source": "lllllllama/rigorpilot-skills",
-    "skill": "paper-context-resolver",
     "week": 8,
     "installs": 13
   },
   "runcomfy-skills": {
+    "skill": "video-edit",
     "skills_n": 29,
     "source": "prime-skills/runcomfy-agent-skills",
-    "skill": "video-edit",
     "week": 7,
     "installs": 13
   },
   "emil-design-skills": {
+    "skill": "emil-design-eng",
     "skills_n": 23,
     "source": "emilkowalski/skills",
-    "skill": "emil-design-eng",
     "week": 20545,
-    "installs": 562817
+    "installs": 564405
   },
   "prisma-skills": {
+    "skill": "prisma-client-api",
     "skills_n": 11,
     "source": "prisma/skills",
-    "skill": "prisma-client-api",
     "week": 11005,
-    "installs": 500048
+    "installs": 500871
   },
   "impeccable": {
+    "skill": "impeccable",
     "skills_n": 24,
     "source": "pbakaus/impeccable",
-    "skill": "impeccable",
     "week": 19551,
-    "installs": 512296
+    "installs": 513898
   },
   "orca-skills": {
+    "skill": "orca-cli",
     "skills_n": 9,
     "source": "stablyai/orca",
-    "skill": "orca-cli",
     "week": 1422,
-    "installs": 372394
+    "installs": 372455
   },
   "neon-skills": {
+    "skill": "neon-postgres",
     "skills_n": 9,
     "source": "neondatabase/agent-skills",
-    "skill": "neon-postgres",
     "week": 5420,
-    "installs": 343870
+    "installs": 344529
   },
   "just-scrape": {
+    "skill": "just-scrape",
     "skills_n": 1,
     "source": "scrapegraphai/just-scrape",
-    "skill": "just-scrape",
     "week": 0,
     "installs": 12
   },
   "higgsfield": {
+    "skill": "higgsfield-generate",
     "skills_n": 10,
     "source": "higgsfield-ai/skills",
-    "skill": "higgsfield-generate",
     "week": 10290,
-    "installs": 316116
+    "installs": 317968
   },
   "uizze": {
+    "skill": "uizze-ui",
     "skills_n": 2,
     "source": "uizze/uizze",
-    "skill": "uizze-ui",
     "week": 5,
     "installs": 13
   },
   "archify": {
+    "skill": "archify",
     "skills_n": 3,
     "source": "tt-a1i/archify",
-    "skill": "archify",
     "week": 3342,
-    "installs": 210073
+    "installs": 210354
   },
   "convex-skills": {
+    "skill": "convex-create-component",
     "skills_n": 34,
     "source": "convex/agent-skills",
-    "skill": "convex-create-component",
     "week": 2423,
-    "installs": 152875
+    "installs": 153077
   },
   "extract-design-system": {
+    "skill": "extract-design-system",
     "skills_n": 1,
     "source": "arvindrk/extract-design-system",
-    "skill": "extract-design-system",
     "week": 383,
-    "installs": 133718
+    "installs": 133755
   },
   "autonnel-funnel-skills": {
+    "skill": "landing-page-conversion-audit",
     "skills_n": 6,
     "source": "autonnel/autonnel-skills",
-    "skill": "landing-page-conversion-audit",
     "week": 9,
     "installs": 12
   },
   "review-loop": {
+    "skill": "review-loop",
     "skills_n": 1,
     "source": "2dmurali/review-loop-skill",
-    "skill": "review-loop",
     "week": 892,
-    "installs": 121058
+    "installs": 121059
   },
   "playwright-best-practices": {
+    "skill": "playwright-best-practices",
     "skills_n": 1,
     "source": "currents-dev/playwright-best-practices-skill",
-    "skill": "playwright-best-practices",
     "week": 3383,
-    "installs": 125176
+    "installs": 125402
   },
   "wshobson-agents": {
+    "skill": "typescript-advanced-types",
     "skills_n": 183,
     "source": "wshobson/agents",
-    "skill": "typescript-advanced-types",
     "week": 2246,
-    "installs": 111058
+    "installs": 111158
   },
   "trailofbits-skills": {
+    "skill": "differential-review",
     "skills_n": 90,
     "source": "trailofbits/skills",
-    "skill": "differential-review",
     "week": 694,
-    "installs": 14677
+    "installs": 14770
   },
   "dotnet-skills": {
+    "skill": "optimizing-ef-core-queries",
     "skills_n": 111,
     "source": "dotnet/skills",
-    "skill": "optimizing-ef-core-queries",
     "week": 549,
-    "installs": 9998
+    "installs": 10037
   },
   "ruflo": {
+    "skill": "ruflo",
     "skills_n": 1,
     "source": "ruvnet/ruflo",
-    "skill": "ruflo",
     "week": 85,
-    "installs": 4561
+    "installs": 4570
   },
   "mempalace": {
+    "skill": "mempalace",
     "skills_n": 2,
     "source": "mempalace/mempalace",
-    "skill": "mempalace",
     "week": 148,
-    "installs": 3084
+    "installs": 3094
   },
   "book-to-skill": {
+    "skill": "book-to-skill",
     "skills_n": 1,
     "source": "virgiliojr94/book-to-skill",
-    "skill": "book-to-skill",
     "week": 372,
-    "installs": 11510
+    "installs": 11549
   },
   "scientific-agent-skills": {
+    "skill": "scientific-writing",
     "skills_n": 58,
     "source": "k-dense-ai/scientific-agent-skills",
-    "skill": "scientific-writing",
     "week": 85,
-    "installs": 3145
+    "installs": 3152
   },
   "gws-cli": {
+    "skill": "gws-gmail",
     "skills_n": 95,
     "source": "googleworkspace/cli",
-    "skill": "gws-gmail",
     "week": 1154,
-    "installs": 92104
+    "installs": 92162
   },
   "guizang-ppt-skill": {
+    "skill": "guizang-ppt-skill",
     "skills_n": 1,
     "source": "op7418/guizang-ppt-skill",
-    "skill": "guizang-ppt-skill",
     "week": 420,
-    "installs": 30934
+    "installs": 30976
   },
   "huashu-design": {
+    "skill": "huashu-design",
     "skills_n": 1,
     "source": "alchaincyf/huashu-design",
-    "skill": "huashu-design",
     "week": 703,
-    "installs": 58048
+    "installs": 58131
   },
   "ego-lite": {
+    "skill": "ego-browser",
     "skills_n": 1,
     "source": "citrolabs/ego-lite",
-    "skill": "ego-browser",
     "week": 2075,
-    "installs": 27631
+    "installs": 27777
   },
   "notebooklm-py": {
+    "skill": "notebooklm",
     "skills_n": 1,
     "source": "teng-lin/notebooklm-py",
-    "skill": "notebooklm",
     "week": 55,
-    "installs": 10551
+    "installs": 10556
   },
   "video-shotcraft": {
+    "skill": "video-shotcraft",
     "skills_n": 1,
     "source": "vincentwei1021/video-shotcraft",
-    "skill": "video-shotcraft",
     "week": 1877,
-    "installs": 18109
+    "installs": 18325
   },
   "drawio-skill": {
+    "skill": "drawio-skill",
     "skills_n": 1,
     "source": "agents365-ai/drawio-skill",
-    "skill": "drawio-skill",
     "week": 492,
-    "installs": 10325
+    "installs": 10349
   },
   "antislop": {
+    "skill": "antislop",
     "skills_n": 7,
     "source": "miqdadbadjuber/anti-slop",
-    "skill": "antislop",
     "week": 1115,
-    "installs": 17606
+    "installs": 17712
   },
   "gamedev-agent-skills": {
+    "skill": "game-feel",
     "skills_n": 83,
     "source": "gamedev-skills/awesome-gamedev-agent-skills",
-    "skill": "game-feel",
     "week": 4018,
-    "installs": 42870
+    "installs": 43951
   },
   "antfu-skills": {
+    "skill": "vitest",
     "skills_n": 18,
     "source": "antfu/skills",
-    "skill": "vitest",
     "week": 888,
-    "installs": 53365
+    "installs": 53443
   },
   "anti-slop-oxlint": {
+    "skill": "install-anti-slop",
     "skills_n": 1,
     "source": "dmmulroy/anti-slop",
-    "skill": "install-anti-slop",
     "week": 157,
-    "installs": 17666
+    "installs": 17682
   },
   "task-observer": {
+    "skill": "task-observer",
     "skills_n": 1,
     "source": "rebelytics/one-skill-to-rule-them-all",
-    "skill": "task-observer",
     "week": 853,
-    "installs": 24476
+    "installs": 24535
   },
   "oil-ui": {
+    "skill": "oil-ui",
     "skills_n": 1,
     "source": "oil-oil/oil-ui",
-    "skill": "oil-ui",
     "week": 796,
-    "installs": 9157
+    "installs": 9229
   },
   "design-dna": {
+    "skill": "design-dna",
     "skills_n": 1,
     "source": "zanwei/design-dna",
-    "skill": "design-dna",
     "week": 237,
-    "installs": 8943
+    "installs": 8973
   },
   "tutor-skills": {
+    "skill": "tutor",
     "skills_n": 2,
     "source": "bevibing/tutor-skills",
-    "skill": "tutor",
     "week": 84,
-    "installs": 2926
+    "installs": 2930
   },
   "supabase-agent-skills": {
+    "skill": "supabase-postgres-best-practices",
     "skills_n": 2,
     "source": "supabase/agent-skills",
-    "skill": "supabase-postgres-best-practices",
     "week": 8401,
-    "installs": 531087
+    "installs": 531808
   },
   "playwright-cli": {
+    "skill": "playwright-cli",
     "skills_n": 2,
     "source": "microsoft/playwright-cli",
-    "skill": "playwright-cli",
     "week": 5062,
-    "installs": 252064
+    "installs": 252343
   },
   "firebase-agent-skills": {
+    "skill": "firebase-basics",
     "skills_n": 24,
     "source": "firebase/agent-skills",
-    "skill": "firebase-basics",
     "week": 2971,
-    "installs": 203494
+    "installs": 203862
   },
   "cloudflare-skills": {
+    "skill": "cloudflare",
     "skills_n": 28,
     "source": "cloudflare/skills",
-    "skill": "cloudflare",
     "week": 7128,
-    "installs": 199523
+    "installs": 200498
   },
   "solana-dev-skill": {
+    "skill": "solana-dev",
     "skills_n": 1,
     "source": "solana-foundation/solana-dev-skill",
-    "skill": "solana-dev",
     "week": 4312,
-    "installs": 132403
+    "installs": 132741
   },
   "firecrawl-cli": {
+    "skill": "firecrawl",
     "skills_n": 15,
     "source": "firecrawl/cli",
-    "skill": "firecrawl",
     "week": 348,
-    "installs": 106600
+    "installs": 106624
   },
   "ecc": {
+    "skill": "ecc-tools-cost-audit",
     "skills_n": 324,
     "source": "affaan-m/ecc",
-    "skill": "ecc-tools-cost-audit",
     "week": 464,
-    "installs": 12163
+    "installs": 12197
   }
 }
