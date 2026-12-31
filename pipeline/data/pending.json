@@ -546,6 +546,13 @@
     "first_seen": "2026-10-31"
   },
   {
+    "full_name": "wiltodelta/remove-ai-watermarks",
+    "stars": 6943,
+    "kind": "plugin",
+    "desc": "Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov.",
+    "first_seen": "2026-12-31"
+  },
+  {
     "full_name": "alchaincyf/darwin-skill",
     "stars": 6834,
     "kind": "skills-npx",
@@ -620,6 +627,13 @@
     "stars": 6028,
     "kind": "skills-npx",
     "desc": "Anthony Fu's curated collection of agent skills.",
+    "first_seen": "2026-10-31"
+  },
+  {
+    "full_name": "TabularisDB/tabularis",
+    "stars": 5873,
+    "kind": "skills-npx",
+    "desc": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.",
     "first_seen": "2026-10-31"
   },
   {
@@ -1050,18 +1064,18 @@
     "first_seen": "2026-12-11"
   },
   {
-    "full_name": "clipy-recorder/claude-watch-video",
-    "stars": 1082,
-    "kind": "plugin",
-    "desc": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
-    "first_seen": "2026-12-29"
-  },
-  {
     "full_name": "daveebbelaar/bama",
     "stars": 1082,
     "kind": "plugin",
     "desc": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
     "first_seen": "2026-10-31"
+  },
+  {
+    "full_name": "clipy-recorder/claude-watch-video",
+    "stars": 1082,
+    "kind": "plugin",
+    "desc": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
+    "first_seen": "2026-12-29"
   },
   {
     "full_name": "openqodex/openqodex",
