@@ -126,6 +126,13 @@
     "first_seen": "2026-11-07"
   },
   {
+    "full_name": "babysor/UniThroat",
+    "stars": 36849,
+    "kind": "skills-npx",
+    "desc": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+    "first_seen": "2027-01-02"
+  },
+  {
     "full_name": "babysor/UniversalThroat",
     "stars": 36846,
     "kind": "skills-npx",
@@ -334,6 +341,13 @@
     "kind": "skills-npx",
     "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
     "first_seen": "2026-11-27"
+  },
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 16717,
+    "kind": "skills-npx",
+    "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+    "first_seen": "2026-10-31"
   },
   {
     "full_name": "dreammis/social-auto-upload",
@@ -1078,18 +1092,18 @@
     "first_seen": "2026-12-11"
   },
   {
-    "full_name": "daveebbelaar/bama",
-    "stars": 1082,
-    "kind": "plugin",
-    "desc": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
-    "first_seen": "2026-10-31"
-  },
-  {
     "full_name": "clipy-recorder/claude-watch-video",
     "stars": 1082,
     "kind": "plugin",
     "desc": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
     "first_seen": "2026-12-29"
+  },
+  {
+    "full_name": "daveebbelaar/bama",
+    "stars": 1082,
+    "kind": "plugin",
+    "desc": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
+    "first_seen": "2026-10-31"
   },
   {
     "full_name": "openqodex/openqodex",
